@@ -1,0 +1,3 @@
+-- Legacy class-wise migration retained for reference only.
+-- For a NEW Neon project, run db/001_fresh_neon_schema.sql (or db/schema.sql).
+-- Do not run the old class-wise migration against the new stage-based schema.

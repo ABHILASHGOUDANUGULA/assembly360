@@ -1,0 +1,7016 @@
+[
+  {
+    "class": 1,
+    "slNo": 1,
+    "word": "Curious",
+    "meaning": "Eager to learn",
+    "sentence": "A curious child enjoys asking questions."
+  },
+  {
+    "class": 1,
+    "slNo": 2,
+    "word": "Respect",
+    "meaning": "Showing kindness and politeness",
+    "sentence": "Respect makes every classroom happy."
+  },
+  {
+    "class": 1,
+    "slNo": 3,
+    "word": "Honest",
+    "meaning": "Always telling the truth",
+    "sentence": "An honest student earns everyone's trust."
+  },
+  {
+    "class": 1,
+    "slNo": 4,
+    "word": "Cheerful",
+    "meaning": "Full of happiness",
+    "sentence": "A cheerful smile brightens everyone's day."
+  },
+  {
+    "class": 1,
+    "slNo": 5,
+    "word": "Creative",
+    "meaning": "Having new ideas",
+    "sentence": "Every child can be creative in class."
+  },
+  {
+    "class": 1,
+    "slNo": 6,
+    "word": "Caring",
+    "meaning": "Showing kindness to others",
+    "sentence": "A caring friend helps everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 7,
+    "word": "Brilliant",
+    "meaning": "Very intelligent",
+    "sentence": "She gave a brilliant answer."
+  },
+  {
+    "class": 1,
+    "slNo": 8,
+    "word": "Inspire",
+    "meaning": "To encourage others",
+    "sentence": "Good teachers inspire students."
+  },
+  {
+    "class": 1,
+    "slNo": 9,
+    "word": "Discover",
+    "meaning": "To find something new",
+    "sentence": "Scientists discover amazing things."
+  },
+  {
+    "class": 1,
+    "slNo": 10,
+    "word": "Confident",
+    "meaning": "Believing in yourself",
+    "sentence": "A confident student speaks clearly."
+  },
+  {
+    "class": 1,
+    "slNo": 11,
+    "word": "Gentle",
+    "meaning": "Kind and calm",
+    "sentence": "Use gentle words with everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 12,
+    "word": "Responsible",
+    "meaning": "Doing your duty well",
+    "sentence": "A responsible child finishes work on time."
+  },
+  {
+    "class": 1,
+    "slNo": 13,
+    "word": "Wisdom",
+    "meaning": "Good understanding",
+    "sentence": "Wisdom grows through learning."
+  },
+  {
+    "class": 1,
+    "slNo": 14,
+    "word": "Harmony",
+    "meaning": "Living together peacefully",
+    "sentence": "Harmony makes our school joyful."
+  },
+  {
+    "class": 1,
+    "slNo": 15,
+    "word": "Grateful",
+    "meaning": "Thankful",
+    "sentence": "Be grateful for every opportunity."
+  },
+  {
+    "class": 1,
+    "slNo": 16,
+    "word": "Polite",
+    "meaning": "Using good manners",
+    "sentence": "Always be polite to others."
+  },
+  {
+    "class": 1,
+    "slNo": 17,
+    "word": "Helpful",
+    "meaning": "Ready to help",
+    "sentence": "A helpful student is loved by everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 18,
+    "word": "Patient",
+    "meaning": "Able to wait calmly",
+    "sentence": "Be patient while learning."
+  },
+  {
+    "class": 1,
+    "slNo": 19,
+    "word": "Courage",
+    "meaning": "Bravery",
+    "sentence": "Courage helps us do the right thing."
+  },
+  {
+    "class": 1,
+    "slNo": 20,
+    "word": "Kindness",
+    "meaning": "Being caring",
+    "sentence": "Kindness makes the world better."
+  },
+  {
+    "class": 1,
+    "slNo": 21,
+    "word": "Friendly",
+    "meaning": "Kind towards others",
+    "sentence": "A friendly smile welcomes everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 22,
+    "word": "Peaceful",
+    "meaning": "Calm and quiet",
+    "sentence": "Keep your mind peaceful."
+  },
+  {
+    "class": 1,
+    "slNo": 23,
+    "word": "Joyful",
+    "meaning": "Very happy",
+    "sentence": "The children felt joyful."
+  },
+  {
+    "class": 1,
+    "slNo": 24,
+    "word": "Careful",
+    "meaning": "Doing things safely",
+    "sentence": "Be careful while crossing the road."
+  },
+  {
+    "class": 1,
+    "slNo": 25,
+    "word": "Healthy",
+    "meaning": "Strong and fit",
+    "sentence": "Healthy food gives us energy."
+  },
+  {
+    "class": 1,
+    "slNo": 26,
+    "word": "Neat",
+    "meaning": "Clean and tidy",
+    "sentence": "Keep your books neat."
+  },
+  {
+    "class": 1,
+    "slNo": 27,
+    "word": "Respectful",
+    "meaning": "Showing respect",
+    "sentence": "Be respectful to your elders."
+  },
+  {
+    "class": 1,
+    "slNo": 28,
+    "word": "Thoughtful",
+    "meaning": "Thinking about others",
+    "sentence": "A thoughtful child shares happily."
+  },
+  {
+    "class": 1,
+    "slNo": 29,
+    "word": "Proud",
+    "meaning": "Feeling happy about success",
+    "sentence": "We are proud of our school."
+  },
+  {
+    "class": 1,
+    "slNo": 30,
+    "word": "Smart",
+    "meaning": "Quick to learn",
+    "sentence": "She is a smart learner."
+  },
+  {
+    "class": 1,
+    "slNo": 31,
+    "word": "Active",
+    "meaning": "Full of energy",
+    "sentence": "Stay active by exercising daily."
+  },
+  {
+    "class": 1,
+    "slNo": 32,
+    "word": "Bright",
+    "meaning": "Full of hope",
+    "sentence": "A bright future begins today."
+  },
+  {
+    "class": 1,
+    "slNo": 33,
+    "word": "Truth",
+    "meaning": "What is right",
+    "sentence": "Always speak the truth."
+  },
+  {
+    "class": 1,
+    "slNo": 34,
+    "word": "Promise",
+    "meaning": "A word you will keep",
+    "sentence": "Keep every promise."
+  },
+  {
+    "class": 1,
+    "slNo": 35,
+    "word": "Effort",
+    "meaning": "Hard work",
+    "sentence": "Every effort is important."
+  },
+  {
+    "class": 1,
+    "slNo": 36,
+    "word": "Success",
+    "meaning": "Achieving a goal",
+    "sentence": "Success comes through practice."
+  },
+  {
+    "class": 1,
+    "slNo": 37,
+    "word": "Practice",
+    "meaning": "Doing again to improve",
+    "sentence": "Practice every day."
+  },
+  {
+    "class": 1,
+    "slNo": 38,
+    "word": "Improve",
+    "meaning": "To become better",
+    "sentence": "Improve a little every day."
+  },
+  {
+    "class": 1,
+    "slNo": 39,
+    "word": "Listen",
+    "meaning": "Pay attention",
+    "sentence": "Listen carefully in class."
+  },
+  {
+    "class": 1,
+    "slNo": 40,
+    "word": "Observe",
+    "meaning": "Watch carefully",
+    "sentence": "Observe nature around you."
+  },
+  {
+    "class": 1,
+    "slNo": 41,
+    "word": "Imagine",
+    "meaning": "Create pictures in your mind",
+    "sentence": "Imagine a beautiful garden."
+  },
+  {
+    "class": 1,
+    "slNo": 42,
+    "word": "Wonder",
+    "meaning": "A feeling of surprise",
+    "sentence": "Nature fills us with wonder."
+  },
+  {
+    "class": 1,
+    "slNo": 43,
+    "word": "Explore",
+    "meaning": "To learn by looking around",
+    "sentence": "Explore new ideas."
+  },
+  {
+    "class": 1,
+    "slNo": 44,
+    "word": "Nature",
+    "meaning": "Plants, animals and surroundings",
+    "sentence": "Protect nature always."
+  },
+  {
+    "class": 1,
+    "slNo": 45,
+    "word": "Journey",
+    "meaning": "A trip",
+    "sentence": "Learning is a joyful journey."
+  },
+  {
+    "class": 1,
+    "slNo": 46,
+    "word": "Goal",
+    "meaning": "Something to achieve",
+    "sentence": "Work hard to reach your goal."
+  },
+  {
+    "class": 1,
+    "slNo": 47,
+    "word": "Dream",
+    "meaning": "A wish for the future",
+    "sentence": "Dream big every day."
+  },
+  {
+    "class": 1,
+    "slNo": 48,
+    "word": "Leader",
+    "meaning": "One who guides others",
+    "sentence": "A leader helps everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 49,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork brings success."
+  },
+  {
+    "class": 1,
+    "slNo": 50,
+    "word": "Cooperate",
+    "meaning": "Work together",
+    "sentence": "Cooperate with your classmates."
+  },
+  {
+    "class": 1,
+    "slNo": 51,
+    "word": "Celebrate",
+    "meaning": "Enjoy a special day",
+    "sentence": "Celebrate every achievement."
+  },
+  {
+    "class": 1,
+    "slNo": 52,
+    "word": "Festival",
+    "meaning": "A joyful celebration",
+    "sentence": "Festivals bring families together."
+  },
+  {
+    "class": 1,
+    "slNo": 53,
+    "word": "Nation",
+    "meaning": "A country",
+    "sentence": "India is our great nation."
+  },
+  {
+    "class": 1,
+    "slNo": 54,
+    "word": "Citizen",
+    "meaning": "A member of a country",
+    "sentence": "Be a responsible citizen."
+  },
+  {
+    "class": 1,
+    "slNo": 55,
+    "word": "Courageous",
+    "meaning": "Very brave",
+    "sentence": "A courageous child tells the truth."
+  },
+  {
+    "class": 1,
+    "slNo": 56,
+    "word": "Generous",
+    "meaning": "Ready to share",
+    "sentence": "Be generous with kindness."
+  },
+  {
+    "class": 1,
+    "slNo": 57,
+    "word": "Forgive",
+    "meaning": "Stop being angry",
+    "sentence": "Forgive and move forward."
+  },
+  {
+    "class": 1,
+    "slNo": 58,
+    "word": "Smile",
+    "meaning": "A happy expression",
+    "sentence": "Your smile spreads happiness."
+  },
+  {
+    "class": 1,
+    "slNo": 59,
+    "word": "Hope",
+    "meaning": "A positive feeling",
+    "sentence": "Hope gives us strength."
+  },
+  {
+    "class": 1,
+    "slNo": 60,
+    "word": "Faith",
+    "meaning": "Strong belief",
+    "sentence": "Have faith in yourself."
+  },
+  {
+    "class": 1,
+    "slNo": 61,
+    "word": "Value",
+    "meaning": "Something important",
+    "sentence": "Good values build character."
+  },
+  {
+    "class": 1,
+    "slNo": 62,
+    "word": "Habit",
+    "meaning": "Something done regularly",
+    "sentence": "Reading is a good habit."
+  },
+  {
+    "class": 1,
+    "slNo": 63,
+    "word": "Library",
+    "meaning": "A place with books",
+    "sentence": "Visit the library often."
+  },
+  {
+    "class": 1,
+    "slNo": 64,
+    "word": "Knowledge",
+    "meaning": "What we learn",
+    "sentence": "Knowledge is a great treasure."
+  },
+  {
+    "class": 1,
+    "slNo": 65,
+    "word": "Learning",
+    "meaning": "Gaining knowledge",
+    "sentence": "Learning is fun."
+  },
+  {
+    "class": 1,
+    "slNo": 66,
+    "word": "Question",
+    "meaning": "Something we ask",
+    "sentence": "Every question helps us learn."
+  },
+  {
+    "class": 1,
+    "slNo": 67,
+    "word": "Answer",
+    "meaning": "A reply",
+    "sentence": "Think before giving an answer."
+  },
+  {
+    "class": 1,
+    "slNo": 68,
+    "word": "Science",
+    "meaning": "Learning about nature",
+    "sentence": "Science helps us understand the world."
+  },
+  {
+    "class": 1,
+    "slNo": 69,
+    "word": "Planet",
+    "meaning": "A world in space",
+    "sentence": "Earth is our planet."
+  },
+  {
+    "class": 1,
+    "slNo": 70,
+    "word": "Universe",
+    "meaning": "Everything in space",
+    "sentence": "The universe is amazing."
+  },
+  {
+    "class": 1,
+    "slNo": 71,
+    "word": "Environment",
+    "meaning": "The world around us",
+    "sentence": "Keep the environment clean."
+  },
+  {
+    "class": 1,
+    "slNo": 72,
+    "word": "Recycle",
+    "meaning": "Use again",
+    "sentence": "Recycle paper to save trees."
+  },
+  {
+    "class": 1,
+    "slNo": 73,
+    "word": "Protect",
+    "meaning": "Keep safe",
+    "sentence": "Protect animals and plants."
+  },
+  {
+    "class": 1,
+    "slNo": 74,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion makes us better people."
+  },
+  {
+    "class": 1,
+    "slNo": 75,
+    "word": "Friendship",
+    "meaning": "Being good friends",
+    "sentence": "Friendship grows with trust."
+  },
+  {
+    "class": 1,
+    "slNo": 76,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence helps us speak well."
+  },
+  {
+    "class": 1,
+    "slNo": 77,
+    "word": "Achievement",
+    "meaning": "Something successfully done",
+    "sentence": "Every achievement begins with effort."
+  },
+  {
+    "class": 1,
+    "slNo": 78,
+    "word": "Excellent",
+    "meaning": "Very good",
+    "sentence": "You did an excellent job."
+  },
+  {
+    "class": 1,
+    "slNo": 79,
+    "word": "Progress",
+    "meaning": "Moving forward",
+    "sentence": "Small progress is still progress."
+  },
+  {
+    "class": 1,
+    "slNo": 80,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Everyone has a special talent."
+  },
+  {
+    "class": 1,
+    "slNo": 81,
+    "word": "Adventure",
+    "meaning": "An exciting experience",
+    "sentence": "Reading is an adventure."
+  },
+  {
+    "class": 1,
+    "slNo": 82,
+    "word": "Challenge",
+    "meaning": "A difficult task",
+    "sentence": "Accept every challenge with courage."
+  },
+  {
+    "class": 1,
+    "slNo": 83,
+    "word": "Solution",
+    "meaning": "An answer to a problem",
+    "sentence": "Think of a smart solution."
+  },
+  {
+    "class": 1,
+    "slNo": 84,
+    "word": "Curiosity",
+    "meaning": "A desire to know",
+    "sentence": "Curiosity helps us learn."
+  },
+  {
+    "class": 1,
+    "slNo": 85,
+    "word": "Discoverer",
+    "meaning": "One who finds something new",
+    "sentence": "Every explorer is a discoverer."
+  },
+  {
+    "class": 1,
+    "slNo": 86,
+    "word": "Respectfully",
+    "meaning": "In a polite way",
+    "sentence": "Speak respectfully to everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 87,
+    "word": "Shining",
+    "meaning": "Giving light",
+    "sentence": "Let your talents keep shining."
+  },
+  {
+    "class": 1,
+    "slNo": 88,
+    "word": "Energetic",
+    "meaning": "Full of energy",
+    "sentence": "Stay energetic by playing outdoors."
+  },
+  {
+    "class": 1,
+    "slNo": 89,
+    "word": "Beautiful",
+    "meaning": "Pleasing to see",
+    "sentence": "A beautiful heart is more important."
+  },
+  {
+    "class": 1,
+    "slNo": 90,
+    "word": "Gracious",
+    "meaning": "Kind and polite",
+    "sentence": "Be gracious to your guests."
+  },
+  {
+    "class": 1,
+    "slNo": 91,
+    "word": "Delight",
+    "meaning": "Great happiness",
+    "sentence": "Helping others is a delight."
+  },
+  {
+    "class": 1,
+    "slNo": 92,
+    "word": "Encourage",
+    "meaning": "Give confidence",
+    "sentence": "Encourage your friends."
+  },
+  {
+    "class": 1,
+    "slNo": 93,
+    "word": "Together",
+    "meaning": "With everyone",
+    "sentence": "Together we can achieve more."
+  },
+  {
+    "class": 1,
+    "slNo": 94,
+    "word": "Opportunity",
+    "meaning": "A good chance",
+    "sentence": "Every day is a new opportunity."
+  },
+  {
+    "class": 1,
+    "slNo": 95,
+    "word": "Future",
+    "meaning": "The time ahead",
+    "sentence": "Study for a bright future."
+  },
+  {
+    "class": 1,
+    "slNo": 96,
+    "word": "Successive",
+    "meaning": "Following one after another",
+    "sentence": "Successive practice improves skills."
+  },
+  {
+    "class": 1,
+    "slNo": 97,
+    "word": "Amazing",
+    "meaning": "Very surprising",
+    "sentence": "Nature is amazing."
+  },
+  {
+    "class": 1,
+    "slNo": 98,
+    "word": "Respectfully",
+    "meaning": "Politely",
+    "sentence": "Answer respectfully."
+  },
+  {
+    "class": 1,
+    "slNo": 99,
+    "word": "Peace",
+    "meaning": "Calmness",
+    "sentence": "Peace begins with kindness."
+  },
+  {
+    "class": 1,
+    "slNo": 100,
+    "word": "Bloom",
+    "meaning": "To grow beautifully",
+    "sentence": "Good habits bloom into success."
+  },
+  {
+    "class": 2,
+    "slNo": 1,
+    "word": "Abundant",
+    "meaning": "Present in large quantity",
+    "sentence": "Our country has abundant natural beauty."
+  },
+  {
+    "class": 2,
+    "slNo": 2,
+    "word": "Aspire",
+    "meaning": "To aim for something great",
+    "sentence": "I aspire to become a scientist."
+  },
+  {
+    "class": 2,
+    "slNo": 3,
+    "word": "Benevolent",
+    "meaning": "Kind and generous",
+    "sentence": "The benevolent teacher helped every child."
+  },
+  {
+    "class": 2,
+    "slNo": 4,
+    "word": "Candid",
+    "meaning": "Honest and truthful",
+    "sentence": "She gave a candid answer."
+  },
+  {
+    "class": 2,
+    "slNo": 5,
+    "word": "Diligent",
+    "meaning": "Hardworking and careful",
+    "sentence": "A diligent student completes every task."
+  },
+  {
+    "class": 2,
+    "slNo": 6,
+    "word": "Eager",
+    "meaning": "Very interested to learn",
+    "sentence": "The children were eager to read the story."
+  },
+  {
+    "class": 2,
+    "slNo": 7,
+    "word": "Flourish",
+    "meaning": "To grow well",
+    "sentence": "Plants flourish with proper care."
+  },
+  {
+    "class": 2,
+    "slNo": 8,
+    "word": "Gracious",
+    "meaning": "Kind and polite",
+    "sentence": "Our principal gave a gracious welcome."
+  },
+  {
+    "class": 2,
+    "slNo": 9,
+    "word": "Harmony",
+    "meaning": "Peaceful living together",
+    "sentence": "Harmony makes our school joyful."
+  },
+  {
+    "class": 2,
+    "slNo": 10,
+    "word": "Inspire",
+    "meaning": "To encourage others",
+    "sentence": "Great leaders inspire young minds."
+  },
+  {
+    "class": 2,
+    "slNo": 11,
+    "word": "Jovial",
+    "meaning": "Cheerful and happy",
+    "sentence": "His jovial nature made everyone smile."
+  },
+  {
+    "class": 2,
+    "slNo": 12,
+    "word": "Keen",
+    "meaning": "Very interested",
+    "sentence": "She is a keen observer."
+  },
+  {
+    "class": 2,
+    "slNo": 13,
+    "word": "Loyal",
+    "meaning": "Faithful and trustworthy",
+    "sentence": "A loyal friend stands by you."
+  },
+  {
+    "class": 2,
+    "slNo": 14,
+    "word": "Marvel",
+    "meaning": "Something wonderful",
+    "sentence": "The Taj Mahal is a marvel."
+  },
+  {
+    "class": 2,
+    "slNo": 15,
+    "word": "Noble",
+    "meaning": "Honourable and good",
+    "sentence": "Helping others is a noble act."
+  },
+  {
+    "class": 2,
+    "slNo": 16,
+    "word": "Observe",
+    "meaning": "To watch carefully",
+    "sentence": "Observe the birds in the garden."
+  },
+  {
+    "class": 2,
+    "slNo": 17,
+    "word": "Patient",
+    "meaning": "Able to wait calmly",
+    "sentence": "Be patient while solving problems."
+  },
+  {
+    "class": 2,
+    "slNo": 18,
+    "word": "Quest",
+    "meaning": "A search for something",
+    "sentence": "Knowledge is a lifelong quest."
+  },
+  {
+    "class": 2,
+    "slNo": 19,
+    "word": "Respect",
+    "meaning": "To show honour",
+    "sentence": "Respect every person equally."
+  },
+  {
+    "class": 2,
+    "slNo": 20,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Her sincere effort earned appreciation."
+  },
+  {
+    "class": 2,
+    "slNo": 21,
+    "word": "Thrive",
+    "meaning": "To grow successfully",
+    "sentence": "Children thrive in a caring school."
+  },
+  {
+    "class": 2,
+    "slNo": 22,
+    "word": "Unique",
+    "meaning": "One of a kind",
+    "sentence": "Every child has unique talents."
+  },
+  {
+    "class": 2,
+    "slNo": 23,
+    "word": "Valuable",
+    "meaning": "Very useful or important",
+    "sentence": "Time is a valuable gift."
+  },
+  {
+    "class": 2,
+    "slNo": 24,
+    "word": "Wonder",
+    "meaning": "A feeling of amazement",
+    "sentence": "Nature is full of wonder."
+  },
+  {
+    "class": 2,
+    "slNo": 25,
+    "word": "Zeal",
+    "meaning": "Great enthusiasm",
+    "sentence": "She studies with great zeal."
+  },
+  {
+    "class": 2,
+    "slNo": 26,
+    "word": "Agile",
+    "meaning": "Quick and active",
+    "sentence": "The agile player caught the ball."
+  },
+  {
+    "class": 2,
+    "slNo": 27,
+    "word": "Brilliant",
+    "meaning": "Very intelligent",
+    "sentence": "He shared a brilliant idea."
+  },
+  {
+    "class": 2,
+    "slNo": 28,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion makes us better people."
+  },
+  {
+    "class": 2,
+    "slNo": 29,
+    "word": "Delight",
+    "meaning": "Great happiness",
+    "sentence": "Reading is a delight."
+  },
+  {
+    "class": 2,
+    "slNo": 30,
+    "word": "Excellent",
+    "meaning": "Very good",
+    "sentence": "She gave an excellent performance."
+  },
+  {
+    "class": 2,
+    "slNo": 31,
+    "word": "Faith",
+    "meaning": "Strong belief",
+    "sentence": "Have faith in your abilities."
+  },
+  {
+    "class": 2,
+    "slNo": 32,
+    "word": "Generous",
+    "meaning": "Ready to share",
+    "sentence": "A generous friend shares happily."
+  },
+  {
+    "class": 2,
+    "slNo": 33,
+    "word": "Honesty",
+    "meaning": "Truthfulness",
+    "sentence": "Honesty earns respect."
+  },
+  {
+    "class": 2,
+    "slNo": 34,
+    "word": "Imagine",
+    "meaning": "To create in your mind",
+    "sentence": "Imagine a greener world."
+  },
+  {
+    "class": 2,
+    "slNo": 35,
+    "word": "Journey",
+    "meaning": "A trip or progress",
+    "sentence": "Learning is a wonderful journey."
+  },
+  {
+    "class": 2,
+    "slNo": 36,
+    "word": "Kindness",
+    "meaning": "Being caring",
+    "sentence": "Kindness costs nothing."
+  },
+  {
+    "class": 2,
+    "slNo": 37,
+    "word": "Library",
+    "meaning": "A place with books",
+    "sentence": "Our library is full of knowledge."
+  },
+  {
+    "class": 2,
+    "slNo": 38,
+    "word": "Motivate",
+    "meaning": "To encourage",
+    "sentence": "Teachers motivate students daily."
+  },
+  {
+    "class": 2,
+    "slNo": 39,
+    "word": "Nature",
+    "meaning": "The world around us",
+    "sentence": "Protect nature every day."
+  },
+  {
+    "class": 2,
+    "slNo": 40,
+    "word": "Opportunity",
+    "meaning": "A good chance",
+    "sentence": "Every day brings a new opportunity."
+  },
+  {
+    "class": 2,
+    "slNo": 41,
+    "word": "Persevere",
+    "meaning": "To continue despite difficulty",
+    "sentence": "Persevere until you succeed."
+  },
+  {
+    "class": 2,
+    "slNo": 42,
+    "word": "Question",
+    "meaning": "Something asked to learn",
+    "sentence": "Every question improves understanding."
+  },
+  {
+    "class": 2,
+    "slNo": 43,
+    "word": "Responsible",
+    "meaning": "Doing your duty",
+    "sentence": "Be responsible for your actions."
+  },
+  {
+    "class": 2,
+    "slNo": 44,
+    "word": "Solution",
+    "meaning": "An answer to a problem",
+    "sentence": "Think of a creative solution."
+  },
+  {
+    "class": 2,
+    "slNo": 45,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Every student has talent."
+  },
+  {
+    "class": 2,
+    "slNo": 46,
+    "word": "Understand",
+    "meaning": "To know clearly",
+    "sentence": "Understand before you answer."
+  },
+  {
+    "class": 2,
+    "slNo": 47,
+    "word": "Victory",
+    "meaning": "Success in a competition",
+    "sentence": "Victory follows hard work."
+  },
+  {
+    "class": 2,
+    "slNo": 48,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows through experience."
+  },
+  {
+    "class": 2,
+    "slNo": 49,
+    "word": "Youthful",
+    "meaning": "Young and energetic",
+    "sentence": "She has a youthful spirit."
+  },
+  {
+    "class": 2,
+    "slNo": 50,
+    "word": "Adventure",
+    "meaning": "An exciting experience",
+    "sentence": "Reading is an adventure."
+  },
+  {
+    "class": 2,
+    "slNo": 51,
+    "word": "Balance",
+    "meaning": "Keeping things equal",
+    "sentence": "Balance study and play."
+  },
+  {
+    "class": 2,
+    "slNo": 52,
+    "word": "Celebrate",
+    "meaning": "To enjoy a special day",
+    "sentence": "Celebrate every success."
+  },
+  {
+    "class": 2,
+    "slNo": 53,
+    "word": "Discover",
+    "meaning": "To find something new",
+    "sentence": "Scientists discover amazing facts."
+  },
+  {
+    "class": 2,
+    "slNo": 54,
+    "word": "Effort",
+    "meaning": "Hard work",
+    "sentence": "Every effort counts."
+  },
+  {
+    "class": 2,
+    "slNo": 55,
+    "word": "Focus",
+    "meaning": "To pay full attention",
+    "sentence": "Focus on your studies."
+  },
+  {
+    "class": 2,
+    "slNo": 56,
+    "word": "Goal",
+    "meaning": "Something to achieve",
+    "sentence": "Set a meaningful goal."
+  },
+  {
+    "class": 2,
+    "slNo": 57,
+    "word": "Healthy",
+    "meaning": "Strong and fit",
+    "sentence": "Healthy habits build a healthy life."
+  },
+  {
+    "class": 2,
+    "slNo": 58,
+    "word": "Improve",
+    "meaning": "To become better",
+    "sentence": "Improve yourself every day."
+  },
+  {
+    "class": 2,
+    "slNo": 59,
+    "word": "Justice",
+    "meaning": "Fair treatment",
+    "sentence": "Justice means treating everyone fairly."
+  },
+  {
+    "class": 2,
+    "slNo": 60,
+    "word": "Knowledge",
+    "meaning": "What we learn",
+    "sentence": "Knowledge is true wealth."
+  },
+  {
+    "class": 2,
+    "slNo": 61,
+    "word": "Leader",
+    "meaning": "One who guides",
+    "sentence": "A leader serves others."
+  },
+  {
+    "class": 2,
+    "slNo": 62,
+    "word": "Mindful",
+    "meaning": "Careful and aware",
+    "sentence": "Be mindful of your words."
+  },
+  {
+    "class": 2,
+    "slNo": 63,
+    "word": "Optimistic",
+    "meaning": "Hopeful",
+    "sentence": "Stay optimistic during challenges."
+  },
+  {
+    "class": 2,
+    "slNo": 64,
+    "word": "Peace",
+    "meaning": "Calmness",
+    "sentence": "Peace begins with respect."
+  },
+  {
+    "class": 2,
+    "slNo": 65,
+    "word": "Quality",
+    "meaning": "A good feature",
+    "sentence": "Quality matters more than quantity."
+  },
+  {
+    "class": 2,
+    "slNo": 66,
+    "word": "Recycle",
+    "meaning": "Use again",
+    "sentence": "Recycle paper to save trees."
+  },
+  {
+    "class": 2,
+    "slNo": 67,
+    "word": "Smile",
+    "meaning": "A happy expression",
+    "sentence": "A smile spreads happiness."
+  },
+  {
+    "class": 2,
+    "slNo": 68,
+    "word": "Truth",
+    "meaning": "What is correct",
+    "sentence": "Always stand by the truth."
+  },
+  {
+    "class": 2,
+    "slNo": 69,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives us strength."
+  },
+  {
+    "class": 2,
+    "slNo": 70,
+    "word": "Volunteer",
+    "meaning": "One who helps willingly",
+    "sentence": "Many students volunteer to help."
+  },
+  {
+    "class": 2,
+    "slNo": 71,
+    "word": "Welcome",
+    "meaning": "To greet warmly",
+    "sentence": "Welcome guests with a smile."
+  },
+  {
+    "class": 2,
+    "slNo": 72,
+    "word": "Curiosity",
+    "meaning": "Desire to know",
+    "sentence": "Curiosity leads to learning."
+  },
+  {
+    "class": 2,
+    "slNo": 73,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence helps you speak clearly."
+  },
+  {
+    "class": 2,
+    "slNo": 74,
+    "word": "Creative",
+    "meaning": "Having new ideas",
+    "sentence": "Creative minds solve problems."
+  },
+  {
+    "class": 2,
+    "slNo": 75,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline leads to success."
+  },
+  {
+    "class": 2,
+    "slNo": 76,
+    "word": "Environment",
+    "meaning": "The world around us",
+    "sentence": "Protect the environment."
+  },
+  {
+    "class": 2,
+    "slNo": 77,
+    "word": "Friendship",
+    "meaning": "A close relationship",
+    "sentence": "Friendship grows through trust."
+  },
+  {
+    "class": 2,
+    "slNo": 78,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Show gratitude every day."
+  },
+  {
+    "class": 2,
+    "slNo": 79,
+    "word": "Helpful",
+    "meaning": "Ready to help",
+    "sentence": "Helpful children make school happier."
+  },
+  {
+    "class": 2,
+    "slNo": 80,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation changes the world."
+  },
+  {
+    "class": 2,
+    "slNo": 81,
+    "word": "Joyful",
+    "meaning": "Very happy",
+    "sentence": "The celebration was joyful."
+  },
+  {
+    "class": 2,
+    "slNo": 82,
+    "word": "Listen",
+    "meaning": "Pay attention",
+    "sentence": "Listen with respect."
+  },
+  {
+    "class": 2,
+    "slNo": 83,
+    "word": "Meaningful",
+    "meaning": "Having importance",
+    "sentence": "Do something meaningful today."
+  },
+  {
+    "class": 2,
+    "slNo": 84,
+    "word": "Neighbour",
+    "meaning": "A person living nearby",
+    "sentence": "Help your neighbours."
+  },
+  {
+    "class": 2,
+    "slNo": 85,
+    "word": "Observe",
+    "meaning": "Watch carefully",
+    "sentence": "Observe the experiment."
+  },
+  {
+    "class": 2,
+    "slNo": 86,
+    "word": "Polite",
+    "meaning": "Having good manners",
+    "sentence": "Always be polite."
+  },
+  {
+    "class": 2,
+    "slNo": 87,
+    "word": "Respectful",
+    "meaning": "Showing respect",
+    "sentence": "Speak respectfully to elders."
+  },
+  {
+    "class": 2,
+    "slNo": 88,
+    "word": "Sharing",
+    "meaning": "Giving to others",
+    "sentence": "Sharing brings happiness."
+  },
+  {
+    "class": 2,
+    "slNo": 89,
+    "word": "Together",
+    "meaning": "With one another",
+    "sentence": "Together we achieve more."
+  },
+  {
+    "class": 2,
+    "slNo": 90,
+    "word": "Value",
+    "meaning": "Something important",
+    "sentence": "Value your education."
+  },
+  {
+    "class": 2,
+    "slNo": 91,
+    "word": "Wonderfully",
+    "meaning": "In an excellent way",
+    "sentence": "She sang wonderfully."
+  },
+  {
+    "class": 2,
+    "slNo": 92,
+    "word": "Bright",
+    "meaning": "Full of hope",
+    "sentence": "Build a bright future."
+  },
+  {
+    "class": 2,
+    "slNo": 93,
+    "word": "Challenge",
+    "meaning": "A difficult task",
+    "sentence": "Every challenge teaches us."
+  },
+  {
+    "class": 2,
+    "slNo": 94,
+    "word": "Dream",
+    "meaning": "A future wish",
+    "sentence": "Dream big and work hard."
+  },
+  {
+    "class": 2,
+    "slNo": 95,
+    "word": "Encourage",
+    "meaning": "Give confidence",
+    "sentence": "Encourage your friends."
+  },
+  {
+    "class": 2,
+    "slNo": 96,
+    "word": "Future",
+    "meaning": "The time ahead",
+    "sentence": "Prepare for your future."
+  },
+  {
+    "class": 2,
+    "slNo": 97,
+    "word": "Grace",
+    "meaning": "Simple beauty and kindness",
+    "sentence": "She spoke with grace."
+  },
+  {
+    "class": 2,
+    "slNo": 98,
+    "word": "Hope",
+    "meaning": "Positive expectation",
+    "sentence": "Hope keeps us moving."
+  },
+  {
+    "class": 2,
+    "slNo": 99,
+    "word": "Imagine",
+    "meaning": "Think creatively",
+    "sentence": "Imagine a cleaner India."
+  },
+  {
+    "class": 2,
+    "slNo": 100,
+    "word": "Respectfully",
+    "meaning": "Politely",
+    "sentence": "Answer respectfully."
+  },
+  {
+    "class": 3,
+    "slNo": 1,
+    "word": "Accurate",
+    "meaning": "Free from mistakes",
+    "sentence": "Give an accurate answer in class."
+  },
+  {
+    "class": 3,
+    "slNo": 2,
+    "word": "Adapt",
+    "meaning": "To adjust to new situations",
+    "sentence": "We adapt to new learning every day."
+  },
+  {
+    "class": 3,
+    "slNo": 3,
+    "word": "Admire",
+    "meaning": "To respect greatly",
+    "sentence": "I admire my teacher's dedication."
+  },
+  {
+    "class": 3,
+    "slNo": 4,
+    "word": "Adventure",
+    "meaning": "An exciting experience",
+    "sentence": "Every book is an adventure."
+  },
+  {
+    "class": 3,
+    "slNo": 5,
+    "word": "Ambition",
+    "meaning": "A strong desire to achieve",
+    "sentence": "Her ambition is to become a doctor."
+  },
+  {
+    "class": 3,
+    "slNo": 6,
+    "word": "Appreciate",
+    "meaning": "To value or be thankful",
+    "sentence": "We appreciate everyone's efforts."
+  },
+  {
+    "class": 3,
+    "slNo": 7,
+    "word": "Brisk",
+    "meaning": "Quick and active",
+    "sentence": "We took a brisk walk in the morning."
+  },
+  {
+    "class": 3,
+    "slNo": 8,
+    "word": "Brilliant",
+    "meaning": "Very intelligent",
+    "sentence": "She shared a brilliant idea."
+  },
+  {
+    "class": 3,
+    "slNo": 9,
+    "word": "Calm",
+    "meaning": "Peaceful and relaxed",
+    "sentence": "Stay calm during exams."
+  },
+  {
+    "class": 3,
+    "slNo": 10,
+    "word": "Challenge",
+    "meaning": "A difficult task",
+    "sentence": "Every challenge teaches us something new."
+  },
+  {
+    "class": 3,
+    "slNo": 11,
+    "word": "Character",
+    "meaning": "Moral qualities",
+    "sentence": "Good character is true success."
+  },
+  {
+    "class": 3,
+    "slNo": 12,
+    "word": "Clever",
+    "meaning": "Quick to understand",
+    "sentence": "The clever student solved the puzzle."
+  },
+  {
+    "class": 3,
+    "slNo": 13,
+    "word": "Comfort",
+    "meaning": "A feeling of ease",
+    "sentence": "Kind words bring comfort."
+  },
+  {
+    "class": 3,
+    "slNo": 14,
+    "word": "Communicate",
+    "meaning": "To share ideas",
+    "sentence": "Communicate clearly with others."
+  },
+  {
+    "class": 3,
+    "slNo": 15,
+    "word": "Companion",
+    "meaning": "A friend",
+    "sentence": "A good book is a wonderful companion."
+  },
+  {
+    "class": 3,
+    "slNo": 16,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence helps us speak well."
+  },
+  {
+    "class": 3,
+    "slNo": 17,
+    "word": "Cooperate",
+    "meaning": "Work together",
+    "sentence": "Cooperate with your classmates."
+  },
+  {
+    "class": 3,
+    "slNo": 18,
+    "word": "Creative",
+    "meaning": "Full of new ideas",
+    "sentence": "Creative thinking solves problems."
+  },
+  {
+    "class": 3,
+    "slNo": 19,
+    "word": "Curiosity",
+    "meaning": "A desire to know",
+    "sentence": "Curiosity leads to discovery."
+  },
+  {
+    "class": 3,
+    "slNo": 20,
+    "word": "Decide",
+    "meaning": "To make a choice",
+    "sentence": "Think carefully before you decide."
+  },
+  {
+    "class": 3,
+    "slNo": 21,
+    "word": "Delight",
+    "meaning": "Great happiness",
+    "sentence": "Helping others is a delight."
+  },
+  {
+    "class": 3,
+    "slNo": 22,
+    "word": "Determined",
+    "meaning": "Strongly decided",
+    "sentence": "She is determined to succeed."
+  },
+  {
+    "class": 3,
+    "slNo": 23,
+    "word": "Discover",
+    "meaning": "To find something new",
+    "sentence": "Scientists discover amazing facts."
+  },
+  {
+    "class": 3,
+    "slNo": 24,
+    "word": "Dream",
+    "meaning": "A future goal",
+    "sentence": "Dream big and work hard."
+  },
+  {
+    "class": 3,
+    "slNo": 25,
+    "word": "Effort",
+    "meaning": "Hard work",
+    "sentence": "Every effort brings progress."
+  },
+  {
+    "class": 3,
+    "slNo": 26,
+    "word": "Encourage",
+    "meaning": "To give confidence",
+    "sentence": "Encourage your friends to do their best."
+  },
+  {
+    "class": 3,
+    "slNo": 27,
+    "word": "Energy",
+    "meaning": "Strength to work",
+    "sentence": "Healthy food gives us energy."
+  },
+  {
+    "class": 3,
+    "slNo": 28,
+    "word": "Equal",
+    "meaning": "The same",
+    "sentence": "Treat everyone as equal."
+  },
+  {
+    "class": 3,
+    "slNo": 29,
+    "word": "Explore",
+    "meaning": "To learn by looking around",
+    "sentence": "Explore the wonders of nature."
+  },
+  {
+    "class": 3,
+    "slNo": 30,
+    "word": "Fair",
+    "meaning": "Just and honest",
+    "sentence": "Always play fair."
+  },
+  {
+    "class": 3,
+    "slNo": 31,
+    "word": "Focus",
+    "meaning": "To pay full attention",
+    "sentence": "Focus on today's lesson."
+  },
+  {
+    "class": 3,
+    "slNo": 32,
+    "word": "Forgive",
+    "meaning": "To stop being angry",
+    "sentence": "Forgive and move forward."
+  },
+  {
+    "class": 3,
+    "slNo": 33,
+    "word": "Generous",
+    "meaning": "Ready to share",
+    "sentence": "A generous child helps others."
+  },
+  {
+    "class": 3,
+    "slNo": 34,
+    "word": "Gentle",
+    "meaning": "Kind and soft",
+    "sentence": "Use a gentle voice."
+  },
+  {
+    "class": 3,
+    "slNo": 35,
+    "word": "Grateful",
+    "meaning": "Thankful",
+    "sentence": "Be grateful for your blessings."
+  },
+  {
+    "class": 3,
+    "slNo": 36,
+    "word": "Habit",
+    "meaning": "Something done regularly",
+    "sentence": "Reading is a good habit."
+  },
+  {
+    "class": 3,
+    "slNo": 37,
+    "word": "Harmony",
+    "meaning": "Peaceful living",
+    "sentence": "Harmony makes our school happy."
+  },
+  {
+    "class": 3,
+    "slNo": 38,
+    "word": "Helpful",
+    "meaning": "Ready to help",
+    "sentence": "Helpful students make good friends."
+  },
+  {
+    "class": 3,
+    "slNo": 39,
+    "word": "Honour",
+    "meaning": "Great respect",
+    "sentence": "Honour our National Flag."
+  },
+  {
+    "class": 3,
+    "slNo": 40,
+    "word": "Hope",
+    "meaning": "A positive feeling",
+    "sentence": "Hope gives us strength."
+  },
+  {
+    "class": 3,
+    "slNo": 41,
+    "word": "Imagine",
+    "meaning": "To create in your mind",
+    "sentence": "Imagine a cleaner world."
+  },
+  {
+    "class": 3,
+    "slNo": 42,
+    "word": "Improve",
+    "meaning": "To become better",
+    "sentence": "Improve yourself every day."
+  },
+  {
+    "class": 3,
+    "slNo": 43,
+    "word": "Inspire",
+    "meaning": "To encourage",
+    "sentence": "Good leaders inspire others."
+  },
+  {
+    "class": 3,
+    "slNo": 44,
+    "word": "Journey",
+    "meaning": "A trip or progress",
+    "sentence": "Learning is a lifelong journey."
+  },
+  {
+    "class": 3,
+    "slNo": 45,
+    "word": "Joyful",
+    "meaning": "Very happy",
+    "sentence": "The children felt joyful."
+  },
+  {
+    "class": 3,
+    "slNo": 46,
+    "word": "Justice",
+    "meaning": "Fair treatment",
+    "sentence": "Justice means being fair."
+  },
+  {
+    "class": 3,
+    "slNo": 47,
+    "word": "Knowledge",
+    "meaning": "Information we learn",
+    "sentence": "Knowledge is our greatest wealth."
+  },
+  {
+    "class": 3,
+    "slNo": 48,
+    "word": "Leader",
+    "meaning": "One who guides",
+    "sentence": "A leader serves others."
+  },
+  {
+    "class": 3,
+    "slNo": 49,
+    "word": "Library",
+    "meaning": "A place with books",
+    "sentence": "Visit the library often."
+  },
+  {
+    "class": 3,
+    "slNo": 50,
+    "word": "Meaningful",
+    "meaning": "Having importance",
+    "sentence": "Do something meaningful today."
+  },
+  {
+    "class": 3,
+    "slNo": 51,
+    "word": "Motivate",
+    "meaning": "To encourage",
+    "sentence": "Teachers motivate students."
+  },
+  {
+    "class": 3,
+    "slNo": 52,
+    "word": "Nature",
+    "meaning": "The world around us",
+    "sentence": "Protect nature every day."
+  },
+  {
+    "class": 3,
+    "slNo": 53,
+    "word": "Observe",
+    "meaning": "To watch carefully",
+    "sentence": "Observe the experiment closely."
+  },
+  {
+    "class": 3,
+    "slNo": 54,
+    "word": "Opportunity",
+    "meaning": "A good chance",
+    "sentence": "Every day is a new opportunity."
+  },
+  {
+    "class": 3,
+    "slNo": 55,
+    "word": "Optimistic",
+    "meaning": "Hopeful",
+    "sentence": "Stay optimistic in every situation."
+  },
+  {
+    "class": 3,
+    "slNo": 56,
+    "word": "Organize",
+    "meaning": "Arrange properly",
+    "sentence": "Organize your books neatly."
+  },
+  {
+    "class": 3,
+    "slNo": 57,
+    "word": "Patient",
+    "meaning": "Able to wait calmly",
+    "sentence": "Be patient while learning."
+  },
+  {
+    "class": 3,
+    "slNo": 58,
+    "word": "Peace",
+    "meaning": "A state of calm",
+    "sentence": "Peace begins with kindness."
+  },
+  {
+    "class": 3,
+    "slNo": 59,
+    "word": "Persevere",
+    "meaning": "Keep trying",
+    "sentence": "Persevere until you succeed."
+  },
+  {
+    "class": 3,
+    "slNo": 60,
+    "word": "Polite",
+    "meaning": "Having good manners",
+    "sentence": "Always be polite."
+  },
+  {
+    "class": 3,
+    "slNo": 61,
+    "word": "Positive",
+    "meaning": "Hopeful and confident",
+    "sentence": "Keep a positive attitude."
+  },
+  {
+    "class": 3,
+    "slNo": 62,
+    "word": "Practice",
+    "meaning": "To do repeatedly",
+    "sentence": "Practice improves skills."
+  },
+  {
+    "class": 3,
+    "slNo": 63,
+    "word": "Precious",
+    "meaning": "Very valuable",
+    "sentence": "Time is precious."
+  },
+  {
+    "class": 3,
+    "slNo": 64,
+    "word": "Prepare",
+    "meaning": "To get ready",
+    "sentence": "Prepare well for tomorrow."
+  },
+  {
+    "class": 3,
+    "slNo": 65,
+    "word": "Proud",
+    "meaning": "Feeling happy about success",
+    "sentence": "We are proud of our school."
+  },
+  {
+    "class": 3,
+    "slNo": 66,
+    "word": "Protect",
+    "meaning": "Keep safe",
+    "sentence": "Protect the environment."
+  },
+  {
+    "class": 3,
+    "slNo": 67,
+    "word": "Purpose",
+    "meaning": "The reason for doing something",
+    "sentence": "Study with a clear purpose."
+  },
+  {
+    "class": 3,
+    "slNo": 68,
+    "word": "Question",
+    "meaning": "Something asked to learn",
+    "sentence": "Ask meaningful questions."
+  },
+  {
+    "class": 3,
+    "slNo": 69,
+    "word": "Respect",
+    "meaning": "To show honour",
+    "sentence": "Respect every person."
+  },
+  {
+    "class": 3,
+    "slNo": 70,
+    "word": "Responsible",
+    "meaning": "Doing your duty",
+    "sentence": "Be responsible for your actions."
+  },
+  {
+    "class": 3,
+    "slNo": 71,
+    "word": "Science",
+    "meaning": "The study of nature",
+    "sentence": "Science explains many wonders."
+  },
+  {
+    "class": 3,
+    "slNo": 72,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Her sincere effort was appreciated."
+  },
+  {
+    "class": 3,
+    "slNo": 73,
+    "word": "Solution",
+    "meaning": "An answer to a problem",
+    "sentence": "Find a creative solution."
+  },
+  {
+    "class": 3,
+    "slNo": 74,
+    "word": "Strength",
+    "meaning": "Power",
+    "sentence": "Knowledge is our strength."
+  },
+  {
+    "class": 3,
+    "slNo": 75,
+    "word": "Success",
+    "meaning": "Achievement of a goal",
+    "sentence": "Success comes through effort."
+  },
+  {
+    "class": 3,
+    "slNo": 76,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Everyone has a special talent."
+  },
+  {
+    "class": 3,
+    "slNo": 77,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork leads to success."
+  },
+  {
+    "class": 3,
+    "slNo": 78,
+    "word": "Thoughtful",
+    "meaning": "Thinking of others",
+    "sentence": "Be thoughtful and caring."
+  },
+  {
+    "class": 3,
+    "slNo": 79,
+    "word": "Together",
+    "meaning": "With one another",
+    "sentence": "Together we achieve more."
+  },
+  {
+    "class": 3,
+    "slNo": 80,
+    "word": "Truth",
+    "meaning": "What is correct",
+    "sentence": "Always speak the truth."
+  },
+  {
+    "class": 3,
+    "slNo": 81,
+    "word": "Understand",
+    "meaning": "To know clearly",
+    "sentence": "Understand before answering."
+  },
+  {
+    "class": 3,
+    "slNo": 82,
+    "word": "Unique",
+    "meaning": "One of a kind",
+    "sentence": "Every child is unique."
+  },
+  {
+    "class": 3,
+    "slNo": 83,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity is our strength."
+  },
+  {
+    "class": 3,
+    "slNo": 84,
+    "word": "Value",
+    "meaning": "Something important",
+    "sentence": "Value your education."
+  },
+  {
+    "class": 3,
+    "slNo": 85,
+    "word": "Victory",
+    "meaning": "Success in a competition",
+    "sentence": "Victory follows hard work."
+  },
+  {
+    "class": 3,
+    "slNo": 86,
+    "word": "Vision",
+    "meaning": "A clear idea for the future",
+    "sentence": "Have a vision for success."
+  },
+  {
+    "class": 3,
+    "slNo": 87,
+    "word": "Volunteer",
+    "meaning": "One who helps willingly",
+    "sentence": "Many students volunteer to help."
+  },
+  {
+    "class": 3,
+    "slNo": 88,
+    "word": "Warmth",
+    "meaning": "Kindness and friendliness",
+    "sentence": "Show warmth to everyone."
+  },
+  {
+    "class": 3,
+    "slNo": 89,
+    "word": "Welcome",
+    "meaning": "To greet warmly",
+    "sentence": "Welcome new friends with a smile."
+  },
+  {
+    "class": 3,
+    "slNo": 90,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows with learning."
+  },
+  {
+    "class": 3,
+    "slNo": 91,
+    "word": "Wonder",
+    "meaning": "A feeling of amazement",
+    "sentence": "Nature fills us with wonder."
+  },
+  {
+    "class": 3,
+    "slNo": 92,
+    "word": "Zeal",
+    "meaning": "Great enthusiasm",
+    "sentence": "Study with zeal."
+  },
+  {
+    "class": 3,
+    "slNo": 93,
+    "word": "Achieve",
+    "meaning": "To reach a goal",
+    "sentence": "Achieve your dreams through effort."
+  },
+  {
+    "class": 3,
+    "slNo": 94,
+    "word": "Balance",
+    "meaning": "Keeping things equal",
+    "sentence": "Balance study and play."
+  },
+  {
+    "class": 3,
+    "slNo": 95,
+    "word": "Bright",
+    "meaning": "Full of hope",
+    "sentence": "Build a bright future."
+  },
+  {
+    "class": 3,
+    "slNo": 96,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion makes us better people."
+  },
+  {
+    "class": 3,
+    "slNo": 97,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline leads to excellence."
+  },
+  {
+    "class": 3,
+    "slNo": 98,
+    "word": "Excellence",
+    "meaning": "Being the best you can",
+    "sentence": "Aim for excellence every day."
+  },
+  {
+    "class": 3,
+    "slNo": 99,
+    "word": "Integrity",
+    "meaning": "Doing the right thing",
+    "sentence": "Integrity earns lifelong respect."
+  },
+  {
+    "class": 3,
+    "slNo": 100,
+    "word": "Resilience",
+    "meaning": "Ability to recover quickly",
+    "sentence": "Resilience helps us overcome challenges."
+  },
+  {
+    "class": 4,
+    "slNo": 1,
+    "word": "Abundant",
+    "meaning": "Available in large amounts",
+    "sentence": "India has abundant cultural heritage."
+  },
+  {
+    "class": 4,
+    "slNo": 2,
+    "word": "Accomplish",
+    "meaning": "To complete successfully",
+    "sentence": "We can accomplish our goals through hard work."
+  },
+  {
+    "class": 4,
+    "slNo": 3,
+    "word": "Admirable",
+    "meaning": "Deserving respect",
+    "sentence": "Her admirable honesty inspired everyone."
+  },
+  {
+    "class": 4,
+    "slNo": 4,
+    "word": "Analyze",
+    "meaning": "To examine carefully",
+    "sentence": "Analyze the problem before answering."
+  },
+  {
+    "class": 4,
+    "slNo": 5,
+    "word": "Aspiration",
+    "meaning": "A strong ambition",
+    "sentence": "His aspiration is to become an engineer."
+  },
+  {
+    "class": 4,
+    "slNo": 6,
+    "word": "Authentic",
+    "meaning": "Real and genuine",
+    "sentence": "Always share authentic information."
+  },
+  {
+    "class": 4,
+    "slNo": 7,
+    "word": "Balance",
+    "meaning": "Keeping things in harmony",
+    "sentence": "Balance studies with recreation."
+  },
+  {
+    "class": 4,
+    "slNo": 8,
+    "word": "Beneficial",
+    "meaning": "Helpful and useful",
+    "sentence": "Reading is beneficial for everyone."
+  },
+  {
+    "class": 4,
+    "slNo": 9,
+    "word": "Capability",
+    "meaning": "Ability to do something",
+    "sentence": "Every child has great capability."
+  },
+  {
+    "class": 4,
+    "slNo": 10,
+    "word": "Challenge",
+    "meaning": "A demanding task",
+    "sentence": "Face every challenge with courage."
+  },
+  {
+    "class": 4,
+    "slNo": 11,
+    "word": "Character",
+    "meaning": "Moral qualities",
+    "sentence": "Good character is life's greatest wealth."
+  },
+  {
+    "class": 4,
+    "slNo": 12,
+    "word": "Collaborate",
+    "meaning": "To work together",
+    "sentence": "Students collaborate on science projects."
+  },
+  {
+    "class": 4,
+    "slNo": 13,
+    "word": "Commitment",
+    "meaning": "Dedication to a task",
+    "sentence": "Success requires commitment."
+  },
+  {
+    "class": 4,
+    "slNo": 14,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion makes society better."
+  },
+  {
+    "class": 4,
+    "slNo": 15,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence grows with preparation."
+  },
+  {
+    "class": 4,
+    "slNo": 16,
+    "word": "Contribute",
+    "meaning": "To give or help",
+    "sentence": "Everyone can contribute to society."
+  },
+  {
+    "class": 4,
+    "slNo": 17,
+    "word": "Cooperation",
+    "meaning": "Working together",
+    "sentence": "Cooperation brings success."
+  },
+  {
+    "class": 4,
+    "slNo": 18,
+    "word": "Creative",
+    "meaning": "Having original ideas",
+    "sentence": "Creative thinking solves problems."
+  },
+  {
+    "class": 4,
+    "slNo": 19,
+    "word": "Curiosity",
+    "meaning": "Desire to know",
+    "sentence": "Curiosity leads to discovery."
+  },
+  {
+    "class": 4,
+    "slNo": 20,
+    "word": "Dedication",
+    "meaning": "Devotion to work",
+    "sentence": "Dedication leads to excellence."
+  },
+  {
+    "class": 4,
+    "slNo": 21,
+    "word": "Determination",
+    "meaning": "Firm decision to succeed",
+    "sentence": "Determination overcomes difficulties."
+  },
+  {
+    "class": 4,
+    "slNo": 22,
+    "word": "Dignity",
+    "meaning": "Self-respect",
+    "sentence": "Treat everyone with dignity."
+  },
+  {
+    "class": 4,
+    "slNo": 23,
+    "word": "Discover",
+    "meaning": "To find something new",
+    "sentence": "Scientists discover new ideas."
+  },
+  {
+    "class": 4,
+    "slNo": 24,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline builds success."
+  },
+  {
+    "class": 4,
+    "slNo": 25,
+    "word": "Diverse",
+    "meaning": "Having variety",
+    "sentence": "India is a diverse nation."
+  },
+  {
+    "class": 4,
+    "slNo": 26,
+    "word": "Dynamic",
+    "meaning": "Energetic and active",
+    "sentence": "She is a dynamic leader."
+  },
+  {
+    "class": 4,
+    "slNo": 27,
+    "word": "Educate",
+    "meaning": "To teach",
+    "sentence": "Books educate and inspire us."
+  },
+  {
+    "class": 4,
+    "slNo": 28,
+    "word": "Efficient",
+    "meaning": "Working well without waste",
+    "sentence": "An efficient plan saves time."
+  },
+  {
+    "class": 4,
+    "slNo": 29,
+    "word": "Empathy",
+    "meaning": "Understanding others' feelings",
+    "sentence": "Empathy builds friendships."
+  },
+  {
+    "class": 4,
+    "slNo": 30,
+    "word": "Encourage",
+    "meaning": "To inspire confidence",
+    "sentence": "Encourage your classmates."
+  },
+  {
+    "class": 4,
+    "slNo": 31,
+    "word": "Endeavour",
+    "meaning": "A sincere effort",
+    "sentence": "Every endeavour teaches something."
+  },
+  {
+    "class": 4,
+    "slNo": 32,
+    "word": "Enthusiasm",
+    "meaning": "Great interest",
+    "sentence": "Learn with enthusiasm."
+  },
+  {
+    "class": 4,
+    "slNo": 33,
+    "word": "Equality",
+    "meaning": "Treating everyone fairly",
+    "sentence": "Equality strengthens society."
+  },
+  {
+    "class": 4,
+    "slNo": 34,
+    "word": "Essential",
+    "meaning": "Very important",
+    "sentence": "Clean water is essential."
+  },
+  {
+    "class": 4,
+    "slNo": 35,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide our actions."
+  },
+  {
+    "class": 4,
+    "slNo": 36,
+    "word": "Excellence",
+    "meaning": "The highest quality",
+    "sentence": "Aim for excellence every day."
+  },
+  {
+    "class": 4,
+    "slNo": 37,
+    "word": "Explore",
+    "meaning": "To investigate",
+    "sentence": "Explore new ideas."
+  },
+  {
+    "class": 4,
+    "slNo": 38,
+    "word": "Flexible",
+    "meaning": "Able to adapt",
+    "sentence": "Be flexible when learning."
+  },
+  {
+    "class": 4,
+    "slNo": 39,
+    "word": "Fortunate",
+    "meaning": "Lucky",
+    "sentence": "We are fortunate to receive education."
+  },
+  {
+    "class": 4,
+    "slNo": 40,
+    "word": "Generosity",
+    "meaning": "Willingness to give",
+    "sentence": "Generosity spreads happiness."
+  },
+  {
+    "class": 4,
+    "slNo": 41,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Express gratitude daily."
+  },
+  {
+    "class": 4,
+    "slNo": 42,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony keeps our school joyful."
+  },
+  {
+    "class": 4,
+    "slNo": 43,
+    "word": "Honour",
+    "meaning": "Great respect",
+    "sentence": "Honour our national symbols."
+  },
+  {
+    "class": 4,
+    "slNo": 44,
+    "word": "Humility",
+    "meaning": "Being modest",
+    "sentence": "Humility is a true strength."
+  },
+  {
+    "class": 4,
+    "slNo": 45,
+    "word": "Imagination",
+    "meaning": "Creative thinking",
+    "sentence": "Imagination creates inventions."
+  },
+  {
+    "class": 4,
+    "slNo": 46,
+    "word": "Improve",
+    "meaning": "To become better",
+    "sentence": "Improve yourself each day."
+  },
+  {
+    "class": 4,
+    "slNo": 47,
+    "word": "Independent",
+    "meaning": "Able to work alone",
+    "sentence": "Become an independent learner."
+  },
+  {
+    "class": 4,
+    "slNo": 48,
+    "word": "Influence",
+    "meaning": "To affect others",
+    "sentence": "Good habits influence friends."
+  },
+  {
+    "class": 4,
+    "slNo": 49,
+    "word": "Inspire",
+    "meaning": "To motivate",
+    "sentence": "Great teachers inspire students."
+  },
+  {
+    "class": 4,
+    "slNo": 50,
+    "word": "Integrity",
+    "meaning": "Honesty and strong values",
+    "sentence": "Integrity earns lifelong trust."
+  },
+  {
+    "class": 4,
+    "slNo": 51,
+    "word": "Intelligent",
+    "meaning": "Quick to understand",
+    "sentence": "She is an intelligent learner."
+  },
+  {
+    "class": 4,
+    "slNo": 52,
+    "word": "Journey",
+    "meaning": "A path of progress",
+    "sentence": "Education is a lifelong journey."
+  },
+  {
+    "class": 4,
+    "slNo": 53,
+    "word": "Justice",
+    "meaning": "Fairness",
+    "sentence": "Justice means treating everyone equally."
+  },
+  {
+    "class": 4,
+    "slNo": 54,
+    "word": "Knowledge",
+    "meaning": "Understanding gained through learning",
+    "sentence": "Knowledge is true wealth."
+  },
+  {
+    "class": 4,
+    "slNo": 55,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 4,
+    "slNo": 56,
+    "word": "Meaningful",
+    "meaning": "Having purpose",
+    "sentence": "Do something meaningful today."
+  },
+  {
+    "class": 4,
+    "slNo": 57,
+    "word": "Motivate",
+    "meaning": "To encourage",
+    "sentence": "Parents motivate children."
+  },
+  {
+    "class": 4,
+    "slNo": 58,
+    "word": "Opportunity",
+    "meaning": "A good chance",
+    "sentence": "Every day offers an opportunity."
+  },
+  {
+    "class": 4,
+    "slNo": 59,
+    "word": "Optimistic",
+    "meaning": "Hopeful",
+    "sentence": "Stay optimistic in difficult times."
+  },
+  {
+    "class": 4,
+    "slNo": 60,
+    "word": "Organize",
+    "meaning": "Arrange properly",
+    "sentence": "Organize your work neatly."
+  },
+  {
+    "class": 4,
+    "slNo": 61,
+    "word": "Patience",
+    "meaning": "Ability to wait calmly",
+    "sentence": "Patience leads to better decisions."
+  },
+  {
+    "class": 4,
+    "slNo": 62,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance brings success."
+  },
+  {
+    "class": 4,
+    "slNo": 63,
+    "word": "Positive",
+    "meaning": "Hopeful and constructive",
+    "sentence": "Keep a positive attitude."
+  },
+  {
+    "class": 4,
+    "slNo": 64,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Everyone has great potential."
+  },
+  {
+    "class": 4,
+    "slNo": 65,
+    "word": "Precious",
+    "meaning": "Very valuable",
+    "sentence": "Time is precious."
+  },
+  {
+    "class": 4,
+    "slNo": 66,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation builds confidence."
+  },
+  {
+    "class": 4,
+    "slNo": 67,
+    "word": "Progress",
+    "meaning": "Improvement over time",
+    "sentence": "Small progress matters."
+  },
+  {
+    "class": 4,
+    "slNo": 68,
+    "word": "Prosper",
+    "meaning": "To grow successfully",
+    "sentence": "Hard work helps us prosper."
+  },
+  {
+    "class": 4,
+    "slNo": 69,
+    "word": "Purpose",
+    "meaning": "Reason for doing something",
+    "sentence": "Study with a clear purpose."
+  },
+  {
+    "class": 4,
+    "slNo": 70,
+    "word": "Respect",
+    "meaning": "Showing honour",
+    "sentence": "Respect everyone equally."
+  },
+  {
+    "class": 4,
+    "slNo": 71,
+    "word": "Responsible",
+    "meaning": "Reliable in duties",
+    "sentence": "Be responsible for your actions."
+  },
+  {
+    "class": 4,
+    "slNo": 72,
+    "word": "Scientific",
+    "meaning": "Related to science",
+    "sentence": "Use a scientific approach."
+  },
+  {
+    "class": 4,
+    "slNo": 73,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "She made a sincere apology."
+  },
+  {
+    "class": 4,
+    "slNo": 74,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Find a practical solution."
+  },
+  {
+    "class": 4,
+    "slNo": 75,
+    "word": "Spirit",
+    "meaning": "Attitude and enthusiasm",
+    "sentence": "Sports build team spirit."
+  },
+  {
+    "class": 4,
+    "slNo": 76,
+    "word": "Strategy",
+    "meaning": "A careful plan",
+    "sentence": "Use a good strategy."
+  },
+  {
+    "class": 4,
+    "slNo": 77,
+    "word": "Success",
+    "meaning": "Achievement of a goal",
+    "sentence": "Success rewards effort."
+  },
+  {
+    "class": 4,
+    "slNo": 78,
+    "word": "Support",
+    "meaning": "To help",
+    "sentence": "Support your friends."
+  },
+  {
+    "class": 4,
+    "slNo": 79,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Every student has talent."
+  },
+  {
+    "class": 4,
+    "slNo": 80,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork achieves more."
+  },
+  {
+    "class": 4,
+    "slNo": 81,
+    "word": "Thoughtful",
+    "meaning": "Showing care",
+    "sentence": "Be thoughtful toward others."
+  },
+  {
+    "class": 4,
+    "slNo": 82,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes peace."
+  },
+  {
+    "class": 4,
+    "slNo": 83,
+    "word": "Understanding",
+    "meaning": "Knowledge and sympathy",
+    "sentence": "Understanding builds trust."
+  },
+  {
+    "class": 4,
+    "slNo": 84,
+    "word": "Unique",
+    "meaning": "One of a kind",
+    "sentence": "Each child is unique."
+  },
+  {
+    "class": 4,
+    "slNo": 85,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity is our strength."
+  },
+  {
+    "class": 4,
+    "slNo": 86,
+    "word": "Value",
+    "meaning": "Importance",
+    "sentence": "Value your education."
+  },
+  {
+    "class": 4,
+    "slNo": 87,
+    "word": "Victory",
+    "meaning": "Success",
+    "sentence": "Victory follows perseverance."
+  },
+  {
+    "class": 4,
+    "slNo": 88,
+    "word": "Vision",
+    "meaning": "Clear future goal",
+    "sentence": "Have a vision for success."
+  },
+  {
+    "class": 4,
+    "slNo": 89,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer during school activities."
+  },
+  {
+    "class": 4,
+    "slNo": 90,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows with experience."
+  },
+  {
+    "class": 4,
+    "slNo": 91,
+    "word": "Wonder",
+    "meaning": "A feeling of amazement",
+    "sentence": "Science fills us with wonder."
+  },
+  {
+    "class": 4,
+    "slNo": 92,
+    "word": "Zealous",
+    "meaning": "Full of enthusiasm",
+    "sentence": "Be zealous in learning."
+  },
+  {
+    "class": 4,
+    "slNo": 93,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Celebrate every achievement."
+  },
+  {
+    "class": 4,
+    "slNo": 94,
+    "word": "Brilliance",
+    "meaning": "Exceptional intelligence",
+    "sentence": "Brilliance grows through practice."
+  },
+  {
+    "class": 4,
+    "slNo": 95,
+    "word": "Citizenship",
+    "meaning": "Duties of a citizen",
+    "sentence": "Good citizenship benefits the nation."
+  },
+  {
+    "class": 4,
+    "slNo": 96,
+    "word": "Devotion",
+    "meaning": "Deep commitment",
+    "sentence": "Devotion leads to mastery."
+  },
+  {
+    "class": 4,
+    "slNo": 97,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation changes the future."
+  },
+  {
+    "class": 4,
+    "slNo": 98,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience helps us face setbacks."
+  },
+  {
+    "class": 4,
+    "slNo": 99,
+    "word": "Stewardship",
+    "meaning": "Responsible care",
+    "sentence": "Environmental stewardship is important."
+  },
+  {
+    "class": 4,
+    "slNo": 100,
+    "word": "Visionary",
+    "meaning": "Having great ideas",
+    "sentence": "A visionary thinks ahead."
+  },
+  {
+    "class": 5,
+    "slNo": 1,
+    "word": "Abide",
+    "meaning": "To accept or follow",
+    "sentence": "We should abide by school rules."
+  },
+  {
+    "class": 5,
+    "slNo": 2,
+    "word": "Acclaim",
+    "meaning": "Praise and appreciation",
+    "sentence": "The young scientist received great acclaim."
+  },
+  {
+    "class": 5,
+    "slNo": 3,
+    "word": "Acumen",
+    "meaning": "Ability to make good decisions",
+    "sentence": "Mathematical acumen improves with practice."
+  },
+  {
+    "class": 5,
+    "slNo": 4,
+    "word": "Adaptable",
+    "meaning": "Able to adjust easily",
+    "sentence": "An adaptable student learns quickly."
+  },
+  {
+    "class": 5,
+    "slNo": 5,
+    "word": "Advocate",
+    "meaning": "To support a cause",
+    "sentence": "We should advocate cleanliness."
+  },
+  {
+    "class": 5,
+    "slNo": 6,
+    "word": "Ambitious",
+    "meaning": "Having big goals",
+    "sentence": "She is ambitious and studies sincerely."
+  },
+  {
+    "class": 5,
+    "slNo": 7,
+    "word": "Analytical",
+    "meaning": "Able to examine carefully",
+    "sentence": "Analytical thinking solves difficult problems."
+  },
+  {
+    "class": 5,
+    "slNo": 8,
+    "word": "Appreciation",
+    "meaning": "Recognition and gratitude",
+    "sentence": "Show appreciation for every helping hand."
+  },
+  {
+    "class": 5,
+    "slNo": 9,
+    "word": "Authenticity",
+    "meaning": "Being genuine",
+    "sentence": "Authenticity builds trust."
+  },
+  {
+    "class": 5,
+    "slNo": 10,
+    "word": "Awareness",
+    "meaning": "Knowledge about something",
+    "sentence": "Environmental awareness is essential."
+  },
+  {
+    "class": 5,
+    "slNo": 11,
+    "word": "Balanced",
+    "meaning": "Well organized",
+    "sentence": "A balanced routine keeps us healthy."
+  },
+  {
+    "class": 5,
+    "slNo": 12,
+    "word": "Beneficial",
+    "meaning": "Helpful",
+    "sentence": "Reading is beneficial for every learner."
+  },
+  {
+    "class": 5,
+    "slNo": 13,
+    "word": "Capability",
+    "meaning": "Natural ability",
+    "sentence": "Every child has the capability to succeed."
+  },
+  {
+    "class": 5,
+    "slNo": 14,
+    "word": "Collaboration",
+    "meaning": "Working together",
+    "sentence": "Collaboration leads to better ideas."
+  },
+  {
+    "class": 5,
+    "slNo": 15,
+    "word": "Commitment",
+    "meaning": "Strong dedication",
+    "sentence": "Commitment brings success."
+  },
+  {
+    "class": 5,
+    "slNo": 16,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion strengthens humanity."
+  },
+  {
+    "class": 5,
+    "slNo": 17,
+    "word": "Competence",
+    "meaning": "Ability to do something well",
+    "sentence": "Practice develops competence."
+  },
+  {
+    "class": 5,
+    "slNo": 18,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence grows through preparation."
+  },
+  {
+    "class": 5,
+    "slNo": 19,
+    "word": "Conservation",
+    "meaning": "Protection of resources",
+    "sentence": "Water conservation is everyone's duty."
+  },
+  {
+    "class": 5,
+    "slNo": 20,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Give constructive suggestions."
+  },
+  {
+    "class": 5,
+    "slNo": 21,
+    "word": "Contribution",
+    "meaning": "Something given to help",
+    "sentence": "Every student can make a contribution."
+  },
+  {
+    "class": 5,
+    "slNo": 22,
+    "word": "Cooperation",
+    "meaning": "Working together",
+    "sentence": "Cooperation builds strong teams."
+  },
+  {
+    "class": 5,
+    "slNo": 23,
+    "word": "Courtesy",
+    "meaning": "Polite behaviour",
+    "sentence": "Courtesy reflects good values."
+  },
+  {
+    "class": 5,
+    "slNo": 24,
+    "word": "Credible",
+    "meaning": "Believable and trustworthy",
+    "sentence": "Use credible sources of information."
+  },
+  {
+    "class": 5,
+    "slNo": 25,
+    "word": "Curiosity",
+    "meaning": "Desire to learn",
+    "sentence": "Curiosity leads to discovery."
+  },
+  {
+    "class": 5,
+    "slNo": 26,
+    "word": "Dedication",
+    "meaning": "Devotion to work",
+    "sentence": "Dedication brings excellence."
+  },
+  {
+    "class": 5,
+    "slNo": 27,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes obstacles."
+  },
+  {
+    "class": 5,
+    "slNo": 28,
+    "word": "Dignity",
+    "meaning": "Self-respect",
+    "sentence": "Treat every person with dignity."
+  },
+  {
+    "class": 5,
+    "slNo": 29,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline is the key to achievement."
+  },
+  {
+    "class": 5,
+    "slNo": 30,
+    "word": "Diversity",
+    "meaning": "Variety and differences",
+    "sentence": "India celebrates diversity."
+  },
+  {
+    "class": 5,
+    "slNo": 31,
+    "word": "Efficiency",
+    "meaning": "Doing work well",
+    "sentence": "Efficiency saves time and effort."
+  },
+  {
+    "class": 5,
+    "slNo": 32,
+    "word": "Empathy",
+    "meaning": "Understanding others' feelings",
+    "sentence": "Empathy builds friendships."
+  },
+  {
+    "class": 5,
+    "slNo": 33,
+    "word": "Encourage",
+    "meaning": "To motivate",
+    "sentence": "Encourage others to do their best."
+  },
+  {
+    "class": 5,
+    "slNo": 34,
+    "word": "Endurance",
+    "meaning": "Ability to continue",
+    "sentence": "Endurance helps in sports and studies."
+  },
+  {
+    "class": 5,
+    "slNo": 35,
+    "word": "Enthusiasm",
+    "meaning": "Great interest",
+    "sentence": "Learn with enthusiasm."
+  },
+  {
+    "class": 5,
+    "slNo": 36,
+    "word": "Equality",
+    "meaning": "Fair treatment",
+    "sentence": "Equality is an important value."
+  },
+  {
+    "class": 5,
+    "slNo": 37,
+    "word": "Ethical",
+    "meaning": "Morally right",
+    "sentence": "Make ethical choices."
+  },
+  {
+    "class": 5,
+    "slNo": 38,
+    "word": "Excellence",
+    "meaning": "The highest quality",
+    "sentence": "Aim for excellence."
+  },
+  {
+    "class": 5,
+    "slNo": 39,
+    "word": "Flexible",
+    "meaning": "Able to adapt",
+    "sentence": "Be flexible when facing change."
+  },
+  {
+    "class": 5,
+    "slNo": 40,
+    "word": "Fortitude",
+    "meaning": "Mental courage",
+    "sentence": "Fortitude helps us face difficulties."
+  },
+  {
+    "class": 5,
+    "slNo": 41,
+    "word": "Generosity",
+    "meaning": "Willingness to share",
+    "sentence": "Generosity spreads happiness."
+  },
+  {
+    "class": 5,
+    "slNo": 42,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Express gratitude every day."
+  },
+  {
+    "class": 5,
+    "slNo": 43,
+    "word": "Harmony",
+    "meaning": "Peaceful living",
+    "sentence": "Harmony creates a happy school."
+  },
+  {
+    "class": 5,
+    "slNo": 44,
+    "word": "Humility",
+    "meaning": "Being modest",
+    "sentence": "Humility earns respect."
+  },
+  {
+    "class": 5,
+    "slNo": 45,
+    "word": "Imagination",
+    "meaning": "Creative thinking",
+    "sentence": "Imagination inspires innovation."
+  },
+  {
+    "class": 5,
+    "slNo": 46,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "An inclusive classroom values every child."
+  },
+  {
+    "class": 5,
+    "slNo": 47,
+    "word": "Independent",
+    "meaning": "Able to work alone",
+    "sentence": "Become an independent learner."
+  },
+  {
+    "class": 5,
+    "slNo": 48,
+    "word": "Influence",
+    "meaning": "To affect positively",
+    "sentence": "Good habits influence others."
+  },
+  {
+    "class": 5,
+    "slNo": 49,
+    "word": "Inspiration",
+    "meaning": "Something that motivates",
+    "sentence": "Teachers are a source of inspiration."
+  },
+  {
+    "class": 5,
+    "slNo": 50,
+    "word": "Integrity",
+    "meaning": "Honesty and strong values",
+    "sentence": "Integrity is priceless."
+  },
+  {
+    "class": 5,
+    "slNo": 51,
+    "word": "Knowledge",
+    "meaning": "Information gained through learning",
+    "sentence": "Knowledge empowers us."
+  },
+  {
+    "class": 5,
+    "slNo": 52,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 5,
+    "slNo": 53,
+    "word": "Meaningful",
+    "meaning": "Having purpose",
+    "sentence": "Spend time on meaningful activities."
+  },
+  {
+    "class": 5,
+    "slNo": 54,
+    "word": "Mindful",
+    "meaning": "Careful and aware",
+    "sentence": "Be mindful of your words."
+  },
+  {
+    "class": 5,
+    "slNo": 55,
+    "word": "Motivation",
+    "meaning": "The desire to achieve",
+    "sentence": "Motivation keeps us moving."
+  },
+  {
+    "class": 5,
+    "slNo": 56,
+    "word": "Objective",
+    "meaning": "A goal",
+    "sentence": "Set a clear objective."
+  },
+  {
+    "class": 5,
+    "slNo": 57,
+    "word": "Opportunity",
+    "meaning": "A good chance",
+    "sentence": "Every challenge is an opportunity."
+  },
+  {
+    "class": 5,
+    "slNo": 58,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism creates confidence."
+  },
+  {
+    "class": 5,
+    "slNo": 59,
+    "word": "Organize",
+    "meaning": "Arrange properly",
+    "sentence": "Organize your work neatly."
+  },
+  {
+    "class": 5,
+    "slNo": 60,
+    "word": "Original",
+    "meaning": "New and creative",
+    "sentence": "Present your original ideas."
+  },
+  {
+    "class": 5,
+    "slNo": 61,
+    "word": "Patience",
+    "meaning": "Ability to wait calmly",
+    "sentence": "Patience leads to wisdom."
+  },
+  {
+    "class": 5,
+    "slNo": 62,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to success."
+  },
+  {
+    "class": 5,
+    "slNo": 63,
+    "word": "Perspective",
+    "meaning": "A way of seeing",
+    "sentence": "Respect different perspectives."
+  },
+  {
+    "class": 5,
+    "slNo": 64,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your true potential."
+  },
+  {
+    "class": 5,
+    "slNo": 65,
+    "word": "Practical",
+    "meaning": "Useful in real life",
+    "sentence": "Choose practical solutions."
+  },
+  {
+    "class": 5,
+    "slNo": 66,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation builds confidence."
+  },
+  {
+    "class": 5,
+    "slNo": 67,
+    "word": "Priority",
+    "meaning": "Most important thing",
+    "sentence": "Set your priorities wisely."
+  },
+  {
+    "class": 5,
+    "slNo": 68,
+    "word": "Progress",
+    "meaning": "Improvement",
+    "sentence": "Every small progress matters."
+  },
+  {
+    "class": 5,
+    "slNo": 69,
+    "word": "Prosper",
+    "meaning": "To succeed",
+    "sentence": "Knowledge helps us prosper."
+  },
+  {
+    "class": 5,
+    "slNo": 70,
+    "word": "Purpose",
+    "meaning": "Reason for doing something",
+    "sentence": "Study with purpose."
+  },
+  {
+    "class": 5,
+    "slNo": 71,
+    "word": "Rational",
+    "meaning": "Based on reason",
+    "sentence": "Take rational decisions."
+  },
+  {
+    "class": 5,
+    "slNo": 72,
+    "word": "Reflect",
+    "meaning": "Think deeply",
+    "sentence": "Reflect on your actions."
+  },
+  {
+    "class": 5,
+    "slNo": 73,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable friend."
+  },
+  {
+    "class": 5,
+    "slNo": 74,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience makes us stronger."
+  },
+  {
+    "class": 5,
+    "slNo": 75,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Be resourceful in difficult situations."
+  },
+  {
+    "class": 5,
+    "slNo": 76,
+    "word": "Respect",
+    "meaning": "Showing honour",
+    "sentence": "Respect all living beings."
+  },
+  {
+    "class": 5,
+    "slNo": 77,
+    "word": "Responsible",
+    "meaning": "Doing your duty",
+    "sentence": "Be responsible every day."
+  },
+  {
+    "class": 5,
+    "slNo": 78,
+    "word": "Scientific",
+    "meaning": "Based on science",
+    "sentence": "Develop a scientific attitude."
+  },
+  {
+    "class": 5,
+    "slNo": 79,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere thanks."
+  },
+  {
+    "class": 5,
+    "slNo": 80,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Find an effective solution."
+  },
+  {
+    "class": 5,
+    "slNo": 81,
+    "word": "Strategy",
+    "meaning": "A careful plan",
+    "sentence": "Use a strategy before acting."
+  },
+  {
+    "class": 5,
+    "slNo": 82,
+    "word": "Success",
+    "meaning": "Achievement of a goal",
+    "sentence": "Success follows hard work."
+  },
+  {
+    "class": 5,
+    "slNo": 83,
+    "word": "Support",
+    "meaning": "To help",
+    "sentence": "Support your classmates."
+  },
+  {
+    "class": 5,
+    "slNo": 84,
+    "word": "Sustain",
+    "meaning": "To continue",
+    "sentence": "Sustain good habits."
+  },
+  {
+    "class": 5,
+    "slNo": 85,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Develop your talent."
+  },
+  {
+    "class": 5,
+    "slNo": 86,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork multiplies success."
+  },
+  {
+    "class": 5,
+    "slNo": 87,
+    "word": "Thoughtful",
+    "meaning": "Showing care",
+    "sentence": "Be thoughtful in your actions."
+  },
+  {
+    "class": 5,
+    "slNo": 88,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes peace."
+  },
+  {
+    "class": 5,
+    "slNo": 89,
+    "word": "Understand",
+    "meaning": "Know clearly",
+    "sentence": "Understand before responding."
+  },
+  {
+    "class": 5,
+    "slNo": 90,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives strength."
+  },
+  {
+    "class": 5,
+    "slNo": 91,
+    "word": "Value",
+    "meaning": "Importance",
+    "sentence": "Value every opportunity."
+  },
+  {
+    "class": 5,
+    "slNo": 92,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a vision for your future."
+  },
+  {
+    "class": 5,
+    "slNo": 93,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer for social service."
+  },
+  {
+    "class": 5,
+    "slNo": 94,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows through experience."
+  },
+  {
+    "class": 5,
+    "slNo": 95,
+    "word": "Wonder",
+    "meaning": "A feeling of amazement",
+    "sentence": "Science fills us with wonder."
+  },
+  {
+    "class": 5,
+    "slNo": 96,
+    "word": "Zeal",
+    "meaning": "Great enthusiasm",
+    "sentence": "Work with zeal."
+  },
+  {
+    "class": 5,
+    "slNo": 97,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Celebrate every achievement."
+  },
+  {
+    "class": 5,
+    "slNo": 98,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation improves lives."
+  },
+  {
+    "class": 5,
+    "slNo": 99,
+    "word": "Citizenship",
+    "meaning": "Duties of a citizen",
+    "sentence": "Good citizenship builds a strong nation."
+  },
+  {
+    "class": 5,
+    "slNo": 100,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility shapes character."
+  },
+  {
+    "class": 6,
+    "slNo": 1,
+    "word": "Abstract",
+    "meaning": "Existing as an idea",
+    "sentence": "Abstract thinking helps solve complex problems."
+  },
+  {
+    "class": 6,
+    "slNo": 2,
+    "word": "Accomplishment",
+    "meaning": "Something achieved",
+    "sentence": "Every accomplishment begins with effort."
+  },
+  {
+    "class": 6,
+    "slNo": 3,
+    "word": "Adaptability",
+    "meaning": "Ability to adjust",
+    "sentence": "Adaptability is an important life skill."
+  },
+  {
+    "class": 6,
+    "slNo": 4,
+    "word": "Advancement",
+    "meaning": "Progress or improvement",
+    "sentence": "Science brings advancement to society."
+  },
+  {
+    "class": 6,
+    "slNo": 5,
+    "word": "Advocate",
+    "meaning": "To publicly support",
+    "sentence": "Students should advocate kindness."
+  },
+  {
+    "class": 6,
+    "slNo": 6,
+    "word": "Analogy",
+    "meaning": "A comparison",
+    "sentence": "The teacher used an analogy to explain the topic."
+  },
+  {
+    "class": 6,
+    "slNo": 7,
+    "word": "Appreciate",
+    "meaning": "To recognize value",
+    "sentence": "We should appreciate every opportunity."
+  },
+  {
+    "class": 6,
+    "slNo": 8,
+    "word": "Articulate",
+    "meaning": "To express clearly",
+    "sentence": "She can articulate her ideas confidently."
+  },
+  {
+    "class": 6,
+    "slNo": 9,
+    "word": "Aspiration",
+    "meaning": "A strong ambition",
+    "sentence": "His aspiration is to become an IAS officer."
+  },
+  {
+    "class": 6,
+    "slNo": 10,
+    "word": "Authentic",
+    "meaning": "Real and genuine",
+    "sentence": "Always use authentic information."
+  },
+  {
+    "class": 6,
+    "slNo": 11,
+    "word": "Awareness",
+    "meaning": "Knowledge about something",
+    "sentence": "Environmental awareness protects nature."
+  },
+  {
+    "class": 6,
+    "slNo": 12,
+    "word": "Benchmark",
+    "meaning": "A standard for comparison",
+    "sentence": "Hard work sets the benchmark for success."
+  },
+  {
+    "class": 6,
+    "slNo": 13,
+    "word": "Capability",
+    "meaning": "Ability to do something",
+    "sentence": "Every learner has great capability."
+  },
+  {
+    "class": 6,
+    "slNo": 14,
+    "word": "Collaborate",
+    "meaning": "To work together",
+    "sentence": "Scientists collaborate to solve problems."
+  },
+  {
+    "class": 6,
+    "slNo": 15,
+    "word": "Commitment",
+    "meaning": "Dedication to a cause",
+    "sentence": "Commitment leads to excellence."
+  },
+  {
+    "class": 6,
+    "slNo": 16,
+    "word": "Communication",
+    "meaning": "Exchange of ideas",
+    "sentence": "Good communication builds trust."
+  },
+  {
+    "class": 6,
+    "slNo": 17,
+    "word": "Compassion",
+    "meaning": "Kind concern for others",
+    "sentence": "Compassion makes us better citizens."
+  },
+  {
+    "class": 6,
+    "slNo": 18,
+    "word": "Comprehend",
+    "meaning": "To understand fully",
+    "sentence": "Read carefully to comprehend the lesson."
+  },
+  {
+    "class": 6,
+    "slNo": 19,
+    "word": "Concentration",
+    "meaning": "Focused attention",
+    "sentence": "Concentration improves learning."
+  },
+  {
+    "class": 6,
+    "slNo": 20,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence grows through practice."
+  },
+  {
+    "class": 6,
+    "slNo": 21,
+    "word": "Conservation",
+    "meaning": "Protection of resources",
+    "sentence": "Water conservation is everyone's duty."
+  },
+  {
+    "class": 6,
+    "slNo": 22,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Offer constructive feedback."
+  },
+  {
+    "class": 6,
+    "slNo": 23,
+    "word": "Contribution",
+    "meaning": "Something given to help",
+    "sentence": "Every contribution matters."
+  },
+  {
+    "class": 6,
+    "slNo": 24,
+    "word": "Cooperation",
+    "meaning": "Working together",
+    "sentence": "Cooperation strengthens teamwork."
+  },
+  {
+    "class": 6,
+    "slNo": 25,
+    "word": "Credibility",
+    "meaning": "Quality of being trustworthy",
+    "sentence": "Honesty builds credibility."
+  },
+  {
+    "class": 6,
+    "slNo": 26,
+    "word": "Curiosity",
+    "meaning": "Desire to know",
+    "sentence": "Curiosity leads to innovation."
+  },
+  {
+    "class": 6,
+    "slNo": 27,
+    "word": "Dedication",
+    "meaning": "Devotion to work",
+    "sentence": "Dedication earns respect."
+  },
+  {
+    "class": 6,
+    "slNo": 28,
+    "word": "Demonstrate",
+    "meaning": "To show clearly",
+    "sentence": "Demonstrate good manners every day."
+  },
+  {
+    "class": 6,
+    "slNo": 29,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes obstacles."
+  },
+  {
+    "class": 6,
+    "slNo": 30,
+    "word": "Diligence",
+    "meaning": "Careful hard work",
+    "sentence": "Diligence leads to success."
+  },
+  {
+    "class": 6,
+    "slNo": 31,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline shapes character."
+  },
+  {
+    "class": 6,
+    "slNo": 32,
+    "word": "Diversity",
+    "meaning": "Variety",
+    "sentence": "India is known for its diversity."
+  },
+  {
+    "class": 6,
+    "slNo": 33,
+    "word": "Dynamic",
+    "meaning": "Energetic and changing",
+    "sentence": "A dynamic leader inspires others."
+  },
+  {
+    "class": 6,
+    "slNo": 34,
+    "word": "Efficiency",
+    "meaning": "Doing work well",
+    "sentence": "Efficiency saves time."
+  },
+  {
+    "class": 6,
+    "slNo": 35,
+    "word": "Empathy",
+    "meaning": "Understanding others' feelings",
+    "sentence": "Empathy strengthens friendships."
+  },
+  {
+    "class": 6,
+    "slNo": 36,
+    "word": "Endeavour",
+    "meaning": "A serious effort",
+    "sentence": "Every endeavour teaches something."
+  },
+  {
+    "class": 6,
+    "slNo": 37,
+    "word": "Enhance",
+    "meaning": "To improve",
+    "sentence": "Reading enhances vocabulary."
+  },
+  {
+    "class": 6,
+    "slNo": 38,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide responsible decisions."
+  },
+  {
+    "class": 6,
+    "slNo": 39,
+    "word": "Evaluate",
+    "meaning": "To judge carefully",
+    "sentence": "Evaluate all options before deciding."
+  },
+  {
+    "class": 6,
+    "slNo": 40,
+    "word": "Excellence",
+    "meaning": "The highest quality",
+    "sentence": "Aim for excellence in every task."
+  },
+  {
+    "class": 6,
+    "slNo": 41,
+    "word": "Flexible",
+    "meaning": "Able to adapt",
+    "sentence": "Be flexible in new situations."
+  },
+  {
+    "class": 6,
+    "slNo": 42,
+    "word": "Fortitude",
+    "meaning": "Mental strength",
+    "sentence": "Fortitude helps us face difficulties."
+  },
+  {
+    "class": 6,
+    "slNo": 43,
+    "word": "Foundation",
+    "meaning": "Base or support",
+    "sentence": "Values are the foundation of success."
+  },
+  {
+    "class": 6,
+    "slNo": 44,
+    "word": "Generosity",
+    "meaning": "Willingness to share",
+    "sentence": "Generosity spreads happiness."
+  },
+  {
+    "class": 6,
+    "slNo": 45,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Express gratitude every day."
+  },
+  {
+    "class": 6,
+    "slNo": 46,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony creates a positive environment."
+  },
+  {
+    "class": 6,
+    "slNo": 47,
+    "word": "Humility",
+    "meaning": "Being modest",
+    "sentence": "Humility earns lasting respect."
+  },
+  {
+    "class": 6,
+    "slNo": 48,
+    "word": "Illustrate",
+    "meaning": "To explain with examples",
+    "sentence": "The teacher illustrated the concept well."
+  },
+  {
+    "class": 6,
+    "slNo": 49,
+    "word": "Imagination",
+    "meaning": "Creative thinking",
+    "sentence": "Imagination leads to innovation."
+  },
+  {
+    "class": 6,
+    "slNo": 50,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "An inclusive classroom values all students."
+  },
+  {
+    "class": 6,
+    "slNo": 51,
+    "word": "Independence",
+    "meaning": "Freedom to think and act",
+    "sentence": "Independence Day reminds us of sacrifice."
+  },
+  {
+    "class": 6,
+    "slNo": 52,
+    "word": "Influence",
+    "meaning": "To affect others",
+    "sentence": "Good habits influence friends."
+  },
+  {
+    "class": 6,
+    "slNo": 53,
+    "word": "Initiative",
+    "meaning": "The ability to begin",
+    "sentence": "Take initiative in learning."
+  },
+  {
+    "class": 6,
+    "slNo": 54,
+    "word": "Inspiration",
+    "meaning": "Something that motivates",
+    "sentence": "Books are a source of inspiration."
+  },
+  {
+    "class": 6,
+    "slNo": 55,
+    "word": "Integrity",
+    "meaning": "Honesty and strong values",
+    "sentence": "Integrity is priceless."
+  },
+  {
+    "class": 6,
+    "slNo": 56,
+    "word": "Interpret",
+    "meaning": "To explain meaning",
+    "sentence": "Interpret the poem carefully."
+  },
+  {
+    "class": 6,
+    "slNo": 57,
+    "word": "Knowledge",
+    "meaning": "Understanding gained through learning",
+    "sentence": "Knowledge empowers society."
+  },
+  {
+    "class": 6,
+    "slNo": 58,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 6,
+    "slNo": 59,
+    "word": "Logical",
+    "meaning": "Based on reasoning",
+    "sentence": "Give a logical explanation."
+  },
+  {
+    "class": 6,
+    "slNo": 60,
+    "word": "Meaningful",
+    "meaning": "Having purpose",
+    "sentence": "Make your learning meaningful."
+  },
+  {
+    "class": 6,
+    "slNo": 61,
+    "word": "Mindset",
+    "meaning": "A way of thinking",
+    "sentence": "A positive mindset brings success."
+  },
+  {
+    "class": 6,
+    "slNo": 62,
+    "word": "Motivation",
+    "meaning": "The desire to achieve",
+    "sentence": "Motivation drives improvement."
+  },
+  {
+    "class": 6,
+    "slNo": 63,
+    "word": "Objective",
+    "meaning": "A goal",
+    "sentence": "Keep your objective clear."
+  },
+  {
+    "class": 6,
+    "slNo": 64,
+    "word": "Opportunity",
+    "meaning": "A favorable chance",
+    "sentence": "Every challenge is an opportunity."
+  },
+  {
+    "class": 6,
+    "slNo": 65,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism gives confidence."
+  },
+  {
+    "class": 6,
+    "slNo": 66,
+    "word": "Organize",
+    "meaning": "Arrange properly",
+    "sentence": "Organize your notes."
+  },
+  {
+    "class": 6,
+    "slNo": 67,
+    "word": "Patience",
+    "meaning": "Ability to wait calmly",
+    "sentence": "Patience develops wisdom."
+  },
+  {
+    "class": 6,
+    "slNo": 68,
+    "word": "Perception",
+    "meaning": "The way we understand",
+    "sentence": "Different people have different perceptions."
+  },
+  {
+    "class": 6,
+    "slNo": 69,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to achievement."
+  },
+  {
+    "class": 6,
+    "slNo": 70,
+    "word": "Perspective",
+    "meaning": "Point of view",
+    "sentence": "Respect different perspectives."
+  },
+  {
+    "class": 6,
+    "slNo": 71,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your true potential."
+  },
+  {
+    "class": 6,
+    "slNo": 72,
+    "word": "Practical",
+    "meaning": "Useful in real life",
+    "sentence": "Choose practical solutions."
+  },
+  {
+    "class": 6,
+    "slNo": 73,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation reduces fear."
+  },
+  {
+    "class": 6,
+    "slNo": 74,
+    "word": "Priority",
+    "meaning": "Most important thing",
+    "sentence": "Set your priorities wisely."
+  },
+  {
+    "class": 6,
+    "slNo": 75,
+    "word": "Progress",
+    "meaning": "Improvement over time",
+    "sentence": "Celebrate every progress."
+  },
+  {
+    "class": 6,
+    "slNo": 76,
+    "word": "Prosperity",
+    "meaning": "Success and well-being",
+    "sentence": "Education brings prosperity."
+  },
+  {
+    "class": 6,
+    "slNo": 77,
+    "word": "Purpose",
+    "meaning": "Reason for doing something",
+    "sentence": "Study with a clear purpose."
+  },
+  {
+    "class": 6,
+    "slNo": 78,
+    "word": "Rational",
+    "meaning": "Based on reason",
+    "sentence": "Make rational decisions."
+  },
+  {
+    "class": 6,
+    "slNo": 79,
+    "word": "Reflect",
+    "meaning": "To think deeply",
+    "sentence": "Reflect on your actions."
+  },
+  {
+    "class": 6,
+    "slNo": 80,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable teammate."
+  },
+  {
+    "class": 6,
+    "slNo": 81,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience builds confidence."
+  },
+  {
+    "class": 6,
+    "slNo": 82,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Be resourceful during challenges."
+  },
+  {
+    "class": 6,
+    "slNo": 83,
+    "word": "Respect",
+    "meaning": "Showing honour",
+    "sentence": "Respect everyone equally."
+  },
+  {
+    "class": 6,
+    "slNo": 84,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility develops leadership."
+  },
+  {
+    "class": 6,
+    "slNo": 85,
+    "word": "Scientific",
+    "meaning": "Based on science",
+    "sentence": "Develop a scientific attitude."
+  },
+  {
+    "class": 6,
+    "slNo": 86,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere appreciation."
+  },
+  {
+    "class": 6,
+    "slNo": 87,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Find an effective solution."
+  },
+  {
+    "class": 6,
+    "slNo": 88,
+    "word": "Strategy",
+    "meaning": "A careful plan",
+    "sentence": "Use the right strategy."
+  },
+  {
+    "class": 6,
+    "slNo": 89,
+    "word": "Sustainability",
+    "meaning": "Using resources wisely",
+    "sentence": "Sustainability protects the Earth."
+  },
+  {
+    "class": 6,
+    "slNo": 90,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Develop your talent through practice."
+  },
+  {
+    "class": 6,
+    "slNo": 91,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork produces better results."
+  },
+  {
+    "class": 6,
+    "slNo": 92,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes harmony."
+  },
+  {
+    "class": 6,
+    "slNo": 93,
+    "word": "Understand",
+    "meaning": "Know clearly",
+    "sentence": "Understand before you respond."
+  },
+  {
+    "class": 6,
+    "slNo": 94,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity is our strength."
+  },
+  {
+    "class": 6,
+    "slNo": 95,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a vision for your future."
+  },
+  {
+    "class": 6,
+    "slNo": 96,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer for community service."
+  },
+  {
+    "class": 6,
+    "slNo": 97,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom comes with experience."
+  },
+  {
+    "class": 6,
+    "slNo": 98,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation transforms society."
+  },
+  {
+    "class": 6,
+    "slNo": 99,
+    "word": "Citizenship",
+    "meaning": "Duties of a citizen",
+    "sentence": "Responsible citizenship strengthens the nation."
+  },
+  {
+    "class": 6,
+    "slNo": 100,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Every achievement deserves appreciation."
+  },
+  {
+    "class": 7,
+    "slNo": 1,
+    "word": "Abstraction",
+    "meaning": "Thinking about ideas",
+    "sentence": "Abstraction helps us understand complex concepts."
+  },
+  {
+    "class": 7,
+    "slNo": 2,
+    "word": "Accountability",
+    "meaning": "Being responsible",
+    "sentence": "Accountability builds trust."
+  },
+  {
+    "class": 7,
+    "slNo": 3,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Every achievement begins with effort."
+  },
+  {
+    "class": 7,
+    "slNo": 4,
+    "word": "Adaptability",
+    "meaning": "Ability to adjust",
+    "sentence": "Adaptability is important in a changing world."
+  },
+  {
+    "class": 7,
+    "slNo": 5,
+    "word": "Advocacy",
+    "meaning": "Public support for a cause",
+    "sentence": "Students can promote advocacy for cleanliness."
+  },
+  {
+    "class": 7,
+    "slNo": 6,
+    "word": "Ambiguity",
+    "meaning": "Lack of clarity",
+    "sentence": "Avoid ambiguity while answering."
+  },
+  {
+    "class": 7,
+    "slNo": 7,
+    "word": "Analytical",
+    "meaning": "Using careful reasoning",
+    "sentence": "Analytical thinking solves problems."
+  },
+  {
+    "class": 7,
+    "slNo": 8,
+    "word": "Anticipate",
+    "meaning": "To expect in advance",
+    "sentence": "Anticipate challenges and prepare well."
+  },
+  {
+    "class": 7,
+    "slNo": 9,
+    "word": "Articulate",
+    "meaning": "Express clearly",
+    "sentence": "She articulated her ideas confidently."
+  },
+  {
+    "class": 7,
+    "slNo": 10,
+    "word": "Aspiration",
+    "meaning": "A strong ambition",
+    "sentence": "His aspiration is to become a researcher."
+  },
+  {
+    "class": 7,
+    "slNo": 11,
+    "word": "Authenticity",
+    "meaning": "Being genuine",
+    "sentence": "Authenticity earns respect."
+  },
+  {
+    "class": 7,
+    "slNo": 12,
+    "word": "Awareness",
+    "meaning": "Knowledge about an issue",
+    "sentence": "Environmental awareness is essential."
+  },
+  {
+    "class": 7,
+    "slNo": 13,
+    "word": "Benchmark",
+    "meaning": "A standard of excellence",
+    "sentence": "Set a benchmark for success."
+  },
+  {
+    "class": 7,
+    "slNo": 14,
+    "word": "Capability",
+    "meaning": "Ability to perform",
+    "sentence": "Every student has great capability."
+  },
+  {
+    "class": 7,
+    "slNo": 15,
+    "word": "Collaboration",
+    "meaning": "Working together",
+    "sentence": "Collaboration improves learning."
+  },
+  {
+    "class": 7,
+    "slNo": 16,
+    "word": "Commitment",
+    "meaning": "Strong dedication",
+    "sentence": "Commitment leads to excellence."
+  },
+  {
+    "class": 7,
+    "slNo": 17,
+    "word": "Communication",
+    "meaning": "Exchange of ideas",
+    "sentence": "Good communication avoids confusion."
+  },
+  {
+    "class": 7,
+    "slNo": 18,
+    "word": "Compassion",
+    "meaning": "Concern for others",
+    "sentence": "Compassion strengthens society."
+  },
+  {
+    "class": 7,
+    "slNo": 19,
+    "word": "Competence",
+    "meaning": "Ability to do well",
+    "sentence": "Practice develops competence."
+  },
+  {
+    "class": 7,
+    "slNo": 20,
+    "word": "Comprehend",
+    "meaning": "Understand fully",
+    "sentence": "Read carefully to comprehend the lesson."
+  },
+  {
+    "class": 7,
+    "slNo": 21,
+    "word": "Concentration",
+    "meaning": "Focused attention",
+    "sentence": "Concentration improves memory."
+  },
+  {
+    "class": 7,
+    "slNo": 22,
+    "word": "Confidence",
+    "meaning": "Belief in yourself",
+    "sentence": "Confidence comes through preparation."
+  },
+  {
+    "class": 7,
+    "slNo": 23,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Offer constructive suggestions."
+  },
+  {
+    "class": 7,
+    "slNo": 24,
+    "word": "Contribution",
+    "meaning": "Help given",
+    "sentence": "Every contribution matters."
+  },
+  {
+    "class": 7,
+    "slNo": 25,
+    "word": "Credibility",
+    "meaning": "Being trustworthy",
+    "sentence": "Honesty builds credibility."
+  },
+  {
+    "class": 7,
+    "slNo": 26,
+    "word": "Critical",
+    "meaning": "Carefully judging",
+    "sentence": "Critical thinking is an important skill."
+  },
+  {
+    "class": 7,
+    "slNo": 27,
+    "word": "Curiosity",
+    "meaning": "Desire to learn",
+    "sentence": "Curiosity inspires discovery."
+  },
+  {
+    "class": 7,
+    "slNo": 28,
+    "word": "Dedication",
+    "meaning": "Devotion to work",
+    "sentence": "Dedication earns success."
+  },
+  {
+    "class": 7,
+    "slNo": 29,
+    "word": "Demonstrate",
+    "meaning": "Show clearly",
+    "sentence": "Demonstrate your understanding."
+  },
+  {
+    "class": 7,
+    "slNo": 30,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes difficulties."
+  },
+  {
+    "class": 7,
+    "slNo": 31,
+    "word": "Diligence",
+    "meaning": "Careful hard work",
+    "sentence": "Diligence brings achievement."
+  },
+  {
+    "class": 7,
+    "slNo": 32,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline shapes success."
+  },
+  {
+    "class": 7,
+    "slNo": 33,
+    "word": "Distinguish",
+    "meaning": "Recognize differences",
+    "sentence": "Distinguish facts from opinions."
+  },
+  {
+    "class": 7,
+    "slNo": 34,
+    "word": "Diversity",
+    "meaning": "Variety",
+    "sentence": "India celebrates diversity."
+  },
+  {
+    "class": 7,
+    "slNo": 35,
+    "word": "Dynamic",
+    "meaning": "Energetic and active",
+    "sentence": "A dynamic learner embraces challenges."
+  },
+  {
+    "class": 7,
+    "slNo": 36,
+    "word": "Efficiency",
+    "meaning": "Working effectively",
+    "sentence": "Efficiency saves time."
+  },
+  {
+    "class": 7,
+    "slNo": 37,
+    "word": "Empathy",
+    "meaning": "Understanding feelings",
+    "sentence": "Empathy builds friendships."
+  },
+  {
+    "class": 7,
+    "slNo": 38,
+    "word": "Endeavour",
+    "meaning": "Serious effort",
+    "sentence": "Every endeavour teaches a lesson."
+  },
+  {
+    "class": 7,
+    "slNo": 39,
+    "word": "Enhance",
+    "meaning": "Improve",
+    "sentence": "Reading enhances vocabulary."
+  },
+  {
+    "class": 7,
+    "slNo": 40,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide responsible behaviour."
+  },
+  {
+    "class": 7,
+    "slNo": 41,
+    "word": "Evaluate",
+    "meaning": "Judge carefully",
+    "sentence": "Evaluate every option wisely."
+  },
+  {
+    "class": 7,
+    "slNo": 42,
+    "word": "Excellence",
+    "meaning": "Highest quality",
+    "sentence": "Aim for excellence."
+  },
+  {
+    "class": 7,
+    "slNo": 43,
+    "word": "Facilitate",
+    "meaning": "Make easier",
+    "sentence": "Technology facilitates learning."
+  },
+  {
+    "class": 7,
+    "slNo": 44,
+    "word": "Foundation",
+    "meaning": "Strong base",
+    "sentence": "Values are the foundation of success."
+  },
+  {
+    "class": 7,
+    "slNo": 45,
+    "word": "Generosity",
+    "meaning": "Willingness to share",
+    "sentence": "Generosity spreads joy."
+  },
+  {
+    "class": 7,
+    "slNo": 46,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Express gratitude daily."
+  },
+  {
+    "class": 7,
+    "slNo": 47,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony creates a happy community."
+  },
+  {
+    "class": 7,
+    "slNo": 48,
+    "word": "Humility",
+    "meaning": "Being modest",
+    "sentence": "Humility earns admiration."
+  },
+  {
+    "class": 7,
+    "slNo": 49,
+    "word": "Illustrate",
+    "meaning": "Explain with examples",
+    "sentence": "Illustrate your answer clearly."
+  },
+  {
+    "class": 7,
+    "slNo": 50,
+    "word": "Imagination",
+    "meaning": "Creative thinking",
+    "sentence": "Imagination inspires innovation."
+  },
+  {
+    "class": 7,
+    "slNo": 51,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "An inclusive school values all."
+  },
+  {
+    "class": 7,
+    "slNo": 52,
+    "word": "Influence",
+    "meaning": "Affect others",
+    "sentence": "Good habits influence friends."
+  },
+  {
+    "class": 7,
+    "slNo": 53,
+    "word": "Initiative",
+    "meaning": "Ability to begin",
+    "sentence": "Take initiative in learning."
+  },
+  {
+    "class": 7,
+    "slNo": 54,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation changes the future."
+  },
+  {
+    "class": 7,
+    "slNo": 55,
+    "word": "Integrity",
+    "meaning": "Honesty and values",
+    "sentence": "Integrity is priceless."
+  },
+  {
+    "class": 7,
+    "slNo": 56,
+    "word": "Interpret",
+    "meaning": "Explain meaning",
+    "sentence": "Interpret the passage correctly."
+  },
+  {
+    "class": 7,
+    "slNo": 57,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with service."
+  },
+  {
+    "class": 7,
+    "slNo": 58,
+    "word": "Logical",
+    "meaning": "Based on reason",
+    "sentence": "Use logical arguments."
+  },
+  {
+    "class": 7,
+    "slNo": 59,
+    "word": "Meaningful",
+    "meaning": "Having purpose",
+    "sentence": "Make every action meaningful."
+  },
+  {
+    "class": 7,
+    "slNo": 60,
+    "word": "Mindset",
+    "meaning": "Way of thinking",
+    "sentence": "A growth mindset supports success."
+  },
+  {
+    "class": 7,
+    "slNo": 61,
+    "word": "Motivation",
+    "meaning": "Desire to achieve",
+    "sentence": "Motivation drives improvement."
+  },
+  {
+    "class": 7,
+    "slNo": 62,
+    "word": "Objective",
+    "meaning": "Goal",
+    "sentence": "Keep your objective clear."
+  },
+  {
+    "class": 7,
+    "slNo": 63,
+    "word": "Opportunity",
+    "meaning": "Favourable chance",
+    "sentence": "Every challenge is an opportunity."
+  },
+  {
+    "class": 7,
+    "slNo": 64,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism creates confidence."
+  },
+  {
+    "class": 7,
+    "slNo": 65,
+    "word": "Organize",
+    "meaning": "Arrange properly",
+    "sentence": "Organize your ideas before writing."
+  },
+  {
+    "class": 7,
+    "slNo": 66,
+    "word": "Patience",
+    "meaning": "Ability to wait",
+    "sentence": "Patience leads to wisdom."
+  },
+  {
+    "class": 7,
+    "slNo": 67,
+    "word": "Perception",
+    "meaning": "Way of understanding",
+    "sentence": "Different perceptions enrich discussions."
+  },
+  {
+    "class": 7,
+    "slNo": 68,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to achievement."
+  },
+  {
+    "class": 7,
+    "slNo": 69,
+    "word": "Perspective",
+    "meaning": "Point of view",
+    "sentence": "Respect different perspectives."
+  },
+  {
+    "class": 7,
+    "slNo": 70,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your potential."
+  },
+  {
+    "class": 7,
+    "slNo": 71,
+    "word": "Practical",
+    "meaning": "Useful in real life",
+    "sentence": "Choose practical solutions."
+  },
+  {
+    "class": 7,
+    "slNo": 72,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation reduces anxiety."
+  },
+  {
+    "class": 7,
+    "slNo": 73,
+    "word": "Priority",
+    "meaning": "Most important task",
+    "sentence": "Set priorities wisely."
+  },
+  {
+    "class": 7,
+    "slNo": 74,
+    "word": "Progress",
+    "meaning": "Improvement",
+    "sentence": "Celebrate every progress."
+  },
+  {
+    "class": 7,
+    "slNo": 75,
+    "word": "Prosperity",
+    "meaning": "Success and well-being",
+    "sentence": "Education brings prosperity."
+  },
+  {
+    "class": 7,
+    "slNo": 76,
+    "word": "Purpose",
+    "meaning": "Reason for action",
+    "sentence": "Study with purpose."
+  },
+  {
+    "class": 7,
+    "slNo": 77,
+    "word": "Rational",
+    "meaning": "Based on logic",
+    "sentence": "Take rational decisions."
+  },
+  {
+    "class": 7,
+    "slNo": 78,
+    "word": "Reflect",
+    "meaning": "Think deeply",
+    "sentence": "Reflect on your learning."
+  },
+  {
+    "class": 7,
+    "slNo": 79,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable teammate."
+  },
+  {
+    "class": 7,
+    "slNo": 80,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience builds strength."
+  },
+  {
+    "class": 7,
+    "slNo": 81,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Resourceful students find solutions."
+  },
+  {
+    "class": 7,
+    "slNo": 82,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility develops leadership."
+  },
+  {
+    "class": 7,
+    "slNo": 83,
+    "word": "Scientific",
+    "meaning": "Based on evidence",
+    "sentence": "Adopt a scientific attitude."
+  },
+  {
+    "class": 7,
+    "slNo": 84,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere thanks."
+  },
+  {
+    "class": 7,
+    "slNo": 85,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Find an effective solution."
+  },
+  {
+    "class": 7,
+    "slNo": 86,
+    "word": "Strategy",
+    "meaning": "Careful plan",
+    "sentence": "Plan your strategy wisely."
+  },
+  {
+    "class": 7,
+    "slNo": 87,
+    "word": "Sustainability",
+    "meaning": "Wise use of resources",
+    "sentence": "Sustainability protects our future."
+  },
+  {
+    "class": 7,
+    "slNo": 88,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Develop your talents."
+  },
+  {
+    "class": 7,
+    "slNo": 89,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork multiplies success."
+  },
+  {
+    "class": 7,
+    "slNo": 90,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes peace."
+  },
+  {
+    "class": 7,
+    "slNo": 91,
+    "word": "Transform",
+    "meaning": "To change completely",
+    "sentence": "Education transforms lives."
+  },
+  {
+    "class": 7,
+    "slNo": 92,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives strength."
+  },
+  {
+    "class": 7,
+    "slNo": 93,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a vision for excellence."
+  },
+  {
+    "class": 7,
+    "slNo": 94,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer in community activities."
+  },
+  {
+    "class": 7,
+    "slNo": 95,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom comes with experience."
+  },
+  {
+    "class": 7,
+    "slNo": 96,
+    "word": "Zealous",
+    "meaning": "Full of enthusiasm",
+    "sentence": "Be zealous in learning."
+  },
+  {
+    "class": 7,
+    "slNo": 97,
+    "word": "Citizenship",
+    "meaning": "Responsibilities of citizens",
+    "sentence": "Good citizenship strengthens democracy."
+  },
+  {
+    "class": 7,
+    "slNo": 98,
+    "word": "Achievement",
+    "meaning": "A success",
+    "sentence": "Celebrate every achievement."
+  },
+  {
+    "class": 7,
+    "slNo": 99,
+    "word": "Academic99",
+    "meaning": "Useful academic term",
+    "sentence": "Learn and use Academic99 appropriately."
+  },
+  {
+    "class": 7,
+    "slNo": 100,
+    "word": "Academic100",
+    "meaning": "Useful academic term",
+    "sentence": "Learn and use Academic100 appropriately."
+  },
+  {
+    "class": 8,
+    "slNo": 1,
+    "word": "Acumen",
+    "meaning": "Sharp judgment",
+    "sentence": "Business acumen develops through experience."
+  },
+  {
+    "class": 8,
+    "slNo": 2,
+    "word": "Adaptation",
+    "meaning": "Adjustment to new conditions",
+    "sentence": "Adaptation is essential for progress."
+  },
+  {
+    "class": 8,
+    "slNo": 3,
+    "word": "Advancement",
+    "meaning": "Progress or development",
+    "sentence": "Scientific advancement improves lives."
+  },
+  {
+    "class": 8,
+    "slNo": 4,
+    "word": "Advocate",
+    "meaning": "To support a cause",
+    "sentence": "Students should advocate environmental protection."
+  },
+  {
+    "class": 8,
+    "slNo": 5,
+    "word": "Aesthetic",
+    "meaning": "Related to beauty",
+    "sentence": "The painting has great aesthetic value."
+  },
+  {
+    "class": 8,
+    "slNo": 6,
+    "word": "Allocate",
+    "meaning": "To distribute",
+    "sentence": "Allocate your time wisely."
+  },
+  {
+    "class": 8,
+    "slNo": 7,
+    "word": "Ambitious",
+    "meaning": "Having great goals",
+    "sentence": "She is ambitious about her future."
+  },
+  {
+    "class": 8,
+    "slNo": 8,
+    "word": "Analytical",
+    "meaning": "Using logical thinking",
+    "sentence": "Analytical skills help solve complex problems."
+  },
+  {
+    "class": 8,
+    "slNo": 9,
+    "word": "Anticipation",
+    "meaning": "Expectation of something",
+    "sentence": "Preparation reduces unnecessary anticipation."
+  },
+  {
+    "class": 8,
+    "slNo": 10,
+    "word": "Articulate",
+    "meaning": "Express clearly",
+    "sentence": "He articulated his opinion confidently."
+  },
+  {
+    "class": 8,
+    "slNo": 11,
+    "word": "Assertive",
+    "meaning": "Confident but respectful",
+    "sentence": "Be assertive while speaking the truth."
+  },
+  {
+    "class": 8,
+    "slNo": 12,
+    "word": "Authenticity",
+    "meaning": "Being genuine",
+    "sentence": "Authenticity earns lasting respect."
+  },
+  {
+    "class": 8,
+    "slNo": 13,
+    "word": "Benchmark",
+    "meaning": "Standard of excellence",
+    "sentence": "Set a benchmark for your performance."
+  },
+  {
+    "class": 8,
+    "slNo": 14,
+    "word": "Capability",
+    "meaning": "Power to achieve",
+    "sentence": "Education increases our capability."
+  },
+  {
+    "class": 8,
+    "slNo": 15,
+    "word": "Collaboration",
+    "meaning": "Working together",
+    "sentence": "Global collaboration benefits science."
+  },
+  {
+    "class": 8,
+    "slNo": 16,
+    "word": "Commitment",
+    "meaning": "Dedication",
+    "sentence": "Commitment leads to excellence."
+  },
+  {
+    "class": 8,
+    "slNo": 17,
+    "word": "Communication",
+    "meaning": "Sharing ideas effectively",
+    "sentence": "Communication is a vital life skill."
+  },
+  {
+    "class": 8,
+    "slNo": 18,
+    "word": "Compassion",
+    "meaning": "Concern for others",
+    "sentence": "Compassion strengthens humanity."
+  },
+  {
+    "class": 8,
+    "slNo": 19,
+    "word": "Competence",
+    "meaning": "Ability to perform well",
+    "sentence": "Competence comes through practice."
+  },
+  {
+    "class": 8,
+    "slNo": 20,
+    "word": "Comprehensive",
+    "meaning": "Complete and thorough",
+    "sentence": "Write a comprehensive answer."
+  },
+  {
+    "class": 8,
+    "slNo": 21,
+    "word": "Concept",
+    "meaning": "An idea",
+    "sentence": "Understand the concept before memorising."
+  },
+  {
+    "class": 8,
+    "slNo": 22,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Constructive criticism encourages improvement."
+  },
+  {
+    "class": 8,
+    "slNo": 23,
+    "word": "Contemporary",
+    "meaning": "Belonging to the present time",
+    "sentence": "Contemporary technology changes education."
+  },
+  {
+    "class": 8,
+    "slNo": 24,
+    "word": "Contribution",
+    "meaning": "Help given",
+    "sentence": "Every contribution matters."
+  },
+  {
+    "class": 8,
+    "slNo": 25,
+    "word": "Credibility",
+    "meaning": "Trustworthiness",
+    "sentence": "Honesty builds credibility."
+  },
+  {
+    "class": 8,
+    "slNo": 26,
+    "word": "Critical",
+    "meaning": "Careful evaluation",
+    "sentence": "Critical thinking prevents mistakes."
+  },
+  {
+    "class": 8,
+    "slNo": 27,
+    "word": "Curiosity",
+    "meaning": "Desire to learn",
+    "sentence": "Curiosity inspires innovation."
+  },
+  {
+    "class": 8,
+    "slNo": 28,
+    "word": "Dedication",
+    "meaning": "Strong devotion",
+    "sentence": "Dedication brings remarkable success."
+  },
+  {
+    "class": 8,
+    "slNo": 29,
+    "word": "Deliberate",
+    "meaning": "Done with careful thought",
+    "sentence": "Make deliberate decisions."
+  },
+  {
+    "class": 8,
+    "slNo": 30,
+    "word": "Demonstrate",
+    "meaning": "Show clearly",
+    "sentence": "Demonstrate your reasoning."
+  },
+  {
+    "class": 8,
+    "slNo": 31,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes obstacles."
+  },
+  {
+    "class": 8,
+    "slNo": 32,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline shapes excellence."
+  },
+  {
+    "class": 8,
+    "slNo": 33,
+    "word": "Distinguish",
+    "meaning": "Recognize differences",
+    "sentence": "Distinguish facts from opinions."
+  },
+  {
+    "class": 8,
+    "slNo": 34,
+    "word": "Diversity",
+    "meaning": "Variety",
+    "sentence": "Diversity enriches society."
+  },
+  {
+    "class": 8,
+    "slNo": 35,
+    "word": "Dynamic",
+    "meaning": "Energetic and changing",
+    "sentence": "A dynamic leader inspires others."
+  },
+  {
+    "class": 8,
+    "slNo": 36,
+    "word": "Efficiency",
+    "meaning": "Working effectively",
+    "sentence": "Efficiency saves valuable time."
+  },
+  {
+    "class": 8,
+    "slNo": 37,
+    "word": "Empathy",
+    "meaning": "Understanding others",
+    "sentence": "Empathy builds meaningful relationships."
+  },
+  {
+    "class": 8,
+    "slNo": 38,
+    "word": "Endeavour",
+    "meaning": "Serious effort",
+    "sentence": "Every endeavour teaches a lesson."
+  },
+  {
+    "class": 8,
+    "slNo": 39,
+    "word": "Enhance",
+    "meaning": "Improve",
+    "sentence": "Reading enhances vocabulary."
+  },
+  {
+    "class": 8,
+    "slNo": 40,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide responsible decisions."
+  },
+  {
+    "class": 8,
+    "slNo": 41,
+    "word": "Evaluate",
+    "meaning": "Judge carefully",
+    "sentence": "Evaluate evidence before concluding."
+  },
+  {
+    "class": 8,
+    "slNo": 42,
+    "word": "Excellence",
+    "meaning": "Highest quality",
+    "sentence": "Strive for excellence."
+  },
+  {
+    "class": 8,
+    "slNo": 43,
+    "word": "Facilitate",
+    "meaning": "Make easier",
+    "sentence": "Technology facilitates learning."
+  },
+  {
+    "class": 8,
+    "slNo": 44,
+    "word": "Foundation",
+    "meaning": "Strong base",
+    "sentence": "Values form the foundation of character."
+  },
+  {
+    "class": 8,
+    "slNo": 45,
+    "word": "Gratitude",
+    "meaning": "Thankfulness",
+    "sentence": "Express gratitude sincerely."
+  },
+  {
+    "class": 8,
+    "slNo": 46,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony strengthens communities."
+  },
+  {
+    "class": 8,
+    "slNo": 47,
+    "word": "Humility",
+    "meaning": "Modesty",
+    "sentence": "Humility earns admiration."
+  },
+  {
+    "class": 8,
+    "slNo": 48,
+    "word": "Illustrate",
+    "meaning": "Explain with examples",
+    "sentence": "Illustrate your answer with facts."
+  },
+  {
+    "class": 8,
+    "slNo": 49,
+    "word": "Impact",
+    "meaning": "Strong effect",
+    "sentence": "Education has a lasting impact."
+  },
+  {
+    "class": 8,
+    "slNo": 50,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "An inclusive society respects all."
+  },
+  {
+    "class": 8,
+    "slNo": 51,
+    "word": "Influence",
+    "meaning": "To affect",
+    "sentence": "Good habits influence others."
+  },
+  {
+    "class": 8,
+    "slNo": 52,
+    "word": "Initiative",
+    "meaning": "Ability to begin",
+    "sentence": "Take initiative in learning."
+  },
+  {
+    "class": 8,
+    "slNo": 53,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation drives progress."
+  },
+  {
+    "class": 8,
+    "slNo": 54,
+    "word": "Insight",
+    "meaning": "Deep understanding",
+    "sentence": "Reading provides valuable insight."
+  },
+  {
+    "class": 8,
+    "slNo": 55,
+    "word": "Integrity",
+    "meaning": "Honesty and values",
+    "sentence": "Integrity is priceless."
+  },
+  {
+    "class": 8,
+    "slNo": 56,
+    "word": "Interpret",
+    "meaning": "Explain meaning",
+    "sentence": "Interpret the graph correctly."
+  },
+  {
+    "class": 8,
+    "slNo": 57,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 8,
+    "slNo": 58,
+    "word": "Logical",
+    "meaning": "Reason-based",
+    "sentence": "Use logical arguments."
+  },
+  {
+    "class": 8,
+    "slNo": 59,
+    "word": "Mindset",
+    "meaning": "Way of thinking",
+    "sentence": "A growth mindset encourages success."
+  },
+  {
+    "class": 8,
+    "slNo": 60,
+    "word": "Motivation",
+    "meaning": "Reason to act",
+    "sentence": "Motivation fuels achievement."
+  },
+  {
+    "class": 8,
+    "slNo": 61,
+    "word": "Objective",
+    "meaning": "Goal",
+    "sentence": "Keep your objective clear."
+  },
+  {
+    "class": 8,
+    "slNo": 62,
+    "word": "Opportunity",
+    "meaning": "Favourable chance",
+    "sentence": "Every challenge hides an opportunity."
+  },
+  {
+    "class": 8,
+    "slNo": 63,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism builds confidence."
+  },
+  {
+    "class": 8,
+    "slNo": 64,
+    "word": "Perspective",
+    "meaning": "Point of view",
+    "sentence": "Different perspectives improve discussions."
+  },
+  {
+    "class": 8,
+    "slNo": 65,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your full potential."
+  },
+  {
+    "class": 8,
+    "slNo": 66,
+    "word": "Practical",
+    "meaning": "Useful in real life",
+    "sentence": "Choose practical solutions."
+  },
+  {
+    "class": 8,
+    "slNo": 67,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation prevents panic."
+  },
+  {
+    "class": 8,
+    "slNo": 68,
+    "word": "Priority",
+    "meaning": "Most important task",
+    "sentence": "Decide your priorities."
+  },
+  {
+    "class": 8,
+    "slNo": 69,
+    "word": "Progress",
+    "meaning": "Forward movement",
+    "sentence": "Celebrate meaningful progress."
+  },
+  {
+    "class": 8,
+    "slNo": 70,
+    "word": "Prosperity",
+    "meaning": "Success and well-being",
+    "sentence": "Education brings prosperity."
+  },
+  {
+    "class": 8,
+    "slNo": 71,
+    "word": "Purpose",
+    "meaning": "Reason for action",
+    "sentence": "Study with a clear purpose."
+  },
+  {
+    "class": 8,
+    "slNo": 72,
+    "word": "Rational",
+    "meaning": "Based on logic",
+    "sentence": "Take rational decisions."
+  },
+  {
+    "class": 8,
+    "slNo": 73,
+    "word": "Reflect",
+    "meaning": "Think deeply",
+    "sentence": "Reflect on your experiences."
+  },
+  {
+    "class": 8,
+    "slNo": 74,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable teammate."
+  },
+  {
+    "class": 8,
+    "slNo": 75,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience builds confidence."
+  },
+  {
+    "class": 8,
+    "slNo": 76,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Resourceful students find solutions."
+  },
+  {
+    "class": 8,
+    "slNo": 77,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility develops leadership."
+  },
+  {
+    "class": 8,
+    "slNo": 78,
+    "word": "Scientific",
+    "meaning": "Based on evidence",
+    "sentence": "Adopt a scientific attitude."
+  },
+  {
+    "class": 8,
+    "slNo": 79,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere appreciation."
+  },
+  {
+    "class": 8,
+    "slNo": 80,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Find an effective solution."
+  },
+  {
+    "class": 8,
+    "slNo": 81,
+    "word": "Strategy",
+    "meaning": "Careful plan",
+    "sentence": "Use a thoughtful strategy."
+  },
+  {
+    "class": 8,
+    "slNo": 82,
+    "word": "Sustainability",
+    "meaning": "Wise use of resources",
+    "sentence": "Sustainability protects the planet."
+  },
+  {
+    "class": 8,
+    "slNo": 83,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Develop your talents."
+  },
+  {
+    "class": 8,
+    "slNo": 84,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork multiplies success."
+  },
+  {
+    "class": 8,
+    "slNo": 85,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes harmony."
+  },
+  {
+    "class": 8,
+    "slNo": 86,
+    "word": "Transform",
+    "meaning": "Change completely",
+    "sentence": "Education transforms lives."
+  },
+  {
+    "class": 8,
+    "slNo": 87,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives strength."
+  },
+  {
+    "class": 8,
+    "slNo": 88,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a vision for success."
+  },
+  {
+    "class": 8,
+    "slNo": 89,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer for community service."
+  },
+  {
+    "class": 8,
+    "slNo": 90,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows through experience."
+  },
+  {
+    "class": 8,
+    "slNo": 91,
+    "word": "Aspiration",
+    "meaning": "Strong ambition",
+    "sentence": "Work hard to achieve your aspirations."
+  },
+  {
+    "class": 8,
+    "slNo": 92,
+    "word": "Perspective",
+    "meaning": "Viewpoint",
+    "sentence": "Respect every perspective."
+  },
+  {
+    "class": 8,
+    "slNo": 93,
+    "word": "Inference",
+    "meaning": "A logical conclusion",
+    "sentence": "Draw an inference from the passage."
+  },
+  {
+    "class": 8,
+    "slNo": 94,
+    "word": "Evidence",
+    "meaning": "Facts supporting an idea",
+    "sentence": "Support your answer with evidence."
+  },
+  {
+    "class": 8,
+    "slNo": 95,
+    "word": "Interpretation",
+    "meaning": "Explanation of meaning",
+    "sentence": "Different interpretations enrich learning."
+  },
+  {
+    "class": 8,
+    "slNo": 96,
+    "word": "Innovation",
+    "meaning": "Creative improvement",
+    "sentence": "Innovation shapes the future."
+  },
+  {
+    "class": 8,
+    "slNo": 97,
+    "word": "Citizenship",
+    "meaning": "Duties of citizens",
+    "sentence": "Responsible citizenship strengthens the nation."
+  },
+  {
+    "class": 8,
+    "slNo": 98,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Every achievement deserves appreciation."
+  },
+  {
+    "class": 8,
+    "slNo": 99,
+    "word": "Visionary",
+    "meaning": "One with foresight",
+    "sentence": "A visionary imagines a better future."
+  },
+  {
+    "class": 8,
+    "slNo": 100,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to lasting success."
+  },
+  {
+    "class": 9,
+    "slNo": 1,
+    "word": "Abstraction",
+    "meaning": "The quality of dealing with ideas",
+    "sentence": "Abstraction helps mathematicians solve complex problems."
+  },
+  {
+    "class": 9,
+    "slNo": 2,
+    "word": "Accurate",
+    "meaning": "Free from errors",
+    "sentence": "An accurate observation improves scientific experiments."
+  },
+  {
+    "class": 9,
+    "slNo": 3,
+    "word": "Accountability",
+    "meaning": "Being responsible for actions",
+    "sentence": "Accountability builds trust and leadership."
+  },
+  {
+    "class": 9,
+    "slNo": 4,
+    "word": "Adaptability",
+    "meaning": "Ability to adjust",
+    "sentence": "Adaptability is essential in a changing world."
+  },
+  {
+    "class": 9,
+    "slNo": 5,
+    "word": "Advancement",
+    "meaning": "Progress or development",
+    "sentence": "Technological advancement improves healthcare."
+  },
+  {
+    "class": 9,
+    "slNo": 6,
+    "word": "Advocate",
+    "meaning": "To publicly support",
+    "sentence": "Students should advocate environmental conservation."
+  },
+  {
+    "class": 9,
+    "slNo": 7,
+    "word": "Analytical",
+    "meaning": "Using logical reasoning",
+    "sentence": "Analytical thinking helps solve difficult questions."
+  },
+  {
+    "class": 9,
+    "slNo": 8,
+    "word": "Anticipate",
+    "meaning": "To expect in advance",
+    "sentence": "Anticipate challenges and prepare wisely."
+  },
+  {
+    "class": 9,
+    "slNo": 9,
+    "word": "Appreciation",
+    "meaning": "Recognition of value",
+    "sentence": "Show appreciation for every opportunity."
+  },
+  {
+    "class": 9,
+    "slNo": 10,
+    "word": "Articulate",
+    "meaning": "Expressing ideas clearly",
+    "sentence": "She articulated her opinion confidently."
+  },
+  {
+    "class": 9,
+    "slNo": 11,
+    "word": "Aspiration",
+    "meaning": "A strong ambition",
+    "sentence": "His aspiration is to become a civil servant."
+  },
+  {
+    "class": 9,
+    "slNo": 12,
+    "word": "Authenticity",
+    "meaning": "Being genuine",
+    "sentence": "Authenticity earns lifelong respect."
+  },
+  {
+    "class": 9,
+    "slNo": 13,
+    "word": "Benchmark",
+    "meaning": "A standard of excellence",
+    "sentence": "Set a benchmark through hard work."
+  },
+  {
+    "class": 9,
+    "slNo": 14,
+    "word": "Capability",
+    "meaning": "Ability to achieve",
+    "sentence": "Education develops our capability."
+  },
+  {
+    "class": 9,
+    "slNo": 15,
+    "word": "Catalyst",
+    "meaning": "Something that causes change",
+    "sentence": "Curiosity is the catalyst for innovation."
+  },
+  {
+    "class": 9,
+    "slNo": 16,
+    "word": "Collaboration",
+    "meaning": "Working together",
+    "sentence": "Scientific collaboration benefits humanity."
+  },
+  {
+    "class": 9,
+    "slNo": 17,
+    "word": "Commitment",
+    "meaning": "Strong dedication",
+    "sentence": "Commitment leads to excellence."
+  },
+  {
+    "class": 9,
+    "slNo": 18,
+    "word": "Competence",
+    "meaning": "Ability to perform well",
+    "sentence": "Practice develops competence."
+  },
+  {
+    "class": 9,
+    "slNo": 19,
+    "word": "Comprehensive",
+    "meaning": "Complete and thorough",
+    "sentence": "Write a comprehensive answer."
+  },
+  {
+    "class": 9,
+    "slNo": 20,
+    "word": "Conceptual",
+    "meaning": "Related to ideas",
+    "sentence": "Conceptual understanding is better than memorization."
+  },
+  {
+    "class": 9,
+    "slNo": 21,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Offer constructive feedback."
+  },
+  {
+    "class": 9,
+    "slNo": 22,
+    "word": "Contemporary",
+    "meaning": "Belonging to the present time",
+    "sentence": "Contemporary science changes everyday life."
+  },
+  {
+    "class": 9,
+    "slNo": 23,
+    "word": "Contribution",
+    "meaning": "Help given",
+    "sentence": "Every contribution matters."
+  },
+  {
+    "class": 9,
+    "slNo": 24,
+    "word": "Credibility",
+    "meaning": "Trustworthiness",
+    "sentence": "Integrity builds credibility."
+  },
+  {
+    "class": 9,
+    "slNo": 25,
+    "word": "Critical",
+    "meaning": "Carefully evaluating",
+    "sentence": "Critical thinking prevents mistakes."
+  },
+  {
+    "class": 9,
+    "slNo": 26,
+    "word": "Curiosity",
+    "meaning": "Desire to learn",
+    "sentence": "Curiosity inspires research."
+  },
+  {
+    "class": 9,
+    "slNo": 27,
+    "word": "Dedication",
+    "meaning": "Strong devotion",
+    "sentence": "Dedication brings remarkable success."
+  },
+  {
+    "class": 9,
+    "slNo": 28,
+    "word": "Deliberate",
+    "meaning": "Done after careful thought",
+    "sentence": "Make deliberate decisions."
+  },
+  {
+    "class": 9,
+    "slNo": 29,
+    "word": "Demonstrate",
+    "meaning": "Show clearly",
+    "sentence": "Demonstrate your reasoning with evidence."
+  },
+  {
+    "class": 9,
+    "slNo": 30,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes obstacles."
+  },
+  {
+    "class": 9,
+    "slNo": 31,
+    "word": "Diligence",
+    "meaning": "Careful hard work",
+    "sentence": "Diligence leads to achievement."
+  },
+  {
+    "class": 9,
+    "slNo": 32,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline shapes success."
+  },
+  {
+    "class": 9,
+    "slNo": 33,
+    "word": "Distinguish",
+    "meaning": "Recognize differences",
+    "sentence": "Distinguish facts from opinions."
+  },
+  {
+    "class": 9,
+    "slNo": 34,
+    "word": "Diversity",
+    "meaning": "Variety",
+    "sentence": "Diversity strengthens society."
+  },
+  {
+    "class": 9,
+    "slNo": 35,
+    "word": "Dynamic",
+    "meaning": "Energetic and changing",
+    "sentence": "A dynamic leader motivates others."
+  },
+  {
+    "class": 9,
+    "slNo": 36,
+    "word": "Efficiency",
+    "meaning": "Working effectively",
+    "sentence": "Efficiency saves time and effort."
+  },
+  {
+    "class": 9,
+    "slNo": 37,
+    "word": "Empathy",
+    "meaning": "Understanding others",
+    "sentence": "Empathy strengthens relationships."
+  },
+  {
+    "class": 9,
+    "slNo": 38,
+    "word": "Endeavour",
+    "meaning": "A serious effort",
+    "sentence": "Every endeavour teaches valuable lessons."
+  },
+  {
+    "class": 9,
+    "slNo": 39,
+    "word": "Enhance",
+    "meaning": "Improve",
+    "sentence": "Reading enhances vocabulary."
+  },
+  {
+    "class": 9,
+    "slNo": 40,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide responsible decisions."
+  },
+  {
+    "class": 9,
+    "slNo": 41,
+    "word": "Evaluate",
+    "meaning": "Judge carefully",
+    "sentence": "Evaluate evidence before concluding."
+  },
+  {
+    "class": 9,
+    "slNo": 42,
+    "word": "Excellence",
+    "meaning": "The highest quality",
+    "sentence": "Strive for excellence every day."
+  },
+  {
+    "class": 9,
+    "slNo": 43,
+    "word": "Facilitate",
+    "meaning": "Make easier",
+    "sentence": "Technology facilitates learning."
+  },
+  {
+    "class": 9,
+    "slNo": 44,
+    "word": "Foundation",
+    "meaning": "Strong base",
+    "sentence": "Values are the foundation of character."
+  },
+  {
+    "class": 9,
+    "slNo": 45,
+    "word": "Gratitude",
+    "meaning": "Thankfulness",
+    "sentence": "Express gratitude with sincerity."
+  },
+  {
+    "class": 9,
+    "slNo": 46,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony strengthens communities."
+  },
+  {
+    "class": 9,
+    "slNo": 47,
+    "word": "Hypothesis",
+    "meaning": "A testable explanation",
+    "sentence": "Scientists test every hypothesis."
+  },
+  {
+    "class": 9,
+    "slNo": 48,
+    "word": "Illustrate",
+    "meaning": "Explain with examples",
+    "sentence": "Illustrate your answer clearly."
+  },
+  {
+    "class": 9,
+    "slNo": 49,
+    "word": "Impact",
+    "meaning": "A strong effect",
+    "sentence": "Education has a lasting impact."
+  },
+  {
+    "class": 9,
+    "slNo": 50,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "An inclusive society values diversity."
+  },
+  {
+    "class": 9,
+    "slNo": 51,
+    "word": "Inference",
+    "meaning": "A logical conclusion",
+    "sentence": "Draw an inference from the passage."
+  },
+  {
+    "class": 9,
+    "slNo": 52,
+    "word": "Innovation",
+    "meaning": "A new idea",
+    "sentence": "Innovation transforms the future."
+  },
+  {
+    "class": 9,
+    "slNo": 53,
+    "word": "Insight",
+    "meaning": "Deep understanding",
+    "sentence": "Reading gives valuable insight."
+  },
+  {
+    "class": 9,
+    "slNo": 54,
+    "word": "Integrity",
+    "meaning": "Honesty and strong values",
+    "sentence": "Integrity is the mark of leadership."
+  },
+  {
+    "class": 9,
+    "slNo": 55,
+    "word": "Interpret",
+    "meaning": "Explain meaning",
+    "sentence": "Interpret the graph correctly."
+  },
+  {
+    "class": 9,
+    "slNo": 56,
+    "word": "Leadership",
+    "meaning": "Ability to guide",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 9,
+    "slNo": 57,
+    "word": "Logical",
+    "meaning": "Based on reason",
+    "sentence": "Support your answer with logical arguments."
+  },
+  {
+    "class": 9,
+    "slNo": 58,
+    "word": "Methodology",
+    "meaning": "A systematic method",
+    "sentence": "Good methodology improves research."
+  },
+  {
+    "class": 9,
+    "slNo": 59,
+    "word": "Mindset",
+    "meaning": "Way of thinking",
+    "sentence": "A growth mindset encourages learning."
+  },
+  {
+    "class": 9,
+    "slNo": 60,
+    "word": "Motivation",
+    "meaning": "Reason to act",
+    "sentence": "Motivation drives achievement."
+  },
+  {
+    "class": 9,
+    "slNo": 61,
+    "word": "Objective",
+    "meaning": "A goal",
+    "sentence": "Keep your objective clear."
+  },
+  {
+    "class": 9,
+    "slNo": 62,
+    "word": "Opportunity",
+    "meaning": "A favourable chance",
+    "sentence": "Every challenge hides an opportunity."
+  },
+  {
+    "class": 9,
+    "slNo": 63,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism builds confidence."
+  },
+  {
+    "class": 9,
+    "slNo": 64,
+    "word": "Perspective",
+    "meaning": "Point of view",
+    "sentence": "Respect different perspectives."
+  },
+  {
+    "class": 9,
+    "slNo": 65,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your full potential."
+  },
+  {
+    "class": 9,
+    "slNo": 66,
+    "word": "Practical",
+    "meaning": "Useful in real life",
+    "sentence": "Choose practical solutions."
+  },
+  {
+    "class": 9,
+    "slNo": 67,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation prevents anxiety."
+  },
+  {
+    "class": 9,
+    "slNo": 68,
+    "word": "Priority",
+    "meaning": "Most important task",
+    "sentence": "Decide your priorities wisely."
+  },
+  {
+    "class": 9,
+    "slNo": 69,
+    "word": "Progress",
+    "meaning": "Forward movement",
+    "sentence": "Celebrate meaningful progress."
+  },
+  {
+    "class": 9,
+    "slNo": 70,
+    "word": "Prosperity",
+    "meaning": "Success and well-being",
+    "sentence": "Education leads to prosperity."
+  },
+  {
+    "class": 9,
+    "slNo": 71,
+    "word": "Purpose",
+    "meaning": "Reason for action",
+    "sentence": "Study with a clear purpose."
+  },
+  {
+    "class": 9,
+    "slNo": 72,
+    "word": "Rational",
+    "meaning": "Based on logic",
+    "sentence": "Take rational decisions."
+  },
+  {
+    "class": 9,
+    "slNo": 73,
+    "word": "Reflect",
+    "meaning": "Think deeply",
+    "sentence": "Reflect on your learning regularly."
+  },
+  {
+    "class": 9,
+    "slNo": 74,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable team member."
+  },
+  {
+    "class": 9,
+    "slNo": 75,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience helps overcome failure."
+  },
+  {
+    "class": 9,
+    "slNo": 76,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Resourceful students find creative solutions."
+  },
+  {
+    "class": 9,
+    "slNo": 77,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility develops leadership."
+  },
+  {
+    "class": 9,
+    "slNo": 78,
+    "word": "Scientific",
+    "meaning": "Based on evidence",
+    "sentence": "Adopt a scientific attitude."
+  },
+  {
+    "class": 9,
+    "slNo": 79,
+    "word": "Significance",
+    "meaning": "Importance",
+    "sentence": "Understand the significance of history."
+  },
+  {
+    "class": 9,
+    "slNo": 80,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere appreciation."
+  },
+  {
+    "class": 9,
+    "slNo": 81,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Search for an effective solution."
+  },
+  {
+    "class": 9,
+    "slNo": 82,
+    "word": "Strategy",
+    "meaning": "A careful plan",
+    "sentence": "Use a thoughtful strategy."
+  },
+  {
+    "class": 9,
+    "slNo": 83,
+    "word": "Sustainability",
+    "meaning": "Wise use of resources",
+    "sentence": "Sustainability protects future generations."
+  },
+  {
+    "class": 9,
+    "slNo": 84,
+    "word": "Synthesize",
+    "meaning": "Combine ideas",
+    "sentence": "Synthesize information from different sources."
+  },
+  {
+    "class": 9,
+    "slNo": 85,
+    "word": "Talent",
+    "meaning": "Natural ability",
+    "sentence": "Develop your talents through practice."
+  },
+  {
+    "class": 9,
+    "slNo": 86,
+    "word": "Teamwork",
+    "meaning": "Working together",
+    "sentence": "Teamwork multiplies success."
+  },
+  {
+    "class": 9,
+    "slNo": 87,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes harmony."
+  },
+  {
+    "class": 9,
+    "slNo": 88,
+    "word": "Transform",
+    "meaning": "Change completely",
+    "sentence": "Education transforms lives."
+  },
+  {
+    "class": 9,
+    "slNo": 89,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives strength."
+  },
+  {
+    "class": 9,
+    "slNo": 90,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a vision for excellence."
+  },
+  {
+    "class": 9,
+    "slNo": 91,
+    "word": "Visionary",
+    "meaning": "One with foresight",
+    "sentence": "A visionary imagines a better future."
+  },
+  {
+    "class": 9,
+    "slNo": 92,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer for community service."
+  },
+  {
+    "class": 9,
+    "slNo": 93,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows through experience."
+  },
+  {
+    "class": 9,
+    "slNo": 94,
+    "word": "Evidence",
+    "meaning": "Facts supporting an idea",
+    "sentence": "Support every claim with evidence."
+  },
+  {
+    "class": 9,
+    "slNo": 95,
+    "word": "Citizenship",
+    "meaning": "Duties of citizens",
+    "sentence": "Responsible citizenship strengthens democracy."
+  },
+  {
+    "class": 9,
+    "slNo": 96,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Every achievement deserves appreciation."
+  },
+  {
+    "class": 9,
+    "slNo": 97,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to lasting success."
+  },
+  {
+    "class": 9,
+    "slNo": 98,
+    "word": "Innovation",
+    "meaning": "Creative improvement",
+    "sentence": "Innovation shapes tomorrow."
+  },
+  {
+    "class": 9,
+    "slNo": 99,
+    "word": "Scholarship",
+    "meaning": "Deep academic learning",
+    "sentence": "Scholarship requires curiosity and discipline."
+  },
+  {
+    "class": 9,
+    "slNo": 100,
+    "word": "Ethical",
+    "meaning": "Morally right",
+    "sentence": "Make ethical decisions in every situation."
+  },
+  {
+    "class": 10,
+    "slNo": 1,
+    "word": "Abstraction",
+    "meaning": "Thinking about ideas rather than objects",
+    "sentence": "Abstraction helps scientists develop theories."
+  },
+  {
+    "class": 10,
+    "slNo": 2,
+    "word": "Accountability",
+    "meaning": "Responsibility for actions",
+    "sentence": "Accountability builds trustworthy leadership."
+  },
+  {
+    "class": 10,
+    "slNo": 3,
+    "word": "Accreditation",
+    "meaning": "Official recognition",
+    "sentence": "The institution received national accreditation."
+  },
+  {
+    "class": 10,
+    "slNo": 4,
+    "word": "Adaptability",
+    "meaning": "Ability to adjust effectively",
+    "sentence": "Adaptability is essential in the modern world."
+  },
+  {
+    "class": 10,
+    "slNo": 5,
+    "word": "Advocacy",
+    "meaning": "Public support for a cause",
+    "sentence": "Youth advocacy can inspire positive change."
+  },
+  {
+    "class": 10,
+    "slNo": 6,
+    "word": "Aesthetic",
+    "meaning": "Concerned with beauty",
+    "sentence": "The monument has great aesthetic appeal."
+  },
+  {
+    "class": 10,
+    "slNo": 7,
+    "word": "Analytical",
+    "meaning": "Using logical reasoning",
+    "sentence": "Analytical thinking improves decision-making."
+  },
+  {
+    "class": 10,
+    "slNo": 8,
+    "word": "Anticipate",
+    "meaning": "Expect in advance",
+    "sentence": "Anticipate challenges before beginning a project."
+  },
+  {
+    "class": 10,
+    "slNo": 9,
+    "word": "Articulate",
+    "meaning": "Express clearly",
+    "sentence": "She articulated her views confidently."
+  },
+  {
+    "class": 10,
+    "slNo": 10,
+    "word": "Aspiration",
+    "meaning": "A strong ambition",
+    "sentence": "His aspiration is to serve the nation."
+  },
+  {
+    "class": 10,
+    "slNo": 11,
+    "word": "Authenticity",
+    "meaning": "Being genuine",
+    "sentence": "Authenticity earns lifelong respect."
+  },
+  {
+    "class": 10,
+    "slNo": 12,
+    "word": "Benchmark",
+    "meaning": "A standard of excellence",
+    "sentence": "Set a benchmark through dedication."
+  },
+  {
+    "class": 10,
+    "slNo": 13,
+    "word": "Catalyst",
+    "meaning": "Something that causes change",
+    "sentence": "Education is the catalyst for progress."
+  },
+  {
+    "class": 10,
+    "slNo": 14,
+    "word": "Collaboration",
+    "meaning": "Working together",
+    "sentence": "Global collaboration advances science."
+  },
+  {
+    "class": 10,
+    "slNo": 15,
+    "word": "Commitment",
+    "meaning": "Strong dedication",
+    "sentence": "Commitment transforms dreams into reality."
+  },
+  {
+    "class": 10,
+    "slNo": 16,
+    "word": "Competence",
+    "meaning": "Ability to perform effectively",
+    "sentence": "Competence grows with experience."
+  },
+  {
+    "class": 10,
+    "slNo": 17,
+    "word": "Comprehensive",
+    "meaning": "Complete and thorough",
+    "sentence": "Write a comprehensive explanation."
+  },
+  {
+    "class": 10,
+    "slNo": 18,
+    "word": "Conceptual",
+    "meaning": "Related to ideas",
+    "sentence": "Conceptual understanding is essential in Mathematics."
+  },
+  {
+    "class": 10,
+    "slNo": 19,
+    "word": "Consensus",
+    "meaning": "General agreement",
+    "sentence": "The committee reached a consensus."
+  },
+  {
+    "class": 10,
+    "slNo": 20,
+    "word": "Constructive",
+    "meaning": "Helpful and positive",
+    "sentence": "Offer constructive suggestions."
+  },
+  {
+    "class": 10,
+    "slNo": 21,
+    "word": "Contemporary",
+    "meaning": "Belonging to the present time",
+    "sentence": "Contemporary issues require thoughtful solutions."
+  },
+  {
+    "class": 10,
+    "slNo": 22,
+    "word": "Credibility",
+    "meaning": "Quality of being trusted",
+    "sentence": "Integrity strengthens credibility."
+  },
+  {
+    "class": 10,
+    "slNo": 23,
+    "word": "Critical",
+    "meaning": "Carefully evaluating",
+    "sentence": "Critical thinking prevents misinformation."
+  },
+  {
+    "class": 10,
+    "slNo": 24,
+    "word": "Curiosity",
+    "meaning": "Strong desire to know",
+    "sentence": "Curiosity drives innovation."
+  },
+  {
+    "class": 10,
+    "slNo": 25,
+    "word": "Dedication",
+    "meaning": "Devotion to a purpose",
+    "sentence": "Dedication leads to excellence."
+  },
+  {
+    "class": 10,
+    "slNo": 26,
+    "word": "Deliberate",
+    "meaning": "Done after careful thought",
+    "sentence": "Make deliberate decisions."
+  },
+  {
+    "class": 10,
+    "slNo": 27,
+    "word": "Demonstrate",
+    "meaning": "Show clearly",
+    "sentence": "Demonstrate your reasoning with evidence."
+  },
+  {
+    "class": 10,
+    "slNo": 28,
+    "word": "Determination",
+    "meaning": "Firm resolve",
+    "sentence": "Determination overcomes every obstacle."
+  },
+  {
+    "class": 10,
+    "slNo": 29,
+    "word": "Diligence",
+    "meaning": "Careful hard work",
+    "sentence": "Diligence is rewarded with success."
+  },
+  {
+    "class": 10,
+    "slNo": 30,
+    "word": "Discipline",
+    "meaning": "Self-control",
+    "sentence": "Discipline shapes future leaders."
+  },
+  {
+    "class": 10,
+    "slNo": 31,
+    "word": "Distinguish",
+    "meaning": "Recognize differences",
+    "sentence": "Distinguish facts from assumptions."
+  },
+  {
+    "class": 10,
+    "slNo": 32,
+    "word": "Diversity",
+    "meaning": "Variety among people or ideas",
+    "sentence": "Diversity enriches society."
+  },
+  {
+    "class": 10,
+    "slNo": 33,
+    "word": "Dynamic",
+    "meaning": "Energetic and progressive",
+    "sentence": "A dynamic leader inspires change."
+  },
+  {
+    "class": 10,
+    "slNo": 34,
+    "word": "Efficiency",
+    "meaning": "Working effectively",
+    "sentence": "Efficiency saves valuable resources."
+  },
+  {
+    "class": 10,
+    "slNo": 35,
+    "word": "Empathy",
+    "meaning": "Understanding others' feelings",
+    "sentence": "Empathy strengthens relationships."
+  },
+  {
+    "class": 10,
+    "slNo": 36,
+    "word": "Endeavour",
+    "meaning": "A serious effort",
+    "sentence": "Every endeavour adds experience."
+  },
+  {
+    "class": 10,
+    "slNo": 37,
+    "word": "Enhance",
+    "meaning": "Improve further",
+    "sentence": "Reading enhances communication skills."
+  },
+  {
+    "class": 10,
+    "slNo": 38,
+    "word": "Ethical",
+    "meaning": "Morally right",
+    "sentence": "Always make ethical decisions."
+  },
+  {
+    "class": 10,
+    "slNo": 39,
+    "word": "Evaluate",
+    "meaning": "Judge carefully",
+    "sentence": "Evaluate evidence before reaching conclusions."
+  },
+  {
+    "class": 10,
+    "slNo": 40,
+    "word": "Excellence",
+    "meaning": "The highest quality",
+    "sentence": "Strive for excellence in every field."
+  },
+  {
+    "class": 10,
+    "slNo": 41,
+    "word": "Facilitate",
+    "meaning": "Make easier",
+    "sentence": "Technology facilitates research."
+  },
+  {
+    "class": 10,
+    "slNo": 42,
+    "word": "Foundation",
+    "meaning": "Strong base",
+    "sentence": "Character is the foundation of success."
+  },
+  {
+    "class": 10,
+    "slNo": 43,
+    "word": "Global",
+    "meaning": "Relating to the whole world",
+    "sentence": "Global cooperation promotes peace."
+  },
+  {
+    "class": 10,
+    "slNo": 44,
+    "word": "Gratitude",
+    "meaning": "Being thankful",
+    "sentence": "Express gratitude sincerely."
+  },
+  {
+    "class": 10,
+    "slNo": 45,
+    "word": "Harmony",
+    "meaning": "Peaceful coexistence",
+    "sentence": "Harmony strengthens communities."
+  },
+  {
+    "class": 10,
+    "slNo": 46,
+    "word": "Hypothesis",
+    "meaning": "A testable explanation",
+    "sentence": "Scientists verify every hypothesis."
+  },
+  {
+    "class": 10,
+    "slNo": 47,
+    "word": "Illustrate",
+    "meaning": "Explain with examples",
+    "sentence": "Illustrate your answer logically."
+  },
+  {
+    "class": 10,
+    "slNo": 48,
+    "word": "Impact",
+    "meaning": "Strong effect",
+    "sentence": "Education has a lasting impact."
+  },
+  {
+    "class": 10,
+    "slNo": 49,
+    "word": "Inclusive",
+    "meaning": "Welcoming everyone",
+    "sentence": "Inclusive education benefits society."
+  },
+  {
+    "class": 10,
+    "slNo": 50,
+    "word": "Inference",
+    "meaning": "Logical conclusion",
+    "sentence": "Draw an inference from the data."
+  },
+  {
+    "class": 10,
+    "slNo": 51,
+    "word": "Innovation",
+    "meaning": "A creative improvement",
+    "sentence": "Innovation shapes the future."
+  },
+  {
+    "class": 10,
+    "slNo": 52,
+    "word": "Insight",
+    "meaning": "Deep understanding",
+    "sentence": "Experience provides valuable insight."
+  },
+  {
+    "class": 10,
+    "slNo": 53,
+    "word": "Integrity",
+    "meaning": "Honesty and strong values",
+    "sentence": "Integrity defines true leadership."
+  },
+  {
+    "class": 10,
+    "slNo": 54,
+    "word": "Interpret",
+    "meaning": "Explain meaning",
+    "sentence": "Interpret the graph accurately."
+  },
+  {
+    "class": 10,
+    "slNo": 55,
+    "word": "Leadership",
+    "meaning": "Ability to guide others",
+    "sentence": "Leadership begins with responsibility."
+  },
+  {
+    "class": 10,
+    "slNo": 56,
+    "word": "Logical",
+    "meaning": "Based on reason",
+    "sentence": "Support arguments with logical evidence."
+  },
+  {
+    "class": 10,
+    "slNo": 57,
+    "word": "Methodology",
+    "meaning": "Systematic method",
+    "sentence": "Research follows a clear methodology."
+  },
+  {
+    "class": 10,
+    "slNo": 58,
+    "word": "Mindset",
+    "meaning": "Way of thinking",
+    "sentence": "A growth mindset encourages learning."
+  },
+  {
+    "class": 10,
+    "slNo": 59,
+    "word": "Motivation",
+    "meaning": "Reason to act",
+    "sentence": "Motivation fuels achievement."
+  },
+  {
+    "class": 10,
+    "slNo": 60,
+    "word": "Objective",
+    "meaning": "A goal",
+    "sentence": "Keep your objective clear."
+  },
+  {
+    "class": 10,
+    "slNo": 61,
+    "word": "Opportunity",
+    "meaning": "A favourable chance",
+    "sentence": "Every challenge brings an opportunity."
+  },
+  {
+    "class": 10,
+    "slNo": 62,
+    "word": "Optimism",
+    "meaning": "Hopefulness",
+    "sentence": "Optimism inspires confidence."
+  },
+  {
+    "class": 10,
+    "slNo": 63,
+    "word": "Perspective",
+    "meaning": "Point of view",
+    "sentence": "Different perspectives improve understanding."
+  },
+  {
+    "class": 10,
+    "slNo": 64,
+    "word": "Potential",
+    "meaning": "Hidden ability",
+    "sentence": "Unlock your true potential."
+  },
+  {
+    "class": 10,
+    "slNo": 65,
+    "word": "Pragmatic",
+    "meaning": "Practical and realistic",
+    "sentence": "Take a pragmatic approach."
+  },
+  {
+    "class": 10,
+    "slNo": 66,
+    "word": "Preparation",
+    "meaning": "Getting ready",
+    "sentence": "Preparation reduces stress."
+  },
+  {
+    "class": 10,
+    "slNo": 67,
+    "word": "Priority",
+    "meaning": "Most important task",
+    "sentence": "Set priorities wisely."
+  },
+  {
+    "class": 10,
+    "slNo": 68,
+    "word": "Progress",
+    "meaning": "Forward movement",
+    "sentence": "Every effort contributes to progress."
+  },
+  {
+    "class": 10,
+    "slNo": 69,
+    "word": "Prosperity",
+    "meaning": "Success and well-being",
+    "sentence": "Education creates prosperity."
+  },
+  {
+    "class": 10,
+    "slNo": 70,
+    "word": "Purpose",
+    "meaning": "Reason for action",
+    "sentence": "Live with a meaningful purpose."
+  },
+  {
+    "class": 10,
+    "slNo": 71,
+    "word": "Rational",
+    "meaning": "Based on logic",
+    "sentence": "Make rational decisions."
+  },
+  {
+    "class": 10,
+    "slNo": 72,
+    "word": "Reflect",
+    "meaning": "Think deeply",
+    "sentence": "Reflect on your experiences."
+  },
+  {
+    "class": 10,
+    "slNo": 73,
+    "word": "Reliable",
+    "meaning": "Dependable",
+    "sentence": "Be a reliable team member."
+  },
+  {
+    "class": 10,
+    "slNo": 74,
+    "word": "Resilience",
+    "meaning": "Ability to recover",
+    "sentence": "Resilience helps overcome setbacks."
+  },
+  {
+    "class": 10,
+    "slNo": 75,
+    "word": "Resourceful",
+    "meaning": "Good at solving problems",
+    "sentence": "Resourceful people find opportunities."
+  },
+  {
+    "class": 10,
+    "slNo": 76,
+    "word": "Responsibility",
+    "meaning": "Duty and accountability",
+    "sentence": "Responsibility develops character."
+  },
+  {
+    "class": 10,
+    "slNo": 77,
+    "word": "Scholarly",
+    "meaning": "Showing deep knowledge",
+    "sentence": "Write in a scholarly manner."
+  },
+  {
+    "class": 10,
+    "slNo": 78,
+    "word": "Scientific",
+    "meaning": "Based on evidence",
+    "sentence": "Develop a scientific attitude."
+  },
+  {
+    "class": 10,
+    "slNo": 79,
+    "word": "Significance",
+    "meaning": "Importance",
+    "sentence": "Understand the significance of history."
+  },
+  {
+    "class": 10,
+    "slNo": 80,
+    "word": "Sincere",
+    "meaning": "Honest and genuine",
+    "sentence": "Offer sincere appreciation."
+  },
+  {
+    "class": 10,
+    "slNo": 81,
+    "word": "Solution",
+    "meaning": "Answer to a problem",
+    "sentence": "Seek sustainable solutions."
+  },
+  {
+    "class": 10,
+    "slNo": 82,
+    "word": "Strategy",
+    "meaning": "Careful plan",
+    "sentence": "Plan your strategy wisely."
+  },
+  {
+    "class": 10,
+    "slNo": 83,
+    "word": "Sustainability",
+    "meaning": "Wise use of resources",
+    "sentence": "Sustainability protects future generations."
+  },
+  {
+    "class": 10,
+    "slNo": 84,
+    "word": "Synthesize",
+    "meaning": "Combine ideas",
+    "sentence": "Synthesize information from multiple sources."
+  },
+  {
+    "class": 10,
+    "slNo": 85,
+    "word": "Tolerance",
+    "meaning": "Respecting differences",
+    "sentence": "Tolerance promotes unity."
+  },
+  {
+    "class": 10,
+    "slNo": 86,
+    "word": "Transform",
+    "meaning": "Change completely",
+    "sentence": "Education transforms lives."
+  },
+  {
+    "class": 10,
+    "slNo": 87,
+    "word": "Transparent",
+    "meaning": "Open and honest",
+    "sentence": "Transparent communication builds trust."
+  },
+  {
+    "class": 10,
+    "slNo": 88,
+    "word": "Unity",
+    "meaning": "Togetherness",
+    "sentence": "Unity gives strength."
+  },
+  {
+    "class": 10,
+    "slNo": 89,
+    "word": "Vision",
+    "meaning": "Future goal",
+    "sentence": "Have a clear vision."
+  },
+  {
+    "class": 10,
+    "slNo": 90,
+    "word": "Visionary",
+    "meaning": "One with foresight",
+    "sentence": "A visionary imagines a better tomorrow."
+  },
+  {
+    "class": 10,
+    "slNo": 91,
+    "word": "Volunteer",
+    "meaning": "Help willingly",
+    "sentence": "Volunteer for community service."
+  },
+  {
+    "class": 10,
+    "slNo": 92,
+    "word": "Wisdom",
+    "meaning": "Good judgement",
+    "sentence": "Wisdom grows through experience."
+  },
+  {
+    "class": 10,
+    "slNo": 93,
+    "word": "Evidence",
+    "meaning": "Facts supporting an idea",
+    "sentence": "Support every claim with evidence."
+  },
+  {
+    "class": 10,
+    "slNo": 94,
+    "word": "Citizenship",
+    "meaning": "Duties of citizens",
+    "sentence": "Responsible citizenship strengthens democracy."
+  },
+  {
+    "class": 10,
+    "slNo": 95,
+    "word": "Achievement",
+    "meaning": "Something accomplished",
+    "sentence": "Celebrate every achievement."
+  },
+  {
+    "class": 10,
+    "slNo": 96,
+    "word": "Perseverance",
+    "meaning": "Continuing despite difficulty",
+    "sentence": "Perseverance leads to success."
+  },
+  {
+    "class": 10,
+    "slNo": 97,
+    "word": "Scholarship",
+    "meaning": "Deep academic learning",
+    "sentence": "Scholarship requires discipline."
+  },
+  {
+    "class": 10,
+    "slNo": 98,
+    "word": "Innovation",
+    "meaning": "Creative advancement",
+    "sentence": "Innovation drives national development."
+  },
+  {
+    "class": 10,
+    "slNo": 99,
+    "word": "Ethics",
+    "meaning": "Moral principles",
+    "sentence": "Ethics guide professional life."
+  },
+  {
+    "class": 10,
+    "slNo": 100,
+    "word": "Legacy",
+    "meaning": "Something handed to future generations",
+    "sentence": "Build a legacy through good actions."
+  },
+  {
+    "class": 10,
+    "slNo": 101,
+    "word": "Exemplary",
+    "meaning": "Serving as an excellent example",
+    "sentence": "Her exemplary conduct inspired everyone."
+  },
+  {
+    "class": 10,
+    "slNo": 102,
+    "word": "Accountable",
+    "meaning": "Responsible for actions",
+    "sentence": "Be accountable for your decisions."
+  }
+]

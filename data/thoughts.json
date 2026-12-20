@@ -1,0 +1,5922 @@
+[
+  {
+    "class": 1,
+    "slNo": 1,
+    "thought": "Always be kind and help others."
+  },
+  {
+    "class": 1,
+    "slNo": 2,
+    "thought": "Every new day is a chance to learn something new."
+  },
+  {
+    "class": 1,
+    "slNo": 3,
+    "thought": "Speak the truth even when it is difficult."
+  },
+  {
+    "class": 1,
+    "slNo": 4,
+    "thought": "Good habits make a bright future."
+  },
+  {
+    "class": 1,
+    "slNo": 5,
+    "thought": "Respect your parents, teachers, and friends."
+  },
+  {
+    "class": 1,
+    "slNo": 6,
+    "thought": "A smile is the simplest way to spread happiness."
+  },
+  {
+    "class": 1,
+    "slNo": 7,
+    "thought": "Learning is the key to a better tomorrow."
+  },
+  {
+    "class": 1,
+    "slNo": 8,
+    "thought": "Be thankful for everything you have."
+  },
+  {
+    "class": 1,
+    "slNo": 9,
+    "thought": "Share your happiness with everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 10,
+    "thought": "Hard work always brings good results."
+  },
+  {
+    "class": 1,
+    "slNo": 11,
+    "thought": "Believe in yourself and never give up."
+  },
+  {
+    "class": 1,
+    "slNo": 12,
+    "thought": "Books are our best friends."
+  },
+  {
+    "class": 1,
+    "slNo": 13,
+    "thought": "Listen carefully and learn wisely."
+  },
+  {
+    "class": 1,
+    "slNo": 14,
+    "thought": "Helping others makes us better people."
+  },
+  {
+    "class": 1,
+    "slNo": 15,
+    "thought": "Keep your classroom clean and beautiful."
+  },
+  {
+    "class": 1,
+    "slNo": 16,
+    "thought": "Every mistake teaches an important lesson."
+  },
+  {
+    "class": 1,
+    "slNo": 17,
+    "thought": "Use kind words every day."
+  },
+  {
+    "class": 1,
+    "slNo": 18,
+    "thought": "Time is precious; use it wisely."
+  },
+  {
+    "class": 1,
+    "slNo": 19,
+    "thought": "Dream big and work hard."
+  },
+  {
+    "class": 1,
+    "slNo": 20,
+    "thought": "Honesty is the foundation of trust."
+  },
+  {
+    "class": 1,
+    "slNo": 21,
+    "thought": "Small steps lead to great success."
+  },
+  {
+    "class": 1,
+    "slNo": 22,
+    "thought": "Be brave enough to do the right thing."
+  },
+  {
+    "class": 1,
+    "slNo": 23,
+    "thought": "Knowledge grows when it is shared."
+  },
+  {
+    "class": 1,
+    "slNo": 24,
+    "thought": "Respect nature and protect the environment."
+  },
+  {
+    "class": 1,
+    "slNo": 25,
+    "thought": "Practice makes every skill better."
+  },
+  {
+    "class": 1,
+    "slNo": 26,
+    "thought": "Good manners make a good person."
+  },
+  {
+    "class": 1,
+    "slNo": 27,
+    "thought": "Every child has a special talent."
+  },
+  {
+    "class": 1,
+    "slNo": 28,
+    "thought": "Success begins with self-discipline."
+  },
+  {
+    "class": 1,
+    "slNo": 29,
+    "thought": "Never stop asking good questions."
+  },
+  {
+    "class": 1,
+    "slNo": 30,
+    "thought": "Stay positive in every situation."
+  },
+  {
+    "class": 1,
+    "slNo": 31,
+    "thought": "Kindness costs nothing but means everything."
+  },
+  {
+    "class": 1,
+    "slNo": 32,
+    "thought": "Be proud of your good actions."
+  },
+  {
+    "class": 1,
+    "slNo": 33,
+    "thought": "Reading every day makes you smarter."
+  },
+  {
+    "class": 1,
+    "slNo": 34,
+    "thought": "Patience helps us achieve great things."
+  },
+  {
+    "class": 1,
+    "slNo": 35,
+    "thought": "Keep learning with curiosity."
+  },
+  {
+    "class": 1,
+    "slNo": 36,
+    "thought": "Take care of your health."
+  },
+  {
+    "class": 1,
+    "slNo": 37,
+    "thought": "Be a responsible student every day."
+  },
+  {
+    "class": 1,
+    "slNo": 38,
+    "thought": "Every challenge helps you grow stronger."
+  },
+  {
+    "class": 1,
+    "slNo": 39,
+    "thought": "Work together as a team."
+  },
+  {
+    "class": 1,
+    "slNo": 40,
+    "thought": "Respect different ideas and opinions."
+  },
+  {
+    "class": 1,
+    "slNo": 41,
+    "thought": "Choose honesty over shortcuts."
+  },
+  {
+    "class": 1,
+    "slNo": 42,
+    "thought": "Be thankful before you ask for more."
+  },
+  {
+    "class": 1,
+    "slNo": 43,
+    "thought": "Learn from yesterday and improve today."
+  },
+  {
+    "class": 1,
+    "slNo": 44,
+    "thought": "Speak politely to everyone."
+  },
+  {
+    "class": 1,
+    "slNo": 45,
+    "thought": "Protect plants and animals."
+  },
+  {
+    "class": 1,
+    "slNo": 46,
+    "thought": "Success comes from regular practice."
+  },
+  {
+    "class": 1,
+    "slNo": 47,
+    "thought": "Never waste food or water."
+  },
+  {
+    "class": 1,
+    "slNo": 48,
+    "thought": "A cheerful heart spreads happiness."
+  },
+  {
+    "class": 1,
+    "slNo": 49,
+    "thought": "Every good deed makes the world better."
+  },
+  {
+    "class": 1,
+    "slNo": 50,
+    "thought": "Keep your promises."
+  },
+  {
+    "class": 1,
+    "slNo": 51,
+    "thought": "Do your best in everything."
+  },
+  {
+    "class": 1,
+    "slNo": 52,
+    "thought": "Confidence begins with preparation."
+  },
+  {
+    "class": 1,
+    "slNo": 53,
+    "thought": "Forgive and move forward."
+  },
+  {
+    "class": 1,
+    "slNo": 54,
+    "thought": "A clean mind and clean surroundings bring happiness."
+  },
+  {
+    "class": 1,
+    "slNo": 55,
+    "thought": "Learning never goes to waste."
+  },
+  {
+    "class": 1,
+    "slNo": 56,
+    "thought": "Use your talents to help others."
+  },
+  {
+    "class": 1,
+    "slNo": 57,
+    "thought": "Every day is a fresh beginning."
+  },
+  {
+    "class": 1,
+    "slNo": 58,
+    "thought": "Discipline is the path to success."
+  },
+  {
+    "class": 1,
+    "slNo": 59,
+    "thought": "Respect is earned through good actions."
+  },
+  {
+    "class": 1,
+    "slNo": 60,
+    "thought": "Take pride in your school."
+  },
+  {
+    "class": 1,
+    "slNo": 61,
+    "thought": "Be curious about the world."
+  },
+  {
+    "class": 1,
+    "slNo": 62,
+    "thought": "Use technology wisely."
+  },
+  {
+    "class": 1,
+    "slNo": 63,
+    "thought": "Good friends encourage good habits."
+  },
+  {
+    "class": 1,
+    "slNo": 64,
+    "thought": "Every book opens a new world."
+  },
+  {
+    "class": 1,
+    "slNo": 65,
+    "thought": "Stay humble when you succeed."
+  },
+  {
+    "class": 1,
+    "slNo": 66,
+    "thought": "Keep trying until you succeed."
+  },
+  {
+    "class": 1,
+    "slNo": 67,
+    "thought": "Value every minute of your day."
+  },
+  {
+    "class": 1,
+    "slNo": 68,
+    "thought": "Choose hope over fear."
+  },
+  {
+    "class": 1,
+    "slNo": 69,
+    "thought": "Care for the Earth every day."
+  },
+  {
+    "class": 1,
+    "slNo": 70,
+    "thought": "Listen more and speak kindly."
+  },
+  {
+    "class": 1,
+    "slNo": 71,
+    "thought": "Be thankful for your teachers."
+  },
+  {
+    "class": 1,
+    "slNo": 72,
+    "thought": "Practice kindness without expecting rewards."
+  },
+  {
+    "class": 1,
+    "slNo": 73,
+    "thought": "Learning is a lifelong journey."
+  },
+  {
+    "class": 1,
+    "slNo": 74,
+    "thought": "Face challenges with courage."
+  },
+  {
+    "class": 1,
+    "slNo": 75,
+    "thought": "Every goal starts with one step."
+  },
+  {
+    "class": 1,
+    "slNo": 76,
+    "thought": "Respect yourself and others."
+  },
+  {
+    "class": 1,
+    "slNo": 77,
+    "thought": "Helping one person can inspire many."
+  },
+  {
+    "class": 1,
+    "slNo": 78,
+    "thought": "Good character is true success."
+  },
+  {
+    "class": 1,
+    "slNo": 79,
+    "thought": "Take responsibility for your actions."
+  },
+  {
+    "class": 1,
+    "slNo": 80,
+    "thought": "Share knowledge with your friends."
+  },
+  {
+    "class": 1,
+    "slNo": 81,
+    "thought": "Stay calm and think before acting."
+  },
+  {
+    "class": 1,
+    "slNo": 82,
+    "thought": "Let your actions speak louder than words."
+  },
+  {
+    "class": 1,
+    "slNo": 83,
+    "thought": "Be honest in every situation."
+  },
+  {
+    "class": 1,
+    "slNo": 84,
+    "thought": "Keep your dreams alive."
+  },
+  {
+    "class": 1,
+    "slNo": 85,
+    "thought": "Healthy habits build a healthy life."
+  },
+  {
+    "class": 1,
+    "slNo": 86,
+    "thought": "Believe that you can improve every day."
+  },
+  {
+    "class": 1,
+    "slNo": 87,
+    "thought": "Make every day meaningful."
+  },
+  {
+    "class": 1,
+    "slNo": 88,
+    "thought": "Every effort brings you closer to success."
+  },
+  {
+    "class": 1,
+    "slNo": 89,
+    "thought": "Be thankful, be joyful, be helpful."
+  },
+  {
+    "class": 1,
+    "slNo": 90,
+    "thought": "Choose learning over excuses."
+  },
+  {
+    "class": 1,
+    "slNo": 91,
+    "thought": "Success grows from perseverance."
+  },
+  {
+    "class": 1,
+    "slNo": 92,
+    "thought": "Spread kindness wherever you go."
+  },
+  {
+    "class": 1,
+    "slNo": 93,
+    "thought": "Be a good example for others."
+  },
+  {
+    "class": 1,
+    "slNo": 94,
+    "thought": "Respect time and it will reward you."
+  },
+  {
+    "class": 1,
+    "slNo": 95,
+    "thought": "Fill your mind with positive thoughts."
+  },
+  {
+    "class": 1,
+    "slNo": 96,
+    "thought": "Learning together makes us stronger."
+  },
+  {
+    "class": 1,
+    "slNo": 97,
+    "thought": "Care for your school like your home."
+  },
+  {
+    "class": 1,
+    "slNo": 98,
+    "thought": "Never stop believing in yourself."
+  },
+  {
+    "class": 1,
+    "slNo": 99,
+    "thought": "Today is another opportunity to become better."
+  },
+  {
+    "class": 1,
+    "slNo": 100,
+    "thought": "Your future begins with today's choices."
+  },
+  {
+    "class": 1,
+    "slNo": 101,
+    "thought": "Let kindness be your greatest strength."
+  },
+  {
+    "class": 2,
+    "slNo": 1,
+    "thought": "Kindness makes every classroom a happier place to learn."
+  },
+  {
+    "class": 2,
+    "slNo": 2,
+    "thought": "Every question you ask helps your mind grow stronger."
+  },
+  {
+    "class": 2,
+    "slNo": 3,
+    "thought": "Good manners show the goodness in your heart."
+  },
+  {
+    "class": 2,
+    "slNo": 4,
+    "thought": "Believe in yourself, because every success begins with confidence."
+  },
+  {
+    "class": 2,
+    "slNo": 5,
+    "thought": "Reading a book every day opens a new world of ideas."
+  },
+  {
+    "class": 2,
+    "slNo": 6,
+    "thought": "Respect everyone, even when they are different from you."
+  },
+  {
+    "class": 2,
+    "slNo": 7,
+    "thought": "Small acts of honesty create lifelong trust."
+  },
+  {
+    "class": 2,
+    "slNo": 8,
+    "thought": "A helping hand is a gift everyone can give."
+  },
+  {
+    "class": 2,
+    "slNo": 9,
+    "thought": "Learning today prepares you for tomorrow's opportunities."
+  },
+  {
+    "class": 2,
+    "slNo": 10,
+    "thought": "Every mistake is a lesson that helps you improve."
+  },
+  {
+    "class": 2,
+    "slNo": 11,
+    "thought": "Use your words to encourage, not to hurt."
+  },
+  {
+    "class": 2,
+    "slNo": 12,
+    "thought": "Sharing knowledge makes everyone smarter."
+  },
+  {
+    "class": 2,
+    "slNo": 13,
+    "thought": "A thankful heart brings lasting happiness."
+  },
+  {
+    "class": 2,
+    "slNo": 14,
+    "thought": "Time is precious, so use every minute wisely."
+  },
+  {
+    "class": 2,
+    "slNo": 15,
+    "thought": "Hard work turns dreams into achievements."
+  },
+  {
+    "class": 2,
+    "slNo": 16,
+    "thought": "Take care of your books, they are your silent teachers."
+  },
+  {
+    "class": 2,
+    "slNo": 17,
+    "thought": "Every child can shine by doing their best."
+  },
+  {
+    "class": 2,
+    "slNo": 18,
+    "thought": "Listen carefully, because learning begins with listening."
+  },
+  {
+    "class": 2,
+    "slNo": 19,
+    "thought": "Keep your surroundings neat and clean."
+  },
+  {
+    "class": 2,
+    "slNo": 20,
+    "thought": "Practice every day to become better than yesterday."
+  },
+  {
+    "class": 2,
+    "slNo": 21,
+    "thought": "Choose honesty, even when no one is watching."
+  },
+  {
+    "class": 2,
+    "slNo": 22,
+    "thought": "Respect nature because it is our shared home."
+  },
+  {
+    "class": 2,
+    "slNo": 23,
+    "thought": "A cheerful smile spreads joy everywhere."
+  },
+  {
+    "class": 2,
+    "slNo": 24,
+    "thought": "Friendship grows through kindness and respect."
+  },
+  {
+    "class": 2,
+    "slNo": 25,
+    "thought": "Be brave enough to try something new."
+  },
+  {
+    "class": 2,
+    "slNo": 26,
+    "thought": "Success belongs to those who never stop learning."
+  },
+  {
+    "class": 2,
+    "slNo": 27,
+    "thought": "Helping others is one of the greatest strengths."
+  },
+  {
+    "class": 2,
+    "slNo": 28,
+    "thought": "Every sunrise is a fresh chance to improve yourself."
+  },
+  {
+    "class": 2,
+    "slNo": 29,
+    "thought": "Treat everyone with kindness and fairness."
+  },
+  {
+    "class": 2,
+    "slNo": 30,
+    "thought": "Good habits build a successful future."
+  },
+  {
+    "class": 2,
+    "slNo": 31,
+    "thought": "Curiosity leads to wonderful discoveries."
+  },
+  {
+    "class": 2,
+    "slNo": 32,
+    "thought": "Never be afraid to ask thoughtful questions."
+  },
+  {
+    "class": 2,
+    "slNo": 33,
+    "thought": "Patience helps us solve difficult problems."
+  },
+  {
+    "class": 2,
+    "slNo": 34,
+    "thought": "Learning with interest makes studies enjoyable."
+  },
+  {
+    "class": 2,
+    "slNo": 35,
+    "thought": "Healthy food and exercise keep us strong."
+  },
+  {
+    "class": 2,
+    "slNo": 36,
+    "thought": "Be proud of your honest efforts."
+  },
+  {
+    "class": 2,
+    "slNo": 37,
+    "thought": "Every small improvement is a step towards success."
+  },
+  {
+    "class": 2,
+    "slNo": 38,
+    "thought": "Respect your school and keep it beautiful."
+  },
+  {
+    "class": 2,
+    "slNo": 39,
+    "thought": "Books fill our minds with knowledge and imagination."
+  },
+  {
+    "class": 2,
+    "slNo": 40,
+    "thought": "Speak politely because words have great power."
+  },
+  {
+    "class": 2,
+    "slNo": 41,
+    "thought": "Dream big and work steadily towards your goals."
+  },
+  {
+    "class": 2,
+    "slNo": 42,
+    "thought": "Be responsible for your own actions."
+  },
+  {
+    "class": 2,
+    "slNo": 43,
+    "thought": "Kind actions are remembered for a long time."
+  },
+  {
+    "class": 2,
+    "slNo": 44,
+    "thought": "Teamwork helps everyone achieve more together."
+  },
+  {
+    "class": 2,
+    "slNo": 45,
+    "thought": "Learning never ends for a curious mind."
+  },
+  {
+    "class": 2,
+    "slNo": 46,
+    "thought": "Protect plants, animals, and the environment."
+  },
+  {
+    "class": 2,
+    "slNo": 47,
+    "thought": "Confidence grows through practice and preparation."
+  },
+  {
+    "class": 2,
+    "slNo": 48,
+    "thought": "Be thankful for every opportunity to learn."
+  },
+  {
+    "class": 2,
+    "slNo": 49,
+    "thought": "Every challenge helps you become stronger."
+  },
+  {
+    "class": 2,
+    "slNo": 50,
+    "thought": "Choose good friends who inspire you to improve."
+  },
+  {
+    "class": 2,
+    "slNo": 51,
+    "thought": "Your attitude decides how far you can go."
+  },
+  {
+    "class": 2,
+    "slNo": 52,
+    "thought": "Never waste water, food, or electricity."
+  },
+  {
+    "class": 2,
+    "slNo": 53,
+    "thought": "Respect time because it never returns."
+  },
+  {
+    "class": 2,
+    "slNo": 54,
+    "thought": "A positive mind finds solutions to problems."
+  },
+  {
+    "class": 2,
+    "slNo": 55,
+    "thought": "Practice kindness every single day."
+  },
+  {
+    "class": 2,
+    "slNo": 56,
+    "thought": "Success comes from discipline and determination."
+  },
+  {
+    "class": 2,
+    "slNo": 57,
+    "thought": "Help someone without expecting anything in return."
+  },
+  {
+    "class": 2,
+    "slNo": 58,
+    "thought": "Good character is more valuable than wealth."
+  },
+  {
+    "class": 2,
+    "slNo": 59,
+    "thought": "Keep trying until your efforts become success."
+  },
+  {
+    "class": 2,
+    "slNo": 60,
+    "thought": "Learn from every experience in life."
+  },
+  {
+    "class": 2,
+    "slNo": 61,
+    "thought": "Your actions speak louder than your words."
+  },
+  {
+    "class": 2,
+    "slNo": 62,
+    "thought": "Stay calm and think before making decisions."
+  },
+  {
+    "class": 2,
+    "slNo": 63,
+    "thought": "Knowledge becomes meaningful when we use it wisely."
+  },
+  {
+    "class": 2,
+    "slNo": 64,
+    "thought": "Every day is an opportunity to grow."
+  },
+  {
+    "class": 2,
+    "slNo": 65,
+    "thought": "Believe that you can make a difference."
+  },
+  {
+    "class": 2,
+    "slNo": 66,
+    "thought": "Take pride in doing every task well."
+  },
+  {
+    "class": 2,
+    "slNo": 67,
+    "thought": "Forgiveness makes our hearts lighter."
+  },
+  {
+    "class": 2,
+    "slNo": 68,
+    "thought": "Use technology wisely to learn new things."
+  },
+  {
+    "class": 2,
+    "slNo": 69,
+    "thought": "Respect different cultures and traditions."
+  },
+  {
+    "class": 2,
+    "slNo": 70,
+    "thought": "Choose courage instead of fear."
+  },
+  {
+    "class": 2,
+    "slNo": 71,
+    "thought": "Be honest with yourself and others."
+  },
+  {
+    "class": 2,
+    "slNo": 72,
+    "thought": "Learning together makes the classroom stronger."
+  },
+  {
+    "class": 2,
+    "slNo": 73,
+    "thought": "Practice good habits at home and school."
+  },
+  {
+    "class": 2,
+    "slNo": 74,
+    "thought": "Every dream starts with a single step."
+  },
+  {
+    "class": 2,
+    "slNo": 75,
+    "thought": "Show gratitude to those who help you."
+  },
+  {
+    "class": 2,
+    "slNo": 76,
+    "thought": "Keep hope alive during difficult times."
+  },
+  {
+    "class": 2,
+    "slNo": 77,
+    "thought": "Be careful with your words and actions."
+  },
+  {
+    "class": 2,
+    "slNo": 78,
+    "thought": "Success is earned through regular effort."
+  },
+  {
+    "class": 2,
+    "slNo": 79,
+    "thought": "Protect our Earth for future generations."
+  },
+  {
+    "class": 2,
+    "slNo": 80,
+    "thought": "Smile often because happiness is contagious."
+  },
+  {
+    "class": 2,
+    "slNo": 81,
+    "thought": "Face every challenge with confidence."
+  },
+  {
+    "class": 2,
+    "slNo": 82,
+    "thought": "Learn something valuable every day."
+  },
+  {
+    "class": 2,
+    "slNo": 83,
+    "thought": "Take responsibility for your learning."
+  },
+  {
+    "class": 2,
+    "slNo": 84,
+    "thought": "Respect all forms of work and workers."
+  },
+  {
+    "class": 2,
+    "slNo": 85,
+    "thought": "Good decisions create a better future."
+  },
+  {
+    "class": 2,
+    "slNo": 86,
+    "thought": "Keep your promises whenever possible."
+  },
+  {
+    "class": 2,
+    "slNo": 87,
+    "thought": "Use your talents to help others."
+  },
+  {
+    "class": 2,
+    "slNo": 88,
+    "thought": "Choose kindness over anger."
+  },
+  {
+    "class": 2,
+    "slNo": 89,
+    "thought": "Stay focused on your goals."
+  },
+  {
+    "class": 2,
+    "slNo": 90,
+    "thought": "Every book teaches a valuable lesson."
+  },
+  {
+    "class": 2,
+    "slNo": 91,
+    "thought": "Be patient while learning new skills."
+  },
+  {
+    "class": 2,
+    "slNo": 92,
+    "thought": "Celebrate the success of others."
+  },
+  {
+    "class": 2,
+    "slNo": 93,
+    "thought": "Learn from your failures and move forward."
+  },
+  {
+    "class": 2,
+    "slNo": 94,
+    "thought": "Every child has the power to inspire others."
+  },
+  {
+    "class": 2,
+    "slNo": 95,
+    "thought": "Make your classroom a place of joy and learning."
+  },
+  {
+    "class": 2,
+    "slNo": 96,
+    "thought": "Be thankful for your family and teachers."
+  },
+  {
+    "class": 2,
+    "slNo": 97,
+    "thought": "Keep improving with every passing day."
+  },
+  {
+    "class": 2,
+    "slNo": 98,
+    "thought": "True success begins with good values."
+  },
+  {
+    "class": 2,
+    "slNo": 99,
+    "thought": "Your future is shaped by today's choices."
+  },
+  {
+    "class": 2,
+    "slNo": 100,
+    "thought": "Always leave a place cleaner than you found it."
+  },
+  {
+    "class": 3,
+    "slNo": 1,
+    "thought": "The habit of reading every day opens the door to endless knowledge."
+  },
+  {
+    "class": 3,
+    "slNo": 2,
+    "thought": "Every good decision you make today shapes a brighter tomorrow."
+  },
+  {
+    "class": 3,
+    "slNo": 3,
+    "thought": "True friendship is built on trust, kindness, and respect."
+  },
+  {
+    "class": 3,
+    "slNo": 4,
+    "thought": "Success is the result of consistent effort, not luck."
+  },
+  {
+    "class": 3,
+    "slNo": 5,
+    "thought": "A curious mind always finds new ways to learn and grow."
+  },
+  {
+    "class": 3,
+    "slNo": 6,
+    "thought": "Good manners make a lasting impression wherever you go."
+  },
+  {
+    "class": 3,
+    "slNo": 7,
+    "thought": "Every question you ask helps you discover something new."
+  },
+  {
+    "class": 3,
+    "slNo": 8,
+    "thought": "Helping others is one of the greatest ways to show kindness."
+  },
+  {
+    "class": 3,
+    "slNo": 9,
+    "thought": "Believe in yourself because every achievement begins with confidence."
+  },
+  {
+    "class": 3,
+    "slNo": 10,
+    "thought": "Learning with interest makes every lesson enjoyable."
+  },
+  {
+    "class": 3,
+    "slNo": 11,
+    "thought": "Respect is shown through our words and actions."
+  },
+  {
+    "class": 3,
+    "slNo": 12,
+    "thought": "Every challenge is an opportunity to become stronger."
+  },
+  {
+    "class": 3,
+    "slNo": 13,
+    "thought": "Honesty is a treasure that never loses its value."
+  },
+  {
+    "class": 3,
+    "slNo": 14,
+    "thought": "Time is precious, so use it wisely every day."
+  },
+  {
+    "class": 3,
+    "slNo": 15,
+    "thought": "A grateful heart finds happiness in simple things."
+  },
+  {
+    "class": 3,
+    "slNo": 16,
+    "thought": "Books help us travel to places without leaving home."
+  },
+  {
+    "class": 3,
+    "slNo": 17,
+    "thought": "Kind words have the power to brighten someone's day."
+  },
+  {
+    "class": 3,
+    "slNo": 18,
+    "thought": "Practice turns small efforts into great achievements."
+  },
+  {
+    "class": 3,
+    "slNo": 19,
+    "thought": "Good habits are the building blocks of success."
+  },
+  {
+    "class": 3,
+    "slNo": 20,
+    "thought": "Listening carefully is the first step to learning well."
+  },
+  {
+    "class": 3,
+    "slNo": 21,
+    "thought": "Dream big, but remember to work hard every day."
+  },
+  {
+    "class": 3,
+    "slNo": 22,
+    "thought": "A smile shared with others spreads happiness everywhere."
+  },
+  {
+    "class": 3,
+    "slNo": 23,
+    "thought": "Never be afraid to learn from your mistakes."
+  },
+  {
+    "class": 3,
+    "slNo": 24,
+    "thought": "Respect nature because it gives us everything we need."
+  },
+  {
+    "class": 3,
+    "slNo": 25,
+    "thought": "Teamwork makes difficult tasks easier and more enjoyable."
+  },
+  {
+    "class": 3,
+    "slNo": 26,
+    "thought": "Every sunrise gives us a fresh chance to improve."
+  },
+  {
+    "class": 3,
+    "slNo": 27,
+    "thought": "Small acts of kindness create a better world."
+  },
+  {
+    "class": 3,
+    "slNo": 28,
+    "thought": "Learning never ends for those who stay curious."
+  },
+  {
+    "class": 3,
+    "slNo": 29,
+    "thought": "Patience helps us solve problems with a calm mind."
+  },
+  {
+    "class": 3,
+    "slNo": 30,
+    "thought": "Take pride in doing every task sincerely."
+  },
+  {
+    "class": 3,
+    "slNo": 31,
+    "thought": "Knowledge becomes valuable when we share it with others."
+  },
+  {
+    "class": 3,
+    "slNo": 32,
+    "thought": "Be thankful for every opportunity to learn."
+  },
+  {
+    "class": 3,
+    "slNo": 33,
+    "thought": "Discipline helps us achieve our goals with confidence."
+  },
+  {
+    "class": 3,
+    "slNo": 34,
+    "thought": "Treat everyone with fairness and respect."
+  },
+  {
+    "class": 3,
+    "slNo": 35,
+    "thought": "Hard work today creates success tomorrow."
+  },
+  {
+    "class": 3,
+    "slNo": 36,
+    "thought": "Your attitude decides how you face every challenge."
+  },
+  {
+    "class": 3,
+    "slNo": 37,
+    "thought": "Reading good books fills the mind with bright ideas."
+  },
+  {
+    "class": 3,
+    "slNo": 38,
+    "thought": "Never stop trying because progress takes time."
+  },
+  {
+    "class": 3,
+    "slNo": 39,
+    "thought": "Every child has the ability to make a difference."
+  },
+  {
+    "class": 3,
+    "slNo": 40,
+    "thought": "Choose honesty even when it is not easy."
+  },
+  {
+    "class": 3,
+    "slNo": 41,
+    "thought": "Respect your school as your second home."
+  },
+  {
+    "class": 3,
+    "slNo": 42,
+    "thought": "Learning together makes the classroom stronger."
+  },
+  {
+    "class": 3,
+    "slNo": 43,
+    "thought": "Good friends encourage us to become better people."
+  },
+  {
+    "class": 3,
+    "slNo": 44,
+    "thought": "Keep your surroundings neat and clean."
+  },
+  {
+    "class": 3,
+    "slNo": 45,
+    "thought": "Success begins with one small step taken every day."
+  },
+  {
+    "class": 3,
+    "slNo": 46,
+    "thought": "Every effort brings you closer to your dreams."
+  },
+  {
+    "class": 3,
+    "slNo": 47,
+    "thought": "Use your talents to help others."
+  },
+  {
+    "class": 3,
+    "slNo": 48,
+    "thought": "A positive attitude makes every challenge easier."
+  },
+  {
+    "class": 3,
+    "slNo": 49,
+    "thought": "Take care of your health with good habits."
+  },
+  {
+    "class": 3,
+    "slNo": 50,
+    "thought": "Speak politely because kind words are always remembered."
+  },
+  {
+    "class": 3,
+    "slNo": 51,
+    "thought": "Confidence grows when we prepare well."
+  },
+  {
+    "class": 3,
+    "slNo": 52,
+    "thought": "Protect plants and animals with care."
+  },
+  {
+    "class": 3,
+    "slNo": 53,
+    "thought": "Good character is more valuable than wealth."
+  },
+  {
+    "class": 3,
+    "slNo": 54,
+    "thought": "Be responsible for your actions and your learning."
+  },
+  {
+    "class": 3,
+    "slNo": 55,
+    "thought": "Forgiveness makes our hearts peaceful."
+  },
+  {
+    "class": 3,
+    "slNo": 56,
+    "thought": "Never waste food, water, or electricity."
+  },
+  {
+    "class": 3,
+    "slNo": 57,
+    "thought": "Learning is the greatest gift you can give yourself."
+  },
+  {
+    "class": 3,
+    "slNo": 58,
+    "thought": "Stay focused on your goals and keep moving forward."
+  },
+  {
+    "class": 3,
+    "slNo": 59,
+    "thought": "Every book teaches us a lesson for life."
+  },
+  {
+    "class": 3,
+    "slNo": 60,
+    "thought": "Curiosity is the beginning of discovery."
+  },
+  {
+    "class": 3,
+    "slNo": 61,
+    "thought": "Share happiness by helping someone every day."
+  },
+  {
+    "class": 3,
+    "slNo": 62,
+    "thought": "Every new skill begins with practice."
+  },
+  {
+    "class": 3,
+    "slNo": 63,
+    "thought": "Respect different ideas and learn from them."
+  },
+  {
+    "class": 3,
+    "slNo": 64,
+    "thought": "Good choices create a bright future."
+  },
+  {
+    "class": 3,
+    "slNo": 65,
+    "thought": "Face difficulties with courage and hope."
+  },
+  {
+    "class": 3,
+    "slNo": 66,
+    "thought": "Take every opportunity to improve yourself."
+  },
+  {
+    "class": 3,
+    "slNo": 67,
+    "thought": "A clean classroom helps us learn better."
+  },
+  {
+    "class": 3,
+    "slNo": 68,
+    "thought": "Kindness makes both the giver and receiver happy."
+  },
+  {
+    "class": 3,
+    "slNo": 69,
+    "thought": "Every day is a new page in your story."
+  },
+  {
+    "class": 3,
+    "slNo": 70,
+    "thought": "Success grows through patience and perseverance."
+  },
+  {
+    "class": 3,
+    "slNo": 71,
+    "thought": "Be proud of your honest efforts."
+  },
+  {
+    "class": 3,
+    "slNo": 72,
+    "thought": "Knowledge lights the path to success."
+  },
+  {
+    "class": 3,
+    "slNo": 73,
+    "thought": "Keep learning because education has no finish line."
+  },
+  {
+    "class": 3,
+    "slNo": 74,
+    "thought": "Your actions reflect your values."
+  },
+  {
+    "class": 3,
+    "slNo": 75,
+    "thought": "Every good habit makes life easier."
+  },
+  {
+    "class": 3,
+    "slNo": 76,
+    "thought": "Learn to appreciate the efforts of others."
+  },
+  {
+    "class": 3,
+    "slNo": 77,
+    "thought": "Be cheerful and spread positive energy."
+  },
+  {
+    "class": 3,
+    "slNo": 78,
+    "thought": "Respect time because it never comes back."
+  },
+  {
+    "class": 3,
+    "slNo": 79,
+    "thought": "Small improvements every day lead to big success."
+  },
+  {
+    "class": 3,
+    "slNo": 80,
+    "thought": "Good thoughts inspire good actions."
+  },
+  {
+    "class": 3,
+    "slNo": 81,
+    "thought": "Take responsibility for making your dreams come true."
+  },
+  {
+    "class": 3,
+    "slNo": 82,
+    "thought": "Never stop believing in your abilities."
+  },
+  {
+    "class": 3,
+    "slNo": 83,
+    "thought": "A helpful student is loved by everyone."
+  },
+  {
+    "class": 3,
+    "slNo": 84,
+    "thought": "Choose hope instead of fear."
+  },
+  {
+    "class": 3,
+    "slNo": 85,
+    "thought": "Learning from others makes us wiser."
+  },
+  {
+    "class": 3,
+    "slNo": 86,
+    "thought": "Be thankful for your teachers and parents."
+  },
+  {
+    "class": 3,
+    "slNo": 87,
+    "thought": "Practice honesty in every situation."
+  },
+  {
+    "class": 3,
+    "slNo": 88,
+    "thought": "Success belongs to those who never give up."
+  },
+  {
+    "class": 3,
+    "slNo": 89,
+    "thought": "Fill your mind with positive thoughts."
+  },
+  {
+    "class": 3,
+    "slNo": 90,
+    "thought": "Every lesson learned makes you stronger."
+  },
+  {
+    "class": 3,
+    "slNo": 91,
+    "thought": "Good values make a great personality."
+  },
+  {
+    "class": 3,
+    "slNo": 92,
+    "thought": "Celebrate the success of your friends."
+  },
+  {
+    "class": 3,
+    "slNo": 93,
+    "thought": "Learn something new every single day."
+  },
+  {
+    "class": 3,
+    "slNo": 94,
+    "thought": "Respect yourself by doing the right thing."
+  },
+  {
+    "class": 3,
+    "slNo": 95,
+    "thought": "Be the reason someone smiles today."
+  },
+  {
+    "class": 3,
+    "slNo": 96,
+    "thought": "Your future depends on today's efforts."
+  },
+  {
+    "class": 3,
+    "slNo": 97,
+    "thought": "Hard work always speaks louder than excuses."
+  },
+  {
+    "class": 3,
+    "slNo": 98,
+    "thought": "Keep your promises whenever possible."
+  },
+  {
+    "class": 3,
+    "slNo": 99,
+    "thought": "Every dream becomes possible with determination."
+  },
+  {
+    "class": 3,
+    "slNo": 100,
+    "thought": "Choose kindness because it costs nothing."
+  },
+  {
+    "class": 3,
+    "slNo": 101,
+    "thought": "Make every day meaningful through good actions."
+  },
+  {
+    "class": 3,
+    "slNo": 102,
+    "thought": "Education is the strongest tool for a better future."
+  },
+  {
+    "class": 4,
+    "slNo": 1,
+    "thought": "Success begins with a disciplined mind and a positive attitude."
+  },
+  {
+    "class": 4,
+    "slNo": 2,
+    "thought": "Every good habit you build today shapes a better tomorrow."
+  },
+  {
+    "class": 4,
+    "slNo": 3,
+    "thought": "Knowledge grows when we stay curious and keep asking questions."
+  },
+  {
+    "class": 4,
+    "slNo": 4,
+    "thought": "True education teaches us to think, care, and act wisely."
+  },
+  {
+    "class": 4,
+    "slNo": 5,
+    "thought": "Kindness is a language that everyone can understand."
+  },
+  {
+    "class": 4,
+    "slNo": 6,
+    "thought": "Reading every day strengthens both the mind and the imagination."
+  },
+  {
+    "class": 4,
+    "slNo": 7,
+    "thought": "Respect is earned through our actions, not our words alone."
+  },
+  {
+    "class": 4,
+    "slNo": 8,
+    "thought": "Every challenge is an opportunity to learn something valuable."
+  },
+  {
+    "class": 4,
+    "slNo": 9,
+    "thought": "Honesty builds trust that lasts a lifetime."
+  },
+  {
+    "class": 4,
+    "slNo": 10,
+    "thought": "Small improvements every day lead to great achievements."
+  },
+  {
+    "class": 4,
+    "slNo": 11,
+    "thought": "Time is the most valuable gift; use it wisely."
+  },
+  {
+    "class": 4,
+    "slNo": 12,
+    "thought": "Believe in your abilities and never stop learning."
+  },
+  {
+    "class": 4,
+    "slNo": 13,
+    "thought": "Good character is the greatest achievement in life."
+  },
+  {
+    "class": 4,
+    "slNo": 14,
+    "thought": "A thankful heart finds joy in every opportunity."
+  },
+  {
+    "class": 4,
+    "slNo": 15,
+    "thought": "Hard work turns dreams into reality."
+  },
+  {
+    "class": 4,
+    "slNo": 16,
+    "thought": "Learning becomes meaningful when we apply it in life."
+  },
+  {
+    "class": 4,
+    "slNo": 17,
+    "thought": "Every mistake is a lesson waiting to be understood."
+  },
+  {
+    "class": 4,
+    "slNo": 18,
+    "thought": "Teamwork makes difficult tasks easier to accomplish."
+  },
+  {
+    "class": 4,
+    "slNo": 19,
+    "thought": "Protecting nature is our responsibility and our duty."
+  },
+  {
+    "class": 4,
+    "slNo": 20,
+    "thought": "Good manners reflect a good personality."
+  },
+  {
+    "class": 4,
+    "slNo": 21,
+    "thought": "Every book opens the door to a new world."
+  },
+  {
+    "class": 4,
+    "slNo": 22,
+    "thought": "Patience helps us make better decisions."
+  },
+  {
+    "class": 4,
+    "slNo": 23,
+    "thought": "A positive attitude inspires everyone around us."
+  },
+  {
+    "class": 4,
+    "slNo": 24,
+    "thought": "Discipline is the bridge between goals and success."
+  },
+  {
+    "class": 4,
+    "slNo": 25,
+    "thought": "Success is not about speed but about steady progress."
+  },
+  {
+    "class": 4,
+    "slNo": 26,
+    "thought": "Helping others makes us stronger as a community."
+  },
+  {
+    "class": 4,
+    "slNo": 27,
+    "thought": "Confidence grows through preparation and practice."
+  },
+  {
+    "class": 4,
+    "slNo": 28,
+    "thought": "Knowledge becomes powerful when shared with others."
+  },
+  {
+    "class": 4,
+    "slNo": 29,
+    "thought": "Every sunrise offers a fresh chance to improve."
+  },
+  {
+    "class": 4,
+    "slNo": 30,
+    "thought": "Respect every person because everyone deserves kindness."
+  },
+  {
+    "class": 4,
+    "slNo": 31,
+    "thought": "Dream big, stay humble, and work consistently."
+  },
+  {
+    "class": 4,
+    "slNo": 32,
+    "thought": "Good friends encourage us to become better people."
+  },
+  {
+    "class": 4,
+    "slNo": 33,
+    "thought": "Listening carefully is an important learning skill."
+  },
+  {
+    "class": 4,
+    "slNo": 34,
+    "thought": "Curiosity leads to discovery and innovation."
+  },
+  {
+    "class": 4,
+    "slNo": 35,
+    "thought": "Be responsible for your words and actions."
+  },
+  {
+    "class": 4,
+    "slNo": 36,
+    "thought": "Choose honesty even when it is difficult."
+  },
+  {
+    "class": 4,
+    "slNo": 37,
+    "thought": "Every effort you make brings you closer to success."
+  },
+  {
+    "class": 4,
+    "slNo": 38,
+    "thought": "A clean environment reflects responsible citizens."
+  },
+  {
+    "class": 4,
+    "slNo": 39,
+    "thought": "Learning is a journey that never ends."
+  },
+  {
+    "class": 4,
+    "slNo": 40,
+    "thought": "Your attitude determines your altitude."
+  },
+  {
+    "class": 4,
+    "slNo": 41,
+    "thought": "Practice today creates confidence tomorrow."
+  },
+  {
+    "class": 4,
+    "slNo": 42,
+    "thought": "Success grows through perseverance and determination."
+  },
+  {
+    "class": 4,
+    "slNo": 43,
+    "thought": "Use technology to learn and create, not to waste time."
+  },
+  {
+    "class": 4,
+    "slNo": 44,
+    "thought": "Good values are more precious than wealth."
+  },
+  {
+    "class": 4,
+    "slNo": 45,
+    "thought": "Take pride in doing every task sincerely."
+  },
+  {
+    "class": 4,
+    "slNo": 46,
+    "thought": "Every question brings a new opportunity to learn."
+  },
+  {
+    "class": 4,
+    "slNo": 47,
+    "thought": "Respect time because it never returns."
+  },
+  {
+    "class": 4,
+    "slNo": 48,
+    "thought": "True leadership begins with serving others."
+  },
+  {
+    "class": 4,
+    "slNo": 49,
+    "thought": "Face every difficulty with courage and hope."
+  },
+  {
+    "class": 4,
+    "slNo": 50,
+    "thought": "Good decisions create a bright future."
+  },
+  {
+    "class": 4,
+    "slNo": 51,
+    "thought": "Education gives us the power to change the world."
+  },
+  {
+    "class": 4,
+    "slNo": 52,
+    "thought": "Be the reason someone feels encouraged today."
+  },
+  {
+    "class": 4,
+    "slNo": 53,
+    "thought": "Reading improves both knowledge and imagination."
+  },
+  {
+    "class": 4,
+    "slNo": 54,
+    "thought": "Take care of your health through good habits."
+  },
+  {
+    "class": 4,
+    "slNo": 55,
+    "thought": "Every kind word has the power to inspire."
+  },
+  {
+    "class": 4,
+    "slNo": 56,
+    "thought": "Success is earned through regular effort."
+  },
+  {
+    "class": 4,
+    "slNo": 57,
+    "thought": "Celebrate the achievements of others with happiness."
+  },
+  {
+    "class": 4,
+    "slNo": 58,
+    "thought": "Learning together makes everyone stronger."
+  },
+  {
+    "class": 4,
+    "slNo": 59,
+    "thought": "Every child has the power to make a difference."
+  },
+  {
+    "class": 4,
+    "slNo": 60,
+    "thought": "Protect water because every drop matters."
+  },
+  {
+    "class": 4,
+    "slNo": 61,
+    "thought": "Believe that every day is a new beginning."
+  },
+  {
+    "class": 4,
+    "slNo": 62,
+    "thought": "Good thoughts lead to good actions."
+  },
+  {
+    "class": 4,
+    "slNo": 63,
+    "thought": "Knowledge lights the path to wisdom."
+  },
+  {
+    "class": 4,
+    "slNo": 64,
+    "thought": "Stay focused on your goals with patience."
+  },
+  {
+    "class": 4,
+    "slNo": 65,
+    "thought": "Respect diversity because it enriches our lives."
+  },
+  {
+    "class": 4,
+    "slNo": 66,
+    "thought": "Practice gratitude every single day."
+  },
+  {
+    "class": 4,
+    "slNo": 67,
+    "thought": "Your future depends on the choices you make today."
+  },
+  {
+    "class": 4,
+    "slNo": 68,
+    "thought": "Keep your promises and value your word."
+  },
+  {
+    "class": 4,
+    "slNo": 69,
+    "thought": "Learning from failure is a sign of strength."
+  },
+  {
+    "class": 4,
+    "slNo": 70,
+    "thought": "Books are lifelong companions in our journey."
+  },
+  {
+    "class": 4,
+    "slNo": 71,
+    "thought": "Use your talents to help others."
+  },
+  {
+    "class": 4,
+    "slNo": 72,
+    "thought": "Every challenge prepares you for greater success."
+  },
+  {
+    "class": 4,
+    "slNo": 73,
+    "thought": "Good habits become lifelong strengths."
+  },
+  {
+    "class": 4,
+    "slNo": 74,
+    "thought": "Never stop believing in your dreams."
+  },
+  {
+    "class": 4,
+    "slNo": 75,
+    "thought": "Be calm, think wisely, and act responsibly."
+  },
+  {
+    "class": 4,
+    "slNo": 76,
+    "thought": "Success comes to those who stay determined."
+  },
+  {
+    "class": 4,
+    "slNo": 77,
+    "thought": "Take responsibility for your own learning."
+  },
+  {
+    "class": 4,
+    "slNo": 78,
+    "thought": "Every act of kindness creates a happier world."
+  },
+  {
+    "class": 4,
+    "slNo": 79,
+    "thought": "Education teaches us to solve problems with wisdom."
+  },
+  {
+    "class": 4,
+    "slNo": 80,
+    "thought": "Value every opportunity to improve yourself."
+  },
+  {
+    "class": 4,
+    "slNo": 81,
+    "thought": "Hard work always leaves a lasting reward."
+  },
+  {
+    "class": 4,
+    "slNo": 82,
+    "thought": "Respect your school as a place of learning and growth."
+  },
+  {
+    "class": 4,
+    "slNo": 83,
+    "thought": "Kindness creates friendships that last."
+  },
+  {
+    "class": 4,
+    "slNo": 84,
+    "thought": "Every day is a chance to become your best self."
+  },
+  {
+    "class": 4,
+    "slNo": 85,
+    "thought": "Positive thinking leads to positive actions."
+  },
+  {
+    "class": 4,
+    "slNo": 86,
+    "thought": "Learn from the experiences of others."
+  },
+  {
+    "class": 4,
+    "slNo": 87,
+    "thought": "Good communication builds strong relationships."
+  },
+  {
+    "class": 4,
+    "slNo": 88,
+    "thought": "Knowledge without humility is incomplete."
+  },
+  {
+    "class": 4,
+    "slNo": 89,
+    "thought": "Make every moment of learning meaningful."
+  },
+  {
+    "class": 4,
+    "slNo": 90,
+    "thought": "Every small success begins with one brave step."
+  },
+  {
+    "class": 4,
+    "slNo": 91,
+    "thought": "Choose courage instead of fear."
+  },
+  {
+    "class": 4,
+    "slNo": 92,
+    "thought": "Your actions inspire people more than your words."
+  },
+  {
+    "class": 4,
+    "slNo": 93,
+    "thought": "Stay cheerful and spread happiness wherever you go."
+  },
+  {
+    "class": 4,
+    "slNo": 94,
+    "thought": "Be proud of your honest efforts."
+  },
+  {
+    "class": 4,
+    "slNo": 95,
+    "thought": "Discipline transforms dreams into achievements."
+  },
+  {
+    "class": 4,
+    "slNo": 96,
+    "thought": "Learn with interest and teach with kindness."
+  },
+  {
+    "class": 4,
+    "slNo": 97,
+    "thought": "Take care of the Earth for future generations."
+  },
+  {
+    "class": 4,
+    "slNo": 98,
+    "thought": "Every lesson learned is a step towards success."
+  },
+  {
+    "class": 4,
+    "slNo": 99,
+    "thought": "True greatness is shown through humility and service."
+  },
+  {
+    "class": 4,
+    "slNo": 100,
+    "thought": "Be thankful for every chance to learn."
+  },
+  {
+    "class": 5,
+    "slNo": 1,
+    "thought": "Every sunrise reminds us that every day is a fresh beginning."
+  },
+  {
+    "class": 5,
+    "slNo": 2,
+    "thought": "Reading develops imagination, knowledge, and critical thinking."
+  },
+  {
+    "class": 5,
+    "slNo": 3,
+    "thought": "Honesty earns respect that lasts a lifetime."
+  },
+  {
+    "class": 5,
+    "slNo": 4,
+    "thought": "Choose progress over perfection every single day."
+  },
+  {
+    "class": 5,
+    "slNo": 5,
+    "thought": "Discipline helps us stay focused on our goals."
+  },
+  {
+    "class": 5,
+    "slNo": 6,
+    "thought": "Every good decision shapes a brighter future."
+  },
+  {
+    "class": 5,
+    "slNo": 7,
+    "thought": "Protecting nature is our responsibility as responsible citizens."
+  },
+  {
+    "class": 5,
+    "slNo": 8,
+    "thought": "Success grows one step at a time."
+  },
+  {
+    "class": 5,
+    "slNo": 9,
+    "thought": "A thankful heart finds happiness in every situation."
+  },
+  {
+    "class": 5,
+    "slNo": 10,
+    "thought": "Listen carefully because wisdom often begins with listening."
+  },
+  {
+    "class": 5,
+    "slNo": 11,
+    "thought": "Every student has the power to inspire others."
+  },
+  {
+    "class": 5,
+    "slNo": 12,
+    "thought": "Learning together creates stronger classrooms and better communities."
+  },
+  {
+    "class": 5,
+    "slNo": 13,
+    "thought": "Kind words have the power to heal and encourage."
+  },
+  {
+    "class": 5,
+    "slNo": 14,
+    "thought": "Believe in yourself even before others believe in you."
+  },
+  {
+    "class": 5,
+    "slNo": 15,
+    "thought": "Practice today builds excellence tomorrow."
+  },
+  {
+    "class": 5,
+    "slNo": 16,
+    "thought": "Every effort you make brings you closer to success."
+  },
+  {
+    "class": 5,
+    "slNo": 17,
+    "thought": "Knowledge shared with others becomes even more valuable."
+  },
+  {
+    "class": 5,
+    "slNo": 18,
+    "thought": "Face challenges with courage instead of fear."
+  },
+  {
+    "class": 5,
+    "slNo": 19,
+    "thought": "Good values are more precious than material wealth."
+  },
+  {
+    "class": 5,
+    "slNo": 20,
+    "thought": "Your future depends on the choices you make today."
+  },
+  {
+    "class": 5,
+    "slNo": 21,
+    "thought": "Respect different opinions because diversity brings wisdom."
+  },
+  {
+    "class": 5,
+    "slNo": 22,
+    "thought": "Books introduce us to ideas that change our lives."
+  },
+  {
+    "class": 5,
+    "slNo": 23,
+    "thought": "True friendship grows through trust and respect."
+  },
+  {
+    "class": 5,
+    "slNo": 24,
+    "thought": "Use technology to create, learn, and innovate."
+  },
+  {
+    "class": 5,
+    "slNo": 25,
+    "thought": "Every problem has a solution for those who keep trying."
+  },
+  {
+    "class": 5,
+    "slNo": 26,
+    "thought": "Success is a journey of continuous improvement."
+  },
+  {
+    "class": 5,
+    "slNo": 27,
+    "thought": "Take responsibility for your learning and your actions."
+  },
+  {
+    "class": 5,
+    "slNo": 28,
+    "thought": "Helping others makes our own lives more meaningful."
+  },
+  {
+    "class": 5,
+    "slNo": 29,
+    "thought": "A calm mind makes better decisions."
+  },
+  {
+    "class": 5,
+    "slNo": 30,
+    "thought": "Never stop asking meaningful questions."
+  },
+  {
+    "class": 5,
+    "slNo": 31,
+    "thought": "Education gives us the power to improve society."
+  },
+  {
+    "class": 5,
+    "slNo": 32,
+    "thought": "Small improvements every day create remarkable results."
+  },
+  {
+    "class": 5,
+    "slNo": 33,
+    "thought": "Keep your promises because trust is difficult to rebuild."
+  },
+  {
+    "class": 5,
+    "slNo": 34,
+    "thought": "Your actions define your character more than your words."
+  },
+  {
+    "class": 5,
+    "slNo": 35,
+    "thought": "Practice gratitude for every opportunity you receive."
+  },
+  {
+    "class": 5,
+    "slNo": 36,
+    "thought": "Great achievements begin with simple daily habits."
+  },
+  {
+    "class": 5,
+    "slNo": 37,
+    "thought": "Learn from failures without losing confidence."
+  },
+  {
+    "class": 5,
+    "slNo": 38,
+    "thought": "Every classroom is a place where dreams begin."
+  },
+  {
+    "class": 5,
+    "slNo": 39,
+    "thought": "Positive thinking creates positive actions."
+  },
+  {
+    "class": 5,
+    "slNo": 40,
+    "thought": "Respect time because it never returns."
+  },
+  {
+    "class": 5,
+    "slNo": 41,
+    "thought": "Reading every day strengthens both knowledge and creativity."
+  },
+  {
+    "class": 5,
+    "slNo": 42,
+    "thought": "Every challenge prepares us for greater responsibilities."
+  },
+  {
+    "class": 5,
+    "slNo": 43,
+    "thought": "True success includes helping others succeed."
+  },
+  {
+    "class": 5,
+    "slNo": 44,
+    "thought": "Discipline is the key to lasting achievement."
+  },
+  {
+    "class": 5,
+    "slNo": 45,
+    "thought": "Healthy habits create a healthy future."
+  },
+  {
+    "class": 5,
+    "slNo": 46,
+    "thought": "Every good deed makes the world a better place."
+  },
+  {
+    "class": 5,
+    "slNo": 47,
+    "thought": "Knowledge is the greatest wealth anyone can possess."
+  },
+  {
+    "class": 5,
+    "slNo": 48,
+    "thought": "Be proud of your honest efforts."
+  },
+  {
+    "class": 5,
+    "slNo": 49,
+    "thought": "Never compare your journey with someone else's."
+  },
+  {
+    "class": 5,
+    "slNo": 50,
+    "thought": "Kindness is remembered long after words are forgotten."
+  },
+  {
+    "class": 5,
+    "slNo": 51,
+    "thought": "Stay humble even when you achieve success."
+  },
+  {
+    "class": 5,
+    "slNo": 52,
+    "thought": "Learning from others makes us wiser."
+  },
+  {
+    "class": 5,
+    "slNo": 53,
+    "thought": "Protect every drop of water because it is precious."
+  },
+  {
+    "class": 5,
+    "slNo": 54,
+    "thought": "Respect your school as a place of growth."
+  },
+  {
+    "class": 5,
+    "slNo": 55,
+    "thought": "Every question is the beginning of new learning."
+  },
+  {
+    "class": 5,
+    "slNo": 56,
+    "thought": "Face every day with enthusiasm and hope."
+  },
+  {
+    "class": 5,
+    "slNo": 57,
+    "thought": "Hard work is the bridge between dreams and reality."
+  },
+  {
+    "class": 5,
+    "slNo": 58,
+    "thought": "Good communication builds lasting friendships."
+  },
+  {
+    "class": 5,
+    "slNo": 59,
+    "thought": "Success belongs to those who never stop improving."
+  },
+  {
+    "class": 5,
+    "slNo": 60,
+    "thought": "Take care of your health, mind, and character."
+  },
+  {
+    "class": 5,
+    "slNo": 61,
+    "thought": "Your imagination has the power to create the future."
+  },
+  {
+    "class": 5,
+    "slNo": 62,
+    "thought": "Every small act of honesty builds lifelong trust."
+  },
+  {
+    "class": 5,
+    "slNo": 63,
+    "thought": "Believe that every difficulty carries a valuable lesson."
+  },
+  {
+    "class": 5,
+    "slNo": 64,
+    "thought": "Learn something useful every single day."
+  },
+  {
+    "class": 5,
+    "slNo": 65,
+    "thought": "Perseverance transforms impossible dreams into achievements."
+  },
+  {
+    "class": 5,
+    "slNo": 66,
+    "thought": "Value knowledge more than temporary success."
+  },
+  {
+    "class": 5,
+    "slNo": 67,
+    "thought": "Respect yourself by always doing the right thing."
+  },
+  {
+    "class": 5,
+    "slNo": 68,
+    "thought": "Every child can become a responsible leader."
+  },
+  {
+    "class": 5,
+    "slNo": 69,
+    "thought": "Be the reason someone feels encouraged today."
+  },
+  {
+    "class": 5,
+    "slNo": 70,
+    "thought": "Good thoughts lead to meaningful actions."
+  },
+  {
+    "class": 5,
+    "slNo": 71,
+    "thought": "Choose courage whenever fear stands in your way."
+  },
+  {
+    "class": 5,
+    "slNo": 72,
+    "thought": "Education helps us become better human beings."
+  },
+  {
+    "class": 5,
+    "slNo": 73,
+    "thought": "Keep learning because knowledge has no limits."
+  },
+  {
+    "class": 5,
+    "slNo": 74,
+    "thought": "Every day is another chance to become your best self."
+  },
+  {
+    "class": 5,
+    "slNo": 75,
+    "thought": "Success begins with self-belief and continues through effort."
+  },
+  {
+    "class": 5,
+    "slNo": 76,
+    "thought": "Share your knowledge generously with others."
+  },
+  {
+    "class": 5,
+    "slNo": 77,
+    "thought": "Character is built through honest choices."
+  },
+  {
+    "class": 5,
+    "slNo": 78,
+    "thought": "Stay focused on your goals without losing kindness."
+  },
+  {
+    "class": 5,
+    "slNo": 79,
+    "thought": "True greatness comes from humility and service."
+  },
+  {
+    "class": 5,
+    "slNo": 80,
+    "thought": "Let your actions inspire people around you."
+  },
+  {
+    "class": 5,
+    "slNo": 81,
+    "thought": "Every moment spent learning is an investment in your future."
+  },
+  {
+    "class": 5,
+    "slNo": 82,
+    "thought": "Believe that your best is yet to come."
+  },
+  {
+    "class": 6,
+    "slNo": 1,
+    "thought": "True education empowers us to think wisely, act responsibly, and serve society with integrity."
+  },
+  {
+    "class": 6,
+    "slNo": 2,
+    "thought": "Success is not measured by talent alone but by discipline, dedication, and perseverance."
+  },
+  {
+    "class": 6,
+    "slNo": 3,
+    "thought": "Every challenge is an opportunity to discover strengths you never knew you had."
+  },
+  {
+    "class": 6,
+    "slNo": 4,
+    "thought": "Knowledge becomes meaningful when it is applied to solve real-life problems."
+  },
+  {
+    "class": 6,
+    "slNo": 5,
+    "thought": "A disciplined student builds a successful future one good habit at a time."
+  },
+  {
+    "class": 6,
+    "slNo": 6,
+    "thought": "Reading broadens our perspective and strengthens our ability to think independently."
+  },
+  {
+    "class": 6,
+    "slNo": 7,
+    "thought": "Honesty is the foundation of trust, respect, and lasting success."
+  },
+  {
+    "class": 6,
+    "slNo": 8,
+    "thought": "Every day offers a new opportunity to improve yourself and help someone else."
+  },
+  {
+    "class": 6,
+    "slNo": 9,
+    "thought": "Curiosity is the spark that leads to innovation and discovery."
+  },
+  {
+    "class": 6,
+    "slNo": 10,
+    "thought": "Time is the most valuable resource; once lost, it cannot be recovered."
+  },
+  {
+    "class": 6,
+    "slNo": 11,
+    "thought": "Respect is earned through character, humility, and responsible actions."
+  },
+  {
+    "class": 6,
+    "slNo": 12,
+    "thought": "Hard work gives confidence that shortcuts can never provide."
+  },
+  {
+    "class": 6,
+    "slNo": 13,
+    "thought": "Learning is a lifelong journey that never truly ends."
+  },
+  {
+    "class": 6,
+    "slNo": 14,
+    "thought": "Your attitude towards learning determines the height of your achievements."
+  },
+  {
+    "class": 6,
+    "slNo": 15,
+    "thought": "Good values make an ordinary person truly extraordinary."
+  },
+  {
+    "class": 6,
+    "slNo": 16,
+    "thought": "Dreams become reality when supported by focused effort and determination."
+  },
+  {
+    "class": 6,
+    "slNo": 17,
+    "thought": "Every mistake is a lesson that guides us towards excellence."
+  },
+  {
+    "class": 6,
+    "slNo": 18,
+    "thought": "Books are lifelong companions that enrich both knowledge and imagination."
+  },
+  {
+    "class": 6,
+    "slNo": 19,
+    "thought": "Kindness reflects the true strength of a person's character."
+  },
+  {
+    "class": 6,
+    "slNo": 20,
+    "thought": "Believe in yourself even when the journey seems difficult."
+  },
+  {
+    "class": 6,
+    "slNo": 21,
+    "thought": "Education prepares us not only for a career but also for life."
+  },
+  {
+    "class": 6,
+    "slNo": 22,
+    "thought": "Positive thinking creates positive actions and meaningful results."
+  },
+  {
+    "class": 6,
+    "slNo": 23,
+    "thought": "True leadership begins with responsibility and service."
+  },
+  {
+    "class": 6,
+    "slNo": 24,
+    "thought": "Never stop asking questions because curiosity leads to knowledge."
+  },
+  {
+    "class": 6,
+    "slNo": 25,
+    "thought": "Every achievement starts with the courage to begin."
+  },
+  {
+    "class": 6,
+    "slNo": 26,
+    "thought": "Patience helps us remain calm during difficult situations."
+  },
+  {
+    "class": 6,
+    "slNo": 27,
+    "thought": "Teamwork combines individual strengths into collective success."
+  },
+  {
+    "class": 6,
+    "slNo": 28,
+    "thought": "Good communication strengthens relationships and builds trust."
+  },
+  {
+    "class": 6,
+    "slNo": 29,
+    "thought": "Protecting nature is our shared responsibility."
+  },
+  {
+    "class": 6,
+    "slNo": 30,
+    "thought": "Discipline transforms goals into achievements."
+  },
+  {
+    "class": 6,
+    "slNo": 31,
+    "thought": "Knowledge shared with others becomes even more valuable."
+  },
+  {
+    "class": 6,
+    "slNo": 32,
+    "thought": "Every good habit you develop today becomes your strength tomorrow."
+  },
+  {
+    "class": 6,
+    "slNo": 33,
+    "thought": "Be thankful for every opportunity to learn."
+  },
+  {
+    "class": 6,
+    "slNo": 34,
+    "thought": "Respect different viewpoints because diversity enriches learning."
+  },
+  {
+    "class": 6,
+    "slNo": 35,
+    "thought": "Small acts of kindness can leave a lifelong impact."
+  },
+  {
+    "class": 6,
+    "slNo": 36,
+    "thought": "Your character is your greatest identity."
+  },
+  {
+    "class": 6,
+    "slNo": 37,
+    "thought": "Perseverance turns impossible dreams into reality."
+  },
+  {
+    "class": 6,
+    "slNo": 38,
+    "thought": "Every lesson learned is an investment in your future."
+  },
+  {
+    "class": 6,
+    "slNo": 39,
+    "thought": "Choose honesty even when no one is watching."
+  },
+  {
+    "class": 6,
+    "slNo": 40,
+    "thought": "Learning from failure is a sign of wisdom, not weakness."
+  },
+  {
+    "class": 6,
+    "slNo": 41,
+    "thought": "Success grows through consistent effort, not occasional enthusiasm."
+  },
+  {
+    "class": 6,
+    "slNo": 42,
+    "thought": "Use technology wisely to learn, create, and innovate."
+  },
+  {
+    "class": 6,
+    "slNo": 43,
+    "thought": "Every book you read expands your understanding of the world."
+  },
+  {
+    "class": 6,
+    "slNo": 44,
+    "thought": "Healthy habits build a healthy body and mind."
+  },
+  {
+    "class": 6,
+    "slNo": 45,
+    "thought": "Good decisions today create a brighter tomorrow."
+  },
+  {
+    "class": 6,
+    "slNo": 46,
+    "thought": "Confidence grows through preparation and practice."
+  },
+  {
+    "class": 6,
+    "slNo": 47,
+    "thought": "Never compare your progress with others; focus on improving yourself."
+  },
+  {
+    "class": 6,
+    "slNo": 48,
+    "thought": "Respect time because it rewards those who value it."
+  },
+  {
+    "class": 6,
+    "slNo": 49,
+    "thought": "Every student has the potential to become a leader."
+  },
+  {
+    "class": 6,
+    "slNo": 50,
+    "thought": "Practice gratitude because it brings peace and happiness."
+  },
+  {
+    "class": 6,
+    "slNo": 51,
+    "thought": "Education is the strongest tool for positive change."
+  },
+  {
+    "class": 6,
+    "slNo": 52,
+    "thought": "Stay humble even after achieving success."
+  },
+  {
+    "class": 6,
+    "slNo": 53,
+    "thought": "Every challenge prepares you for greater responsibilities."
+  },
+  {
+    "class": 6,
+    "slNo": 54,
+    "thought": "Knowledge without values is incomplete."
+  },
+  {
+    "class": 6,
+    "slNo": 55,
+    "thought": "Success belongs to those who refuse to give up."
+  },
+  {
+    "class": 6,
+    "slNo": 56,
+    "thought": "Choose courage over fear whenever life tests you."
+  },
+  {
+    "class": 6,
+    "slNo": 57,
+    "thought": "Learning together makes everyone stronger."
+  },
+  {
+    "class": 6,
+    "slNo": 58,
+    "thought": "Take responsibility for your actions and decisions."
+  },
+  {
+    "class": 6,
+    "slNo": 59,
+    "thought": "Good friends inspire us to become better individuals."
+  },
+  {
+    "class": 6,
+    "slNo": 60,
+    "thought": "Be the reason someone believes in kindness today."
+  },
+  {
+    "class": 6,
+    "slNo": 61,
+    "thought": "Every sunrise is a reminder to begin again with hope."
+  },
+  {
+    "class": 6,
+    "slNo": 62,
+    "thought": "Respect yourself by making honest choices."
+  },
+  {
+    "class": 6,
+    "slNo": 63,
+    "thought": "Hard work and patience always produce meaningful results."
+  },
+  {
+    "class": 6,
+    "slNo": 64,
+    "thought": "Keep your promises because trust is difficult to rebuild."
+  },
+  {
+    "class": 6,
+    "slNo": 65,
+    "thought": "Books teach lessons that last a lifetime."
+  },
+  {
+    "class": 6,
+    "slNo": 66,
+    "thought": "Every thoughtful question opens a new path to learning."
+  },
+  {
+    "class": 6,
+    "slNo": 67,
+    "thought": "Your future depends on the habits you build today."
+  },
+  {
+    "class": 6,
+    "slNo": 68,
+    "thought": "Knowledge is the greatest wealth that can never be stolen."
+  },
+  {
+    "class": 6,
+    "slNo": 69,
+    "thought": "Practice self-discipline before expecting success."
+  },
+  {
+    "class": 6,
+    "slNo": 70,
+    "thought": "Success is built through daily improvement."
+  },
+  {
+    "class": 6,
+    "slNo": 71,
+    "thought": "Face challenges with confidence and optimism."
+  },
+  {
+    "class": 6,
+    "slNo": 72,
+    "thought": "Be proud of your honest efforts rather than easy victories."
+  },
+  {
+    "class": 6,
+    "slNo": 73,
+    "thought": "Every opportunity to learn is a gift."
+  },
+  {
+    "class": 6,
+    "slNo": 74,
+    "thought": "Positive actions inspire positive change."
+  },
+  {
+    "class": 6,
+    "slNo": 75,
+    "thought": "Protect natural resources for future generations."
+  },
+  {
+    "class": 6,
+    "slNo": 76,
+    "thought": "Learning develops both intelligence and character."
+  },
+  {
+    "class": 6,
+    "slNo": 77,
+    "thought": "Respect your school because it shapes your future."
+  },
+  {
+    "class": 6,
+    "slNo": 78,
+    "thought": "Every problem has a solution for those who keep trying."
+  },
+  {
+    "class": 6,
+    "slNo": 79,
+    "thought": "True wisdom includes compassion and humility."
+  },
+  {
+    "class": 6,
+    "slNo": 80,
+    "thought": "Never stop believing in your abilities."
+  },
+  {
+    "class": 6,
+    "slNo": 81,
+    "thought": "Small improvements every day create remarkable achievements."
+  },
+  {
+    "class": 6,
+    "slNo": 82,
+    "thought": "A calm mind makes better decisions than an angry one."
+  },
+  {
+    "class": 6,
+    "slNo": 83,
+    "thought": "Learning from others makes us wiser."
+  },
+  {
+    "class": 6,
+    "slNo": 84,
+    "thought": "Your actions speak louder than your words."
+  },
+  {
+    "class": 6,
+    "slNo": 85,
+    "thought": "Value knowledge more than temporary success."
+  },
+  {
+    "class": 6,
+    "slNo": 86,
+    "thought": "Education gives us the power to improve society."
+  },
+  {
+    "class": 6,
+    "slNo": 87,
+    "thought": "Be responsible in both success and failure."
+  },
+  {
+    "class": 6,
+    "slNo": 88,
+    "thought": "Every effort brings you one step closer to your goal."
+  },
+  {
+    "class": 6,
+    "slNo": 89,
+    "thought": "Success is a journey of continuous learning."
+  },
+  {
+    "class": 6,
+    "slNo": 90,
+    "thought": "Good values guide us throughout life."
+  },
+  {
+    "class": 6,
+    "slNo": 91,
+    "thought": "Take care of your health because it supports every dream."
+  },
+  {
+    "class": 6,
+    "slNo": 92,
+    "thought": "Every act of honesty strengthens your character."
+  },
+  {
+    "class": 6,
+    "slNo": 93,
+    "thought": "Stay focused on your goals with determination."
+  },
+  {
+    "class": 6,
+    "slNo": 94,
+    "thought": "Great achievements begin with simple daily habits."
+  },
+  {
+    "class": 6,
+    "slNo": 95,
+    "thought": "Use your talents to make a positive difference."
+  },
+  {
+    "class": 6,
+    "slNo": 96,
+    "thought": "Kindness leaves footprints that never fade."
+  },
+  {
+    "class": 6,
+    "slNo": 97,
+    "thought": "Every new day is another chance to become your best self."
+  },
+  {
+    "class": 6,
+    "slNo": 98,
+    "thought": "True greatness comes from humility, service, and integrity."
+  },
+  {
+    "class": 6,
+    "slNo": 99,
+    "thought": "Learning with enthusiasm makes every day meaningful."
+  },
+  {
+    "class": 6,
+    "slNo": 100,
+    "thought": "Your best investment is the effort you put into yourself."
+  },
+  {
+    "class": 7,
+    "slNo": 1,
+    "thought": "Success begins when discipline becomes a daily habit rather than an occasional effort."
+  },
+  {
+    "class": 7,
+    "slNo": 2,
+    "thought": "Education is not only about gaining knowledge but also about developing wisdom and character."
+  },
+  {
+    "class": 7,
+    "slNo": 3,
+    "thought": "Every challenge carries an opportunity to discover your true potential."
+  },
+  {
+    "class": 7,
+    "slNo": 4,
+    "thought": "Reading regularly broadens our vision and strengthens independent thinking."
+  },
+  {
+    "class": 7,
+    "slNo": 5,
+    "thought": "A responsible student prepares today for the opportunities of tomorrow."
+  },
+  {
+    "class": 7,
+    "slNo": 6,
+    "thought": "Knowledge becomes valuable when it is used to improve the lives of others."
+  },
+  {
+    "class": 7,
+    "slNo": 7,
+    "thought": "Honesty is a lifelong investment that always earns respect."
+  },
+  {
+    "class": 7,
+    "slNo": 8,
+    "thought": "True confidence grows through preparation, practice, and perseverance."
+  },
+  {
+    "class": 7,
+    "slNo": 9,
+    "thought": "Every mistake teaches a lesson that success alone cannot provide."
+  },
+  {
+    "class": 7,
+    "slNo": 10,
+    "thought": "Curiosity is the first step towards innovation and meaningful discovery."
+  },
+  {
+    "class": 7,
+    "slNo": 11,
+    "thought": "Good values guide us even when no one is watching."
+  },
+  {
+    "class": 7,
+    "slNo": 12,
+    "thought": "Time rewards those who use it with purpose and discipline."
+  },
+  {
+    "class": 7,
+    "slNo": 13,
+    "thought": "Every book we read adds strength to our thoughts and imagination."
+  },
+  {
+    "class": 7,
+    "slNo": 14,
+    "thought": "Kindness is a silent language understood by every heart."
+  },
+  {
+    "class": 7,
+    "slNo": 15,
+    "thought": "Dreams become achievements through consistent effort and determination."
+  },
+  {
+    "class": 7,
+    "slNo": 16,
+    "thought": "Leadership begins with taking responsibility for our own actions."
+  },
+  {
+    "class": 7,
+    "slNo": 17,
+    "thought": "Learning is a lifelong journey that keeps our minds young."
+  },
+  {
+    "class": 7,
+    "slNo": 18,
+    "thought": "Respect for others reflects the greatness of our own character."
+  },
+  {
+    "class": 7,
+    "slNo": 19,
+    "thought": "Patience gives us the strength to overcome difficult situations wisely."
+  },
+  {
+    "class": 7,
+    "slNo": 20,
+    "thought": "Every day offers a new chance to become a better version of ourselves."
+  },
+  {
+    "class": 7,
+    "slNo": 21,
+    "thought": "Success is built on small improvements made consistently."
+  },
+  {
+    "class": 7,
+    "slNo": 22,
+    "thought": "Good communication creates trust and lasting relationships."
+  },
+  {
+    "class": 7,
+    "slNo": 23,
+    "thought": "Education gives us the power to solve problems with wisdom."
+  },
+  {
+    "class": 7,
+    "slNo": 24,
+    "thought": "True friendship is built on trust, honesty, and mutual respect."
+  },
+  {
+    "class": 7,
+    "slNo": 25,
+    "thought": "Positive thinking inspires positive actions and better decisions."
+  },
+  {
+    "class": 7,
+    "slNo": 26,
+    "thought": "Every effort you make today becomes your strength tomorrow."
+  },
+  {
+    "class": 7,
+    "slNo": 27,
+    "thought": "Discipline transforms ordinary dreams into extraordinary achievements."
+  },
+  {
+    "class": 7,
+    "slNo": 28,
+    "thought": "Knowledge shared with others multiplies its value."
+  },
+  {
+    "class": 7,
+    "slNo": 29,
+    "thought": "Protecting nature is a responsibility we owe to future generations."
+  },
+  {
+    "class": 7,
+    "slNo": 30,
+    "thought": "Hard work is the bridge between goals and accomplishments."
+  },
+  {
+    "class": 7,
+    "slNo": 31,
+    "thought": "Character is remembered long after achievements are forgotten."
+  },
+  {
+    "class": 7,
+    "slNo": 32,
+    "thought": "Every sunrise reminds us that every day is a fresh opportunity."
+  },
+  {
+    "class": 7,
+    "slNo": 33,
+    "thought": "Humility makes success more meaningful and lasting."
+  },
+  {
+    "class": 7,
+    "slNo": 34,
+    "thought": "Learning from failure is the beginning of true success."
+  },
+  {
+    "class": 7,
+    "slNo": 35,
+    "thought": "Choose courage whenever fear tries to stop your progress."
+  },
+  {
+    "class": 7,
+    "slNo": 36,
+    "thought": "Books teach lessons that remain with us throughout life."
+  },
+  {
+    "class": 7,
+    "slNo": 37,
+    "thought": "Every thoughtful question opens the door to deeper understanding."
+  },
+  {
+    "class": 7,
+    "slNo": 38,
+    "thought": "Success belongs to those who remain focused despite difficulties."
+  },
+  {
+    "class": 7,
+    "slNo": 39,
+    "thought": "Respect time because it is the foundation of every achievement."
+  },
+  {
+    "class": 7,
+    "slNo": 40,
+    "thought": "Good habits become the pillars of a successful future."
+  },
+  {
+    "class": 7,
+    "slNo": 41,
+    "thought": "Education encourages us to think, question, and create."
+  },
+  {
+    "class": 7,
+    "slNo": 42,
+    "thought": "Every student has the ability to inspire positive change."
+  },
+  {
+    "class": 7,
+    "slNo": 43,
+    "thought": "Practice gratitude because it brings peace and happiness."
+  },
+  {
+    "class": 7,
+    "slNo": 44,
+    "thought": "Use technology wisely to learn, innovate, and create."
+  },
+  {
+    "class": 7,
+    "slNo": 45,
+    "thought": "Every challenge helps us become wiser and stronger."
+  },
+  {
+    "class": 7,
+    "slNo": 46,
+    "thought": "Learning together builds stronger classrooms and communities."
+  },
+  {
+    "class": 7,
+    "slNo": 47,
+    "thought": "Your actions reveal your values more clearly than your words."
+  },
+  {
+    "class": 7,
+    "slNo": 48,
+    "thought": "True greatness comes from humility and service."
+  },
+  {
+    "class": 7,
+    "slNo": 49,
+    "thought": "Every opportunity to learn is a gift that should never be wasted."
+  },
+  {
+    "class": 7,
+    "slNo": 50,
+    "thought": "Knowledge without compassion is incomplete."
+  },
+  {
+    "class": 7,
+    "slNo": 51,
+    "thought": "Perseverance turns difficulties into achievements."
+  },
+  {
+    "class": 7,
+    "slNo": 52,
+    "thought": "Be proud of honest effort rather than easy success."
+  },
+  {
+    "class": 7,
+    "slNo": 53,
+    "thought": "Respect diversity because every person teaches us something new."
+  },
+  {
+    "class": 7,
+    "slNo": 54,
+    "thought": "Every decision shapes the direction of our future."
+  },
+  {
+    "class": 7,
+    "slNo": 55,
+    "thought": "Success grows through self-discipline and consistency."
+  },
+  {
+    "class": 7,
+    "slNo": 56,
+    "thought": "A calm mind finds solutions where others see problems."
+  },
+  {
+    "class": 7,
+    "slNo": 57,
+    "thought": "Never stop believing in your ability to improve."
+  },
+  {
+    "class": 7,
+    "slNo": 58,
+    "thought": "Every good deed creates a ripple of positivity."
+  },
+  {
+    "class": 7,
+    "slNo": 59,
+    "thought": "Learning with curiosity makes education meaningful."
+  },
+  {
+    "class": 7,
+    "slNo": 60,
+    "thought": "Take responsibility for your own growth and learning."
+  },
+  {
+    "class": 7,
+    "slNo": 61,
+    "thought": "Hard work creates opportunities that luck cannot provide."
+  },
+  {
+    "class": 7,
+    "slNo": 62,
+    "thought": "Positive habits create positive results."
+  },
+  {
+    "class": 7,
+    "slNo": 63,
+    "thought": "Every goal becomes achievable when broken into small steps."
+  },
+  {
+    "class": 7,
+    "slNo": 64,
+    "thought": "Education helps us become responsible citizens."
+  },
+  {
+    "class": 7,
+    "slNo": 65,
+    "thought": "Small acts of kindness make a big difference."
+  },
+  {
+    "class": 7,
+    "slNo": 66,
+    "thought": "Your attitude determines how far your knowledge can take you."
+  },
+  {
+    "class": 7,
+    "slNo": 67,
+    "thought": "Books develop both imagination and critical thinking."
+  },
+  {
+    "class": 7,
+    "slNo": 68,
+    "thought": "Respect is earned through integrity and fairness."
+  },
+  {
+    "class": 7,
+    "slNo": 69,
+    "thought": "Learning from others makes us wiser."
+  },
+  {
+    "class": 7,
+    "slNo": 70,
+    "thought": "Every setback prepares us for a stronger comeback."
+  },
+  {
+    "class": 7,
+    "slNo": 71,
+    "thought": "Knowledge lights the path to meaningful success."
+  },
+  {
+    "class": 7,
+    "slNo": 72,
+    "thought": "True success includes helping others succeed."
+  },
+  {
+    "class": 7,
+    "slNo": 73,
+    "thought": "Good character is the strongest foundation for leadership."
+  },
+  {
+    "class": 7,
+    "slNo": 74,
+    "thought": "Use every day to learn something valuable."
+  },
+  {
+    "class": 7,
+    "slNo": 75,
+    "thought": "Discipline gives direction to our dreams."
+  },
+  {
+    "class": 7,
+    "slNo": 76,
+    "thought": "Choose honesty because truth builds lasting trust."
+  },
+  {
+    "class": 7,
+    "slNo": 77,
+    "thought": "Protect every natural resource with responsibility."
+  },
+  {
+    "class": 7,
+    "slNo": 78,
+    "thought": "Face every challenge with hope and determination."
+  },
+  {
+    "class": 7,
+    "slNo": 79,
+    "thought": "Success is the result of continuous learning."
+  },
+  {
+    "class": 7,
+    "slNo": 80,
+    "thought": "Every child has the power to make society better."
+  },
+  {
+    "class": 7,
+    "slNo": 81,
+    "thought": "Confidence grows through action, not excuses."
+  },
+  {
+    "class": 7,
+    "slNo": 82,
+    "thought": "Practice patience because great things take time."
+  },
+  {
+    "class": 7,
+    "slNo": 83,
+    "thought": "Knowledge becomes wisdom when combined with experience."
+  },
+  {
+    "class": 7,
+    "slNo": 84,
+    "thought": "Every effort today shapes tomorrow's success."
+  },
+  {
+    "class": 7,
+    "slNo": 85,
+    "thought": "Respect your school because it shapes your future."
+  },
+  {
+    "class": 7,
+    "slNo": 86,
+    "thought": "Learning should inspire curiosity, creativity, and confidence."
+  },
+  {
+    "class": 7,
+    "slNo": 87,
+    "thought": "Kindness is the simplest way to make the world brighter."
+  },
+  {
+    "class": 7,
+    "slNo": 88,
+    "thought": "Never let temporary failure stop permanent progress."
+  },
+  {
+    "class": 7,
+    "slNo": 89,
+    "thought": "Your future begins with today's choices."
+  },
+  {
+    "class": 7,
+    "slNo": 90,
+    "thought": "Every responsible action builds a better society."
+  },
+  {
+    "class": 7,
+    "slNo": 91,
+    "thought": "Read widely because knowledge has no boundaries."
+  },
+  {
+    "class": 7,
+    "slNo": 92,
+    "thought": "Success is not a destination but a lifelong journey."
+  },
+  {
+    "class": 7,
+    "slNo": 93,
+    "thought": "Believe in yourself and continue moving forward."
+  },
+  {
+    "class": 7,
+    "slNo": 94,
+    "thought": "Every lesson learned is a step toward excellence."
+  },
+  {
+    "class": 7,
+    "slNo": 95,
+    "thought": "Gratitude turns ordinary moments into meaningful memories."
+  },
+  {
+    "class": 7,
+    "slNo": 96,
+    "thought": "Let your character speak louder than your achievements."
+  },
+  {
+    "class": 7,
+    "slNo": 97,
+    "thought": "Education is the strongest tool for building a peaceful world."
+  },
+  {
+    "class": 7,
+    "slNo": 98,
+    "thought": "Choose progress over perfection every single day."
+  },
+  {
+    "class": 7,
+    "slNo": 99,
+    "thought": "Every day is another opportunity to grow with purpose."
+  },
+  {
+    "class": 7,
+    "slNo": 100,
+    "thought": "Serve others with kindness, honesty, and respect."
+  },
+  {
+    "class": 8,
+    "slNo": 1,
+    "thought": "Education empowers us to transform knowledge into wisdom and wisdom into meaningful action."
+  },
+  {
+    "class": 8,
+    "slNo": 2,
+    "thought": "True success is achieved through discipline, integrity, and continuous self-improvement."
+  },
+  {
+    "class": 8,
+    "slNo": 3,
+    "thought": "Every challenge is an opportunity to discover abilities that remain hidden during easy times."
+  },
+  {
+    "class": 8,
+    "slNo": 4,
+    "thought": "Knowledge has real value only when it benefits both ourselves and society."
+  },
+  {
+    "class": 8,
+    "slNo": 5,
+    "thought": "Reading great books expands our thinking beyond the limits of our experience."
+  },
+  {
+    "class": 8,
+    "slNo": 6,
+    "thought": "A positive attitude turns obstacles into opportunities for growth."
+  },
+  {
+    "class": 8,
+    "slNo": 7,
+    "thought": "Honesty is the strongest foundation on which lasting success is built."
+  },
+  {
+    "class": 8,
+    "slNo": 8,
+    "thought": "Leadership begins with taking responsibility before expecting authority."
+  },
+  {
+    "class": 8,
+    "slNo": 9,
+    "thought": "Every thoughtful question opens the door to deeper understanding."
+  },
+  {
+    "class": 8,
+    "slNo": 10,
+    "thought": "Time is the only resource that can never be replaced, so use it wisely."
+  },
+  {
+    "class": 8,
+    "slNo": 11,
+    "thought": "Good values guide us even when no one is watching."
+  },
+  {
+    "class": 8,
+    "slNo": 12,
+    "thought": "Learning never ends because every experience teaches something valuable."
+  },
+  {
+    "class": 8,
+    "slNo": 13,
+    "thought": "Discipline is the bridge between ambition and achievement."
+  },
+  {
+    "class": 8,
+    "slNo": 14,
+    "thought": "Success grows through consistent effort rather than occasional excellence."
+  },
+  {
+    "class": 8,
+    "slNo": 15,
+    "thought": "Curiosity inspires innovation and lifelong learning."
+  },
+  {
+    "class": 8,
+    "slNo": 16,
+    "thought": "Respect for others reflects the strength of our own character."
+  },
+  {
+    "class": 8,
+    "slNo": 17,
+    "thought": "Every failure contains a lesson that prepares us for future success."
+  },
+  {
+    "class": 8,
+    "slNo": 18,
+    "thought": "Books strengthen our imagination, knowledge, and critical thinking."
+  },
+  {
+    "class": 8,
+    "slNo": 19,
+    "thought": "Kindness is a quiet strength that leaves a lasting impact."
+  },
+  {
+    "class": 8,
+    "slNo": 20,
+    "thought": "Dreams become reality when supported by determination and action."
+  },
+  {
+    "class": 8,
+    "slNo": 21,
+    "thought": "Knowledge shared with others becomes more meaningful."
+  },
+  {
+    "class": 8,
+    "slNo": 22,
+    "thought": "Every sunrise offers another chance to improve ourselves."
+  },
+  {
+    "class": 8,
+    "slNo": 23,
+    "thought": "Patience helps us make wise decisions during difficult situations."
+  },
+  {
+    "class": 8,
+    "slNo": 24,
+    "thought": "Education develops both the mind and the character."
+  },
+  {
+    "class": 8,
+    "slNo": 25,
+    "thought": "Confidence grows when preparation meets opportunity."
+  },
+  {
+    "class": 8,
+    "slNo": 26,
+    "thought": "Protecting nature is our responsibility towards future generations."
+  },
+  {
+    "class": 8,
+    "slNo": 27,
+    "thought": "Hard work creates opportunities that talent alone cannot achieve."
+  },
+  {
+    "class": 8,
+    "slNo": 28,
+    "thought": "Character is remembered long after achievements are forgotten."
+  },
+  {
+    "class": 8,
+    "slNo": 29,
+    "thought": "Every effort made today becomes tomorrow's success."
+  },
+  {
+    "class": 8,
+    "slNo": 30,
+    "thought": "Positive thinking encourages positive actions."
+  },
+  {
+    "class": 8,
+    "slNo": 31,
+    "thought": "Learning from failure is the beginning of wisdom."
+  },
+  {
+    "class": 8,
+    "slNo": 32,
+    "thought": "Respect diversity because different perspectives enrich our understanding."
+  },
+  {
+    "class": 8,
+    "slNo": 33,
+    "thought": "Technology should be used to create, innovate, and solve problems."
+  },
+  {
+    "class": 8,
+    "slNo": 34,
+    "thought": "Good habits shape a successful future."
+  },
+  {
+    "class": 8,
+    "slNo": 35,
+    "thought": "Every student has the potential to inspire positive change."
+  },
+  {
+    "class": 8,
+    "slNo": 36,
+    "thought": "Gratitude helps us appreciate every opportunity in life."
+  },
+  {
+    "class": 8,
+    "slNo": 37,
+    "thought": "Humility gives true meaning to achievement."
+  },
+  {
+    "class": 8,
+    "slNo": 38,
+    "thought": "Perseverance transforms dreams into reality."
+  },
+  {
+    "class": 8,
+    "slNo": 39,
+    "thought": "Every responsible action strengthens society."
+  },
+  {
+    "class": 8,
+    "slNo": 40,
+    "thought": "Choose honesty because truth builds lasting trust."
+  },
+  {
+    "class": 8,
+    "slNo": 41,
+    "thought": "Education encourages us to question, explore, and discover."
+  },
+  {
+    "class": 8,
+    "slNo": 42,
+    "thought": "A calm mind finds solutions where others see difficulties."
+  },
+  {
+    "class": 8,
+    "slNo": 43,
+    "thought": "Knowledge without compassion is incomplete."
+  },
+  {
+    "class": 8,
+    "slNo": 44,
+    "thought": "Small improvements every day create remarkable achievements."
+  },
+  {
+    "class": 8,
+    "slNo": 45,
+    "thought": "Never stop believing in your ability to grow."
+  },
+  {
+    "class": 8,
+    "slNo": 46,
+    "thought": "Reading develops both knowledge and wisdom."
+  },
+  {
+    "class": 8,
+    "slNo": 47,
+    "thought": "Every decision influences the future we create."
+  },
+  {
+    "class": 8,
+    "slNo": 48,
+    "thought": "Great leaders listen before they speak."
+  },
+  {
+    "class": 8,
+    "slNo": 49,
+    "thought": "Every challenge prepares us for greater responsibilities."
+  },
+  {
+    "class": 8,
+    "slNo": 50,
+    "thought": "Success belongs to those who remain focused on their goals."
+  },
+  {
+    "class": 8,
+    "slNo": 51,
+    "thought": "Respect time because it rewards disciplined people."
+  },
+  {
+    "class": 8,
+    "slNo": 52,
+    "thought": "Learning together creates stronger communities."
+  },
+  {
+    "class": 8,
+    "slNo": 53,
+    "thought": "Every opportunity to learn is a gift."
+  },
+  {
+    "class": 8,
+    "slNo": 54,
+    "thought": "Hard work always leaves a meaningful reward."
+  },
+  {
+    "class": 8,
+    "slNo": 55,
+    "thought": "Choose courage instead of comfort when making the right decision."
+  },
+  {
+    "class": 8,
+    "slNo": 56,
+    "thought": "True friendship is built on trust and respect."
+  },
+  {
+    "class": 8,
+    "slNo": 57,
+    "thought": "Knowledge is the greatest wealth that cannot be stolen."
+  },
+  {
+    "class": 8,
+    "slNo": 58,
+    "thought": "Every act of kindness makes the world brighter."
+  },
+  {
+    "class": 8,
+    "slNo": 59,
+    "thought": "Practice self-discipline before expecting success."
+  },
+  {
+    "class": 8,
+    "slNo": 60,
+    "thought": "Education gives us the power to improve society."
+  },
+  {
+    "class": 8,
+    "slNo": 61,
+    "thought": "Your attitude determines the direction of your future."
+  },
+  {
+    "class": 8,
+    "slNo": 62,
+    "thought": "Good communication builds strong relationships."
+  },
+  {
+    "class": 8,
+    "slNo": 63,
+    "thought": "Every book introduces us to a new way of thinking."
+  },
+  {
+    "class": 8,
+    "slNo": 64,
+    "thought": "Learning from others makes us wiser."
+  },
+  {
+    "class": 8,
+    "slNo": 65,
+    "thought": "Success is a journey of continuous learning."
+  },
+  {
+    "class": 8,
+    "slNo": 66,
+    "thought": "Protect every natural resource with responsibility."
+  },
+  {
+    "class": 8,
+    "slNo": 67,
+    "thought": "Character grows through honest choices."
+  },
+  {
+    "class": 8,
+    "slNo": 68,
+    "thought": "Believe in your abilities and keep moving forward."
+  },
+  {
+    "class": 8,
+    "slNo": 69,
+    "thought": "Every lesson learned becomes a stepping stone to excellence."
+  },
+  {
+    "class": 8,
+    "slNo": 70,
+    "thought": "Positive habits create positive results."
+  },
+  {
+    "class": 8,
+    "slNo": 71,
+    "thought": "Wisdom comes from applying knowledge with humility."
+  },
+  {
+    "class": 8,
+    "slNo": 72,
+    "thought": "Take responsibility for your own learning."
+  },
+  {
+    "class": 8,
+    "slNo": 73,
+    "thought": "Dream big, but work harder than your dreams."
+  },
+  {
+    "class": 8,
+    "slNo": 74,
+    "thought": "Every setback prepares us for a stronger comeback."
+  },
+  {
+    "class": 8,
+    "slNo": 75,
+    "thought": "Integrity is doing the right thing even when unnoticed."
+  },
+  {
+    "class": 8,
+    "slNo": 76,
+    "thought": "Knowledge inspires confidence when supported by action."
+  },
+  {
+    "class": 8,
+    "slNo": 77,
+    "thought": "True greatness lies in serving others with humility."
+  },
+  {
+    "class": 8,
+    "slNo": 78,
+    "thought": "Education builds responsible citizens for a better nation."
+  },
+  {
+    "class": 8,
+    "slNo": 79,
+    "thought": "Every effort contributes to future success."
+  },
+  {
+    "class": 8,
+    "slNo": 80,
+    "thought": "Stay curious because curiosity fuels discovery."
+  },
+  {
+    "class": 8,
+    "slNo": 81,
+    "thought": "Respect your school as the place where your future is shaped."
+  },
+  {
+    "class": 8,
+    "slNo": 82,
+    "thought": "Every challenge strengthens resilience and character."
+  },
+  {
+    "class": 8,
+    "slNo": 83,
+    "thought": "Read widely because learning has no boundaries."
+  },
+  {
+    "class": 8,
+    "slNo": 84,
+    "thought": "Discipline helps transform goals into achievements."
+  },
+  {
+    "class": 8,
+    "slNo": 85,
+    "thought": "Hope gives us the strength to continue despite difficulties."
+  },
+  {
+    "class": 8,
+    "slNo": 86,
+    "thought": "Every day is another opportunity to become wiser."
+  },
+  {
+    "class": 8,
+    "slNo": 87,
+    "thought": "Success begins with one responsible decision."
+  },
+  {
+    "class": 8,
+    "slNo": 88,
+    "thought": "Kindness creates memories that last forever."
+  },
+  {
+    "class": 8,
+    "slNo": 89,
+    "thought": "Knowledge shines brightest when shared generously."
+  },
+  {
+    "class": 8,
+    "slNo": 90,
+    "thought": "Face every challenge with confidence and optimism."
+  },
+  {
+    "class": 8,
+    "slNo": 91,
+    "thought": "True education teaches us to think before we act."
+  },
+  {
+    "class": 8,
+    "slNo": 92,
+    "thought": "Patience and perseverance are partners in every achievement."
+  },
+  {
+    "class": 8,
+    "slNo": 93,
+    "thought": "Choose progress instead of perfection."
+  },
+  {
+    "class": 8,
+    "slNo": 94,
+    "thought": "Your actions define your character more than your words."
+  },
+  {
+    "class": 8,
+    "slNo": 95,
+    "thought": "Learning is the foundation of innovation."
+  },
+  {
+    "class": 8,
+    "slNo": 96,
+    "thought": "Every dream deserves sincere effort."
+  },
+  {
+    "class": 8,
+    "slNo": 97,
+    "thought": "Be the reason someone believes in goodness today."
+  },
+  {
+    "class": 8,
+    "slNo": 98,
+    "thought": "Serve society with knowledge, honesty, and compassion."
+  },
+  {
+    "class": 8,
+    "slNo": 99,
+    "thought": "Every moment spent learning is an investment in your future."
+  },
+  {
+    "class": 8,
+    "slNo": 100,
+    "thought": "Success becomes meaningful when it benefits others as well."
+  },
+  {
+    "class": 9,
+    "slNo": 1,
+    "thought": "Education is not the accumulation of facts but the ability to think with wisdom and act with integrity."
+  },
+  {
+    "class": 9,
+    "slNo": 2,
+    "thought": "Success is built through consistent effort, disciplined habits, and an unwavering commitment to excellence."
+  },
+  {
+    "class": 9,
+    "slNo": 3,
+    "thought": "Every challenge prepares us for responsibilities greater than those we face today."
+  },
+  {
+    "class": 9,
+    "slNo": 4,
+    "thought": "Knowledge becomes powerful only when it is applied for the benefit of society."
+  },
+  {
+    "class": 9,
+    "slNo": 5,
+    "thought": "True leadership begins with self-discipline before guiding others."
+  },
+  {
+    "class": 9,
+    "slNo": 6,
+    "thought": "Reading widely broadens our vision and deepens our understanding of the world."
+  },
+  {
+    "class": 9,
+    "slNo": 7,
+    "thought": "Integrity is choosing the right path even when no one is watching."
+  },
+  {
+    "class": 9,
+    "slNo": 8,
+    "thought": "Every meaningful achievement starts with the courage to take the first step."
+  },
+  {
+    "class": 9,
+    "slNo": 9,
+    "thought": "Time is life's greatest asset; invest it wisely in learning and self-improvement."
+  },
+  {
+    "class": 9,
+    "slNo": 10,
+    "thought": "A positive mindset transforms difficulties into opportunities for growth."
+  },
+  {
+    "class": 9,
+    "slNo": 11,
+    "thought": "Curiosity is the driving force behind every scientific discovery and innovation."
+  },
+  {
+    "class": 9,
+    "slNo": 12,
+    "thought": "Education develops not only the mind but also the character."
+  },
+  {
+    "class": 9,
+    "slNo": 13,
+    "thought": "Hard work creates opportunities that talent alone cannot sustain."
+  },
+  {
+    "class": 9,
+    "slNo": 14,
+    "thought": "Respect is earned through humility, honesty, and responsible actions."
+  },
+  {
+    "class": 9,
+    "slNo": 15,
+    "thought": "Dreams become reality when determination is stronger than excuses."
+  },
+  {
+    "class": 9,
+    "slNo": 16,
+    "thought": "Every failure teaches lessons that success alone cannot offer."
+  },
+  {
+    "class": 9,
+    "slNo": 17,
+    "thought": "Knowledge shared with others multiplies its value."
+  },
+  {
+    "class": 9,
+    "slNo": 18,
+    "thought": "Good values are the strongest foundation for lifelong success."
+  },
+  {
+    "class": 9,
+    "slNo": 19,
+    "thought": "Discipline gives direction to ambition and purpose to effort."
+  },
+  {
+    "class": 9,
+    "slNo": 20,
+    "thought": "Every sunrise reminds us that every day is another opportunity to improve."
+  },
+  {
+    "class": 9,
+    "slNo": 21,
+    "thought": "Character is remembered long after achievements are forgotten."
+  },
+  {
+    "class": 9,
+    "slNo": 22,
+    "thought": "True confidence comes from preparation and continuous learning."
+  },
+  {
+    "class": 9,
+    "slNo": 23,
+    "thought": "Every responsible decision shapes the future we create."
+  },
+  {
+    "class": 9,
+    "slNo": 24,
+    "thought": "Learning never ends because life never stops teaching."
+  },
+  {
+    "class": 9,
+    "slNo": 25,
+    "thought": "Books introduce us to ideas that inspire change and progress."
+  },
+  {
+    "class": 9,
+    "slNo": 26,
+    "thought": "Kindness is a sign of strength, not weakness."
+  },
+  {
+    "class": 9,
+    "slNo": 27,
+    "thought": "Patience helps us make wise decisions during difficult times."
+  },
+  {
+    "class": 9,
+    "slNo": 28,
+    "thought": "Education empowers us to solve problems with knowledge and compassion."
+  },
+  {
+    "class": 9,
+    "slNo": 29,
+    "thought": "Leadership is measured by service rather than position."
+  },
+  {
+    "class": 9,
+    "slNo": 30,
+    "thought": "Every student has the ability to create positive change."
+  },
+  {
+    "class": 9,
+    "slNo": 31,
+    "thought": "Respect diversity because different perspectives strengthen society."
+  },
+  {
+    "class": 9,
+    "slNo": 32,
+    "thought": "Technology should be used to innovate, create, and improve lives."
+  },
+  {
+    "class": 9,
+    "slNo": 33,
+    "thought": "Success belongs to those who stay focused despite distractions."
+  },
+  {
+    "class": 9,
+    "slNo": 34,
+    "thought": "Every question asked with curiosity opens the door to new knowledge."
+  },
+  {
+    "class": 9,
+    "slNo": 35,
+    "thought": "Perseverance transforms ordinary efforts into extraordinary achievements."
+  },
+  {
+    "class": 9,
+    "slNo": 36,
+    "thought": "True friendship is built on trust, respect, and understanding."
+  },
+  {
+    "class": 9,
+    "slNo": 37,
+    "thought": "Learning from failure is the beginning of wisdom."
+  },
+  {
+    "class": 9,
+    "slNo": 38,
+    "thought": "Knowledge without values is incomplete."
+  },
+  {
+    "class": 9,
+    "slNo": 39,
+    "thought": "Every opportunity to learn is an investment in your future."
+  },
+  {
+    "class": 9,
+    "slNo": 40,
+    "thought": "Positive thinking inspires positive action."
+  },
+  {
+    "class": 9,
+    "slNo": 41,
+    "thought": "Good communication strengthens relationships and leadership."
+  },
+  {
+    "class": 9,
+    "slNo": 42,
+    "thought": "Protecting the environment is our responsibility towards future generations."
+  },
+  {
+    "class": 9,
+    "slNo": 43,
+    "thought": "Small improvements every day create remarkable success over time."
+  },
+  {
+    "class": 9,
+    "slNo": 44,
+    "thought": "Humility gives true meaning to achievement."
+  },
+  {
+    "class": 9,
+    "slNo": 45,
+    "thought": "Every challenge strengthens resilience and confidence."
+  },
+  {
+    "class": 9,
+    "slNo": 46,
+    "thought": "Believe in your ability to overcome every obstacle."
+  },
+  {
+    "class": 9,
+    "slNo": 47,
+    "thought": "Success grows through daily discipline rather than occasional motivation."
+  },
+  {
+    "class": 9,
+    "slNo": 48,
+    "thought": "Every lesson learned becomes a step towards excellence."
+  },
+  {
+    "class": 9,
+    "slNo": 49,
+    "thought": "Read not only for exams but for lifelong understanding."
+  },
+  {
+    "class": 9,
+    "slNo": 50,
+    "thought": "Your actions reflect your true character more than your words."
+  },
+  {
+    "class": 9,
+    "slNo": 51,
+    "thought": "Hope gives us the courage to continue during difficult times."
+  },
+  {
+    "class": 9,
+    "slNo": 52,
+    "thought": "Education prepares us to become responsible citizens."
+  },
+  {
+    "class": 9,
+    "slNo": 53,
+    "thought": "True wisdom lies in using knowledge with kindness."
+  },
+  {
+    "class": 9,
+    "slNo": 54,
+    "thought": "Every goal becomes achievable through focused planning."
+  },
+  {
+    "class": 9,
+    "slNo": 55,
+    "thought": "Gratitude brings peace even during challenging times."
+  },
+  {
+    "class": 9,
+    "slNo": 56,
+    "thought": "Take responsibility for your choices because they shape your future."
+  },
+  {
+    "class": 9,
+    "slNo": 57,
+    "thought": "Knowledge is the greatest wealth that no one can take away."
+  },
+  {
+    "class": 9,
+    "slNo": 58,
+    "thought": "Integrity builds trust that lasts a lifetime."
+  },
+  {
+    "class": 9,
+    "slNo": 59,
+    "thought": "Every day is an opportunity to become a better version of yourself."
+  },
+  {
+    "class": 9,
+    "slNo": 60,
+    "thought": "Respect time because it rewards those who value it."
+  },
+  {
+    "class": 9,
+    "slNo": 61,
+    "thought": "Hard work and patience always produce meaningful results."
+  },
+  {
+    "class": 9,
+    "slNo": 62,
+    "thought": "Learning together creates stronger communities."
+  },
+  {
+    "class": 9,
+    "slNo": 63,
+    "thought": "Every act of kindness leaves a lasting impact."
+  },
+  {
+    "class": 9,
+    "slNo": 64,
+    "thought": "Discipline helps transform dreams into achievements."
+  },
+  {
+    "class": 9,
+    "slNo": 65,
+    "thought": "Curiosity leads to discovery, invention, and progress."
+  },
+  {
+    "class": 9,
+    "slNo": 66,
+    "thought": "Character grows stronger through honest decisions."
+  },
+  {
+    "class": 9,
+    "slNo": 67,
+    "thought": "Education inspires confidence to face the future."
+  },
+  {
+    "class": 9,
+    "slNo": 68,
+    "thought": "Never allow temporary failure to stop permanent progress."
+  },
+  {
+    "class": 9,
+    "slNo": 69,
+    "thought": "Great leaders first learn to be great learners."
+  },
+  {
+    "class": 9,
+    "slNo": 70,
+    "thought": "Knowledge lights the path towards meaningful success."
+  },
+  {
+    "class": 9,
+    "slNo": 71,
+    "thought": "Every challenge carries a hidden lesson."
+  },
+  {
+    "class": 9,
+    "slNo": 72,
+    "thought": "Success becomes meaningful when it benefits others."
+  },
+  {
+    "class": 9,
+    "slNo": 73,
+    "thought": "Read every day because learning has no finish line."
+  },
+  {
+    "class": 9,
+    "slNo": 74,
+    "thought": "Choose courage instead of comfort when doing the right thing."
+  },
+  {
+    "class": 9,
+    "slNo": 75,
+    "thought": "A calm mind finds solutions where panic finds problems."
+  },
+  {
+    "class": 9,
+    "slNo": 76,
+    "thought": "Every responsible action contributes to a better society."
+  },
+  {
+    "class": 9,
+    "slNo": 77,
+    "thought": "True education encourages us to question, explore, and innovate."
+  },
+  {
+    "class": 9,
+    "slNo": 78,
+    "thought": "Your future depends on the habits you build today."
+  },
+  {
+    "class": 9,
+    "slNo": 79,
+    "thought": "Every effort made with sincerity strengthens your character."
+  },
+  {
+    "class": 9,
+    "slNo": 80,
+    "thought": "Respect yourself by living according to your values."
+  },
+  {
+    "class": 9,
+    "slNo": 81,
+    "thought": "Positive habits shape a positive future."
+  },
+  {
+    "class": 9,
+    "slNo": 82,
+    "thought": "Dream boldly and work patiently towards your goals."
+  },
+  {
+    "class": 9,
+    "slNo": 83,
+    "thought": "Learning develops both intelligence and wisdom."
+  },
+  {
+    "class": 9,
+    "slNo": 84,
+    "thought": "Every book expands the boundaries of our imagination."
+  },
+  {
+    "class": 9,
+    "slNo": 85,
+    "thought": "Service to others is the highest expression of education."
+  },
+  {
+    "class": 9,
+    "slNo": 86,
+    "thought": "Practice self-discipline before expecting success."
+  },
+  {
+    "class": 9,
+    "slNo": 87,
+    "thought": "Knowledge becomes wisdom through reflection and experience."
+  },
+  {
+    "class": 9,
+    "slNo": 88,
+    "thought": "Face every challenge with optimism and determination."
+  },
+  {
+    "class": 9,
+    "slNo": 89,
+    "thought": "Every success story begins with persistence."
+  },
+  {
+    "class": 9,
+    "slNo": 90,
+    "thought": "Kindness creates bridges where differences exist."
+  },
+  {
+    "class": 9,
+    "slNo": 91,
+    "thought": "Believe that your greatest achievements still lie ahead."
+  },
+  {
+    "class": 9,
+    "slNo": 92,
+    "thought": "Education is the strongest tool for building a peaceful society."
+  },
+  {
+    "class": 9,
+    "slNo": 93,
+    "thought": "Your attitude determines the direction of your journey."
+  },
+  {
+    "class": 9,
+    "slNo": 94,
+    "thought": "Every moment spent learning enriches your future."
+  },
+  {
+    "class": 9,
+    "slNo": 95,
+    "thought": "Great achievements are built on small daily efforts."
+  },
+  {
+    "class": 9,
+    "slNo": 96,
+    "thought": "Use your talents to inspire and uplift others."
+  },
+  {
+    "class": 9,
+    "slNo": 97,
+    "thought": "Stay humble because learning never truly ends."
+  },
+  {
+    "class": 9,
+    "slNo": 98,
+    "thought": "Let your character become your greatest achievement."
+  },
+  {
+    "class": 9,
+    "slNo": 99,
+    "thought": "Success is not a destination but a lifelong journey of growth."
+  },
+  {
+    "class": 9,
+    "slNo": 100,
+    "thought": "Live each day with purpose, integrity, and gratitude."
+  },
+  {
+    "class": 10,
+    "slNo": 1,
+    "thought": "Education is the foundation upon which character, wisdom, and responsible leadership are built."
+  },
+  {
+    "class": 10,
+    "slNo": 2,
+    "thought": "Success is earned through discipline, perseverance, and the courage to improve every single day."
+  },
+  {
+    "class": 10,
+    "slNo": 3,
+    "thought": "True achievement is measured not only by results but also by the values we uphold."
+  },
+  {
+    "class": 10,
+    "slNo": 4,
+    "thought": "Knowledge becomes meaningful when it is used to serve humanity with compassion and integrity."
+  },
+  {
+    "class": 10,
+    "slNo": 5,
+    "thought": "Every challenge is an invitation to discover the strength that lies within us."
+  },
+  {
+    "class": 10,
+    "slNo": 6,
+    "thought": "A disciplined mind is the greatest asset a student can possess."
+  },
+  {
+    "class": 10,
+    "slNo": 7,
+    "thought": "Reading enriches our thoughts, broadens our vision, and strengthens our judgment."
+  },
+  {
+    "class": 10,
+    "slNo": 8,
+    "thought": "Integrity means doing the right thing even when no one is watching."
+  },
+  {
+    "class": 10,
+    "slNo": 9,
+    "thought": "Time is life's most valuable resource; invest it wisely in learning and growth."
+  },
+  {
+    "class": 10,
+    "slNo": 10,
+    "thought": "Every great dream begins with the decision to take the first step."
+  },
+  {
+    "class": 10,
+    "slNo": 11,
+    "thought": "Education prepares us not only for examinations but also for the responsibilities of life."
+  },
+  {
+    "class": 10,
+    "slNo": 12,
+    "thought": "Hard work creates opportunities that talent alone cannot sustain."
+  },
+  {
+    "class": 10,
+    "slNo": 13,
+    "thought": "Character is built through honest choices made every day."
+  },
+  {
+    "class": 10,
+    "slNo": 14,
+    "thought": "Every mistake is a lesson that guides us towards excellence."
+  },
+  {
+    "class": 10,
+    "slNo": 15,
+    "thought": "Curiosity is the beginning of innovation and lifelong learning."
+  },
+  {
+    "class": 10,
+    "slNo": 16,
+    "thought": "Leadership starts with self-discipline and respect for others."
+  },
+  {
+    "class": 10,
+    "slNo": 17,
+    "thought": "Success belongs to those who remain focused despite distractions."
+  },
+  {
+    "class": 10,
+    "slNo": 18,
+    "thought": "Knowledge shared with others becomes a source of collective progress."
+  },
+  {
+    "class": 10,
+    "slNo": 19,
+    "thought": "Every sunrise is another opportunity to become a better version of ourselves."
+  },
+  {
+    "class": 10,
+    "slNo": 20,
+    "thought": "Humility gives true meaning to success."
+  },
+  {
+    "class": 10,
+    "slNo": 21,
+    "thought": "Books introduce us to ideas that shape the future."
+  },
+  {
+    "class": 10,
+    "slNo": 22,
+    "thought": "Perseverance transforms impossible dreams into remarkable achievements."
+  },
+  {
+    "class": 10,
+    "slNo": 23,
+    "thought": "Respect is earned through fairness, honesty, and responsibility."
+  },
+  {
+    "class": 10,
+    "slNo": 24,
+    "thought": "Positive thinking inspires meaningful action."
+  },
+  {
+    "class": 10,
+    "slNo": 25,
+    "thought": "Education gives us the confidence to solve problems with wisdom."
+  },
+  {
+    "class": 10,
+    "slNo": 26,
+    "thought": "Every responsible decision shapes the future we create."
+  },
+  {
+    "class": 10,
+    "slNo": 27,
+    "thought": "Dream boldly, but let your actions speak louder than your dreams."
+  },
+  {
+    "class": 10,
+    "slNo": 28,
+    "thought": "Discipline transforms goals into lasting achievements."
+  },
+  {
+    "class": 10,
+    "slNo": 29,
+    "thought": "Every effort made with sincerity strengthens our character."
+  },
+  {
+    "class": 10,
+    "slNo": 30,
+    "thought": "Learning never ends because life never stops teaching."
+  },
+  {
+    "class": 10,
+    "slNo": 31,
+    "thought": "Patience and determination are the companions of success."
+  },
+  {
+    "class": 10,
+    "slNo": 32,
+    "thought": "Technology becomes valuable when used to create solutions for society."
+  },
+  {
+    "class": 10,
+    "slNo": 33,
+    "thought": "Every book read is an investment in lifelong wisdom."
+  },
+  {
+    "class": 10,
+    "slNo": 34,
+    "thought": "Knowledge without values is incomplete."
+  },
+  {
+    "class": 10,
+    "slNo": 35,
+    "thought": "Success is built through consistent effort rather than occasional motivation."
+  },
+  {
+    "class": 10,
+    "slNo": 36,
+    "thought": "Choose honesty because truth builds lasting trust."
+  },
+  {
+    "class": 10,
+    "slNo": 37,
+    "thought": "Every challenge carries a hidden opportunity to grow."
+  },
+  {
+    "class": 10,
+    "slNo": 38,
+    "thought": "Respect diversity because different perspectives strengthen our understanding."
+  },
+  {
+    "class": 10,
+    "slNo": 39,
+    "thought": "Leadership is measured by service, not by position."
+  },
+  {
+    "class": 10,
+    "slNo": 40,
+    "thought": "Education empowers us to think critically and act responsibly."
+  },
+  {
+    "class": 10,
+    "slNo": 41,
+    "thought": "Good habits become lifelong strengths."
+  },
+  {
+    "class": 10,
+    "slNo": 42,
+    "thought": "Every opportunity to learn is a gift that should never be wasted."
+  },
+  {
+    "class": 10,
+    "slNo": 43,
+    "thought": "Your attitude determines the direction of your future."
+  },
+  {
+    "class": 10,
+    "slNo": 44,
+    "thought": "True confidence comes from preparation and perseverance."
+  },
+  {
+    "class": 10,
+    "slNo": 45,
+    "thought": "Small daily improvements lead to extraordinary achievements."
+  },
+  {
+    "class": 10,
+    "slNo": 46,
+    "thought": "Protecting nature is our duty towards future generations."
+  },
+  {
+    "class": 10,
+    "slNo": 47,
+    "thought": "Every failure prepares us for greater success."
+  },
+  {
+    "class": 10,
+    "slNo": 48,
+    "thought": "Knowledge becomes wisdom through reflection and experience."
+  },
+  {
+    "class": 10,
+    "slNo": 49,
+    "thought": "Believe in yourself even when the journey becomes difficult."
+  },
+  {
+    "class": 10,
+    "slNo": 50,
+    "thought": "Great leaders first learn to be great learners."
+  },
+  {
+    "class": 10,
+    "slNo": 51,
+    "thought": "Success becomes meaningful when it benefits others."
+  },
+  {
+    "class": 10,
+    "slNo": 52,
+    "thought": "Integrity is the strongest foundation for leadership."
+  },
+  {
+    "class": 10,
+    "slNo": 53,
+    "thought": "Learning develops both intelligence and character."
+  },
+  {
+    "class": 10,
+    "slNo": 54,
+    "thought": "Every decision reflects the values we choose to live by."
+  },
+  {
+    "class": 10,
+    "slNo": 55,
+    "thought": "Read beyond textbooks to understand the world."
+  },
+  {
+    "class": 10,
+    "slNo": 56,
+    "thought": "Hope gives us strength during difficult times."
+  },
+  {
+    "class": 10,
+    "slNo": 57,
+    "thought": "Character is remembered long after achievements fade."
+  },
+  {
+    "class": 10,
+    "slNo": 58,
+    "thought": "Every responsible action contributes to a better society."
+  },
+  {
+    "class": 10,
+    "slNo": 59,
+    "thought": "True education encourages curiosity, creativity, and compassion."
+  },
+  {
+    "class": 10,
+    "slNo": 60,
+    "thought": "Face every challenge with courage and optimism."
+  },
+  {
+    "class": 10,
+    "slNo": 61,
+    "thought": "Respect time because it rewards disciplined people."
+  },
+  {
+    "class": 10,
+    "slNo": 62,
+    "thought": "Knowledge is the one treasure that grows when shared."
+  },
+  {
+    "class": 10,
+    "slNo": 63,
+    "thought": "Hard work always leaves a meaningful reward."
+  },
+  {
+    "class": 10,
+    "slNo": 64,
+    "thought": "Service to others is the highest purpose of education."
+  },
+  {
+    "class": 10,
+    "slNo": 65,
+    "thought": "Every lesson learned becomes a step towards excellence."
+  },
+  {
+    "class": 10,
+    "slNo": 66,
+    "thought": "Choose progress instead of perfection."
+  },
+  {
+    "class": 10,
+    "slNo": 67,
+    "thought": "Your future depends on the habits you build today."
+  },
+  {
+    "class": 10,
+    "slNo": 68,
+    "thought": "Learning from failure is the beginning of wisdom."
+  },
+  {
+    "class": 10,
+    "slNo": 69,
+    "thought": "Discipline is the bridge between ambition and accomplishment."
+  },
+  {
+    "class": 10,
+    "slNo": 70,
+    "thought": "Every question asked with curiosity expands our understanding."
+  },
+  {
+    "class": 10,
+    "slNo": 71,
+    "thought": "Success is a journey of continuous improvement."
+  },
+  {
+    "class": 10,
+    "slNo": 72,
+    "thought": "Kindness is a quiet strength that transforms lives."
+  },
+  {
+    "class": 10,
+    "slNo": 73,
+    "thought": "Every student has the power to inspire positive change."
+  },
+  {
+    "class": 10,
+    "slNo": 74,
+    "thought": "Education lights the path towards peace and progress."
+  },
+  {
+    "class": 10,
+    "slNo": 75,
+    "thought": "Good communication builds trust and lasting relationships."
+  },
+  {
+    "class": 10,
+    "slNo": 76,
+    "thought": "Take responsibility for your actions and your future."
+  },
+  {
+    "class": 10,
+    "slNo": 77,
+    "thought": "Knowledge empowers us to make wise decisions."
+  },
+  {
+    "class": 10,
+    "slNo": 78,
+    "thought": "Every act of honesty strengthens our character."
+  },
+  {
+    "class": 10,
+    "slNo": 79,
+    "thought": "Read widely because learning has no boundaries."
+  },
+  {
+    "class": 10,
+    "slNo": 80,
+    "thought": "True greatness lies in humility and service."
+  },
+  {
+    "class": 10,
+    "slNo": 81,
+    "thought": "Every challenge strengthens resilience and confidence."
+  },
+  {
+    "class": 10,
+    "slNo": 82,
+    "thought": "Believe that your best achievements are still ahead."
+  },
+  {
+    "class": 10,
+    "slNo": 83,
+    "thought": "Success requires patience, persistence, and purpose."
+  },
+  {
+    "class": 10,
+    "slNo": 84,
+    "thought": "Learning together builds stronger communities."
+  },
+  {
+    "class": 10,
+    "slNo": 85,
+    "thought": "Respect yourself by living according to your values."
+  },
+  {
+    "class": 10,
+    "slNo": 86,
+    "thought": "Every sunrise brings a fresh opportunity to improve."
+  },
+  {
+    "class": 10,
+    "slNo": 87,
+    "thought": "Positive habits create positive outcomes."
+  },
+  {
+    "class": 10,
+    "slNo": 88,
+    "thought": "Knowledge inspires innovation when guided by ethics."
+  },
+  {
+    "class": 10,
+    "slNo": 89,
+    "thought": "Use your talents to uplift others."
+  },
+  {
+    "class": 10,
+    "slNo": 90,
+    "thought": "Every dream deserves sincere effort."
+  },
+  {
+    "class": 10,
+    "slNo": 91,
+    "thought": "Stay humble because learning never truly ends."
+  },
+  {
+    "class": 10,
+    "slNo": 92,
+    "thought": "Education is the strongest tool for building a better nation."
+  },
+  {
+    "class": 10,
+    "slNo": 93,
+    "thought": "Every moment spent learning enriches your future."
+  },
+  {
+    "class": 10,
+    "slNo": 94,
+    "thought": "Wisdom grows when knowledge is combined with experience."
+  },
+  {
+    "class": 10,
+    "slNo": 95,
+    "thought": "Great achievements begin with small daily efforts."
+  },
+  {
+    "class": 10,
+    "slNo": 96,
+    "thought": "Success is not a destination but a lifelong commitment to growth."
+  },
+  {
+    "class": 10,
+    "slNo": 97,
+    "thought": "Your actions define your legacy more than your words."
+  },
+  {
+    "class": 10,
+    "slNo": 98,
+    "thought": "Let integrity, compassion, and perseverance guide every step of your journey."
+  },
+  {
+    "class": 10,
+    "slNo": 99,
+    "thought": "Be the change that inspires others to believe in a better tomorrow."
+  },
+  {
+    "class": 10,
+    "slNo": 100,
+    "thought": "Live each day with purpose, gratitude, and the courage to make a positive difference."
+  },
+  {
+    "class": 11,
+    "slNo": 1,
+    "thought": "Education becomes powerful when knowledge is joined with purpose."
+  },
+  {
+    "class": 11,
+    "slNo": 2,
+    "thought": "Think independently, but remain willing to learn from others."
+  },
+  {
+    "class": 11,
+    "slNo": 3,
+    "thought": "Your choices today help shape the opportunities of tomorrow."
+  },
+  {
+    "class": 11,
+    "slNo": 4,
+    "thought": "Integrity means doing what is right even when no one is watching."
+  },
+  {
+    "class": 11,
+    "slNo": 5,
+    "thought": "Curiosity turns ordinary questions into meaningful discoveries."
+  },
+  {
+    "class": 11,
+    "slNo": 6,
+    "thought": "Success is not only achievement; it is also the character you build."
+  },
+  {
+    "class": 11,
+    "slNo": 7,
+    "thought": "Listen to understand before you respond to disagree."
+  },
+  {
+    "class": 11,
+    "slNo": 8,
+    "thought": "Every challenge can reveal a strength you have not yet developed."
+  },
+  {
+    "class": 11,
+    "slNo": 9,
+    "thought": "Use evidence to guide your opinions and compassion to guide your actions."
+  },
+  {
+    "class": 11,
+    "slNo": 10,
+    "thought": "Discipline is the bridge between an intention and its achievement."
+  },
+  {
+    "class": 11,
+    "slNo": 11,
+    "thought": "Respectful disagreement can deepen understanding."
+  },
+  {
+    "class": 11,
+    "slNo": 12,
+    "thought": "Be ambitious about your goals and humble about your progress."
+  },
+  {
+    "class": 11,
+    "slNo": 13,
+    "thought": "Time invested in learning creates possibilities that last."
+  },
+  {
+    "class": 11,
+    "slNo": 14,
+    "thought": "Failure is useful when reflection turns it into improvement."
+  },
+  {
+    "class": 11,
+    "slNo": 15,
+    "thought": "Knowledge grows when it is questioned, tested, and shared."
+  },
+  {
+    "class": 11,
+    "slNo": 16,
+    "thought": "Choose long-term growth over short-term approval."
+  },
+  {
+    "class": 11,
+    "slNo": 17,
+    "thought": "Leadership begins with responsibility, not authority."
+  },
+  {
+    "class": 11,
+    "slNo": 18,
+    "thought": "Small acts of fairness help build a trustworthy community."
+  },
+  {
+    "class": 11,
+    "slNo": 19,
+    "thought": "Your background may shape your beginning, but your effort shapes your direction."
+  },
+  {
+    "class": 11,
+    "slNo": 20,
+    "thought": "Read widely to understand the world beyond your experience."
+  },
+  {
+    "class": 11,
+    "slNo": 21,
+    "thought": "Confidence grows when preparation meets action."
+  },
+  {
+    "class": 11,
+    "slNo": 22,
+    "thought": "Be precise with facts and generous with people."
+  },
+  {
+    "class": 11,
+    "slNo": 23,
+    "thought": "An open mind is strong enough to revise an old belief."
+  },
+  {
+    "class": 11,
+    "slNo": 24,
+    "thought": "Protect your attention; it is one of your most valuable resources."
+  },
+  {
+    "class": 11,
+    "slNo": 25,
+    "thought": "Good decisions consider both consequences and values."
+  },
+  {
+    "class": 11,
+    "slNo": 26,
+    "thought": "Creativity begins when you are willing to explore a different approach."
+  },
+  {
+    "class": 11,
+    "slNo": 27,
+    "thought": "Let your achievements make you grateful, not arrogant."
+  },
+  {
+    "class": 11,
+    "slNo": 28,
+    "thought": "Ask better questions to discover better solutions."
+  },
+  {
+    "class": 11,
+    "slNo": 29,
+    "thought": "Consistency often matters more than a moment of brilliance."
+  },
+  {
+    "class": 11,
+    "slNo": 30,
+    "thought": "Use technology as a tool for learning, not a substitute for thinking."
+  },
+  {
+    "class": 11,
+    "slNo": 31,
+    "thought": "Empathy helps knowledge serve humanity."
+  },
+  {
+    "class": 11,
+    "slNo": 32,
+    "thought": "True professionalism includes honesty, respect, and reliability."
+  },
+  {
+    "class": 11,
+    "slNo": 33,
+    "thought": "Every expert was once a beginner who continued practising."
+  },
+  {
+    "class": 11,
+    "slNo": 34,
+    "thought": "Be courageous enough to admit what you do not know."
+  },
+  {
+    "class": 11,
+    "slNo": 35,
+    "thought": "Plan carefully, act sincerely, and review your progress."
+  },
+  {
+    "class": 11,
+    "slNo": 36,
+    "thought": "Your words can either build trust or weaken it; choose them wisely."
+  },
+  {
+    "class": 11,
+    "slNo": 37,
+    "thought": "Treat public resources with the care you give your own belongings."
+  },
+  {
+    "class": 11,
+    "slNo": 38,
+    "thought": "An informed citizen strengthens a democratic society."
+  },
+  {
+    "class": 11,
+    "slNo": 39,
+    "thought": "Learning to manage money is part of learning to manage choices."
+  },
+  {
+    "class": 11,
+    "slNo": 40,
+    "thought": "Environmental responsibility begins with everyday decisions."
+  },
+  {
+    "class": 11,
+    "slNo": 41,
+    "thought": "Do not confuse popularity with truth or confidence with competence."
+  },
+  {
+    "class": 11,
+    "slNo": 42,
+    "thought": "Seek feedback as an opportunity to improve your work."
+  },
+  {
+    "class": 11,
+    "slNo": 43,
+    "thought": "Patience gives thoughtful ideas time to become effective action."
+  },
+  {
+    "class": 11,
+    "slNo": 44,
+    "thought": "Work hard, but remember that rest supports sustained effort."
+  },
+  {
+    "class": 11,
+    "slNo": 45,
+    "thought": "Be punctual because other people's time deserves respect."
+  },
+  {
+    "class": 11,
+    "slNo": 46,
+    "thought": "Your values matter most when a decision is difficult."
+  },
+  {
+    "class": 11,
+    "slNo": 47,
+    "thought": "Read the evidence, recognise uncertainty, and avoid quick conclusions."
+  },
+  {
+    "class": 11,
+    "slNo": 48,
+    "thought": "Cooperation allows different strengths to contribute to a common goal."
+  },
+  {
+    "class": 11,
+    "slNo": 49,
+    "thought": "An ethical choice protects dignity even when it is inconvenient."
+  },
+  {
+    "class": 11,
+    "slNo": 50,
+    "thought": "Measure progress by how much you learn, not only by comparison."
+  },
+  {
+    "class": 11,
+    "slNo": 51,
+    "thought": "Every person deserves to be heard with respect."
+  },
+  {
+    "class": 11,
+    "slNo": 52,
+    "thought": "Set goals that challenge you and steps that guide you."
+  },
+  {
+    "class": 11,
+    "slNo": 53,
+    "thought": "Curiosity without discipline wanders; discipline without curiosity becomes routine."
+  },
+  {
+    "class": 11,
+    "slNo": 54,
+    "thought": "Make room for ideas that challenge your assumptions."
+  },
+  {
+    "class": 11,
+    "slNo": 55,
+    "thought": "Be dependable: let your actions match your promises."
+  },
+  {
+    "class": 11,
+    "slNo": 56,
+    "thought": "Use criticism to examine your work, not to define your worth."
+  },
+  {
+    "class": 11,
+    "slNo": 57,
+    "thought": "Think globally while acting responsibly in your own community."
+  },
+  {
+    "class": 11,
+    "slNo": 58,
+    "thought": "Talent opens a door, but practice helps you walk through it."
+  },
+  {
+    "class": 11,
+    "slNo": 59,
+    "thought": "Choose sources carefully before sharing information."
+  },
+  {
+    "class": 11,
+    "slNo": 60,
+    "thought": "Success is meaningful when it creates value for others."
+  },
+  {
+    "class": 11,
+    "slNo": 61,
+    "thought": "Self-respect grows when your actions reflect your principles."
+  },
+  {
+    "class": 11,
+    "slNo": 62,
+    "thought": "Be adaptable without abandoning your core values."
+  },
+  {
+    "class": 11,
+    "slNo": 63,
+    "thought": "Study the past to understand the present and prepare for the future."
+  },
+  {
+    "class": 11,
+    "slNo": 64,
+    "thought": "Every problem deserves careful understanding before a solution."
+  },
+  {
+    "class": 11,
+    "slNo": 65,
+    "thought": "Speak with clarity, listen with patience, and respond with kindness."
+  },
+  {
+    "class": 11,
+    "slNo": 66,
+    "thought": "Be willing to begin again with greater wisdom."
+  },
+  {
+    "class": 11,
+    "slNo": 67,
+    "thought": "Leadership is service expressed through responsible action."
+  },
+  {
+    "class": 11,
+    "slNo": 68,
+    "thought": "Use your freedom in ways that respect the freedom of others."
+  },
+  {
+    "class": 11,
+    "slNo": 69,
+    "thought": "Build habits that support your health, learning, and relationships."
+  },
+  {
+    "class": 11,
+    "slNo": 70,
+    "thought": "An honest question is often the beginning of real understanding."
+  },
+  {
+    "class": 11,
+    "slNo": 71,
+    "thought": "Do not let a temporary setback become a permanent limit."
+  },
+  {
+    "class": 11,
+    "slNo": 72,
+    "thought": "Think critically, act ethically, and learn continuously."
+  },
+  {
+    "class": 11,
+    "slNo": 73,
+    "thought": "Your reputation is built through repeated everyday choices."
+  },
+  {
+    "class": 11,
+    "slNo": 74,
+    "thought": "Seek excellence without losing kindness."
+  },
+  {
+    "class": 11,
+    "slNo": 75,
+    "thought": "Respect diversity because different experiences expand collective wisdom."
+  },
+  {
+    "class": 11,
+    "slNo": 76,
+    "thought": "Be careful with information; accuracy is a responsibility."
+  },
+  {
+    "class": 11,
+    "slNo": 77,
+    "thought": "Prepare for opportunities before they arrive."
+  },
+  {
+    "class": 11,
+    "slNo": 78,
+    "thought": "Every meaningful change begins with someone taking responsibility."
+  },
+  {
+    "class": 11,
+    "slNo": 79,
+    "thought": "Let gratitude keep ambition balanced."
+  },
+  {
+    "class": 11,
+    "slNo": 80,
+    "thought": "Use your education to solve problems that matter."
+  },
+  {
+    "class": 11,
+    "slNo": 81,
+    "thought": "Be fair even when you have the advantage."
+  },
+  {
+    "class": 11,
+    "slNo": 82,
+    "thought": "Good communication is as much about listening as speaking."
+  },
+  {
+    "class": 11,
+    "slNo": 83,
+    "thought": "Choose progress over perfection when perfection delays action."
+  },
+  {
+    "class": 11,
+    "slNo": 84,
+    "thought": "Learn to distinguish a strong argument from a loud opinion."
+  },
+  {
+    "class": 11,
+    "slNo": 85,
+    "thought": "Be brave enough to stand for what is right."
+  },
+  {
+    "class": 11,
+    "slNo": 86,
+    "thought": "Your habits become the foundation of your future."
+  },
+  {
+    "class": 11,
+    "slNo": 87,
+    "thought": "Make decisions you can explain honestly."
+  },
+  {
+    "class": 11,
+    "slNo": 88,
+    "thought": "Knowledge has greater value when it improves lives."
+  },
+  {
+    "class": 11,
+    "slNo": 89,
+    "thought": "Take responsibility for mistakes and learn from their effects."
+  },
+  {
+    "class": 11,
+    "slNo": 90,
+    "thought": "Protect your curiosity from fear of being wrong."
+  },
+  {
+    "class": 11,
+    "slNo": 91,
+    "thought": "Be thoughtful about what you consume, create, and share online."
+  },
+  {
+    "class": 11,
+    "slNo": 92,
+    "thought": "Every community benefits when its members contribute."
+  },
+  {
+    "class": 11,
+    "slNo": 93,
+    "thought": "Respect the dignity of work in every honest profession."
+  },
+  {
+    "class": 11,
+    "slNo": 94,
+    "thought": "Develop skills that help you adapt to a changing world."
+  },
+  {
+    "class": 11,
+    "slNo": 95,
+    "thought": "Let reason guide your judgement and compassion guide your conduct."
+  },
+  {
+    "class": 11,
+    "slNo": 96,
+    "thought": "Be patient with growth but persistent with effort."
+  },
+  {
+    "class": 11,
+    "slNo": 97,
+    "thought": "Use success as a chance to encourage someone else."
+  },
+  {
+    "class": 11,
+    "slNo": 98,
+    "thought": "Strong character is revealed in ordinary moments."
+  },
+  {
+    "class": 11,
+    "slNo": 99,
+    "thought": "Do not stop learning when an examination ends."
+  },
+  {
+    "class": 11,
+    "slNo": 100,
+    "thought": "Choose actions that your future self will respect."
+  },
+  {
+    "class": 11,
+    "slNo": 101,
+    "thought": "Make your knowledge useful, your ambition ethical, and your life purposeful."
+  },
+  {
+    "class": 12,
+    "slNo": 1,
+    "thought": "Your future is shaped by decisions repeated with intention."
+  },
+  {
+    "class": 12,
+    "slNo": 2,
+    "thought": "Choose a direction that aligns achievement with your values."
+  },
+  {
+    "class": 12,
+    "slNo": 3,
+    "thought": "Independence means accepting responsibility for the consequences of your choices."
+  },
+  {
+    "class": 12,
+    "slNo": 4,
+    "thought": "Do not measure your worth by a single examination or result."
+  },
+  {
+    "class": 12,
+    "slNo": 5,
+    "thought": "Purpose gives effort meaning and direction."
+  },
+  {
+    "class": 12,
+    "slNo": 6,
+    "thought": "Be confident in your abilities while remaining open to improvement."
+  },
+  {
+    "class": 12,
+    "slNo": 7,
+    "thought": "Real success includes the good you contribute to society."
+  },
+  {
+    "class": 12,
+    "slNo": 8,
+    "thought": "Think beyond immediate rewards when making important decisions."
+  },
+  {
+    "class": 12,
+    "slNo": 9,
+    "thought": "Your career is a journey of learning, service, and growth."
+  },
+  {
+    "class": 12,
+    "slNo": 10,
+    "thought": "Integrity is a lifelong advantage that cannot be replaced by talent."
+  },
+  {
+    "class": 12,
+    "slNo": 11,
+    "thought": "Take informed risks, learn from outcomes, and keep moving forward."
+  },
+  {
+    "class": 12,
+    "slNo": 12,
+    "thought": "Use your education to make thoughtful contributions to the world."
+  },
+  {
+    "class": 12,
+    "slNo": 13,
+    "thought": "Respect every honest profession and the people who practise it."
+  },
+  {
+    "class": 12,
+    "slNo": 14,
+    "thought": "Financial independence begins with informed and disciplined choices."
+  },
+  {
+    "class": 12,
+    "slNo": 15,
+    "thought": "Build a life guided by principles, not by pressure."
+  },
+  {
+    "class": 12,
+    "slNo": 16,
+    "thought": "Do not fear changing your plan when new evidence demands it."
+  },
+  {
+    "class": 12,
+    "slNo": 17,
+    "thought": "Achievement matters most when it does not compromise your character."
+  },
+  {
+    "class": 12,
+    "slNo": 18,
+    "thought": "Learn to make decisions under uncertainty with care and courage."
+  },
+  {
+    "class": 12,
+    "slNo": 19,
+    "thought": "Your voice matters; use it responsibly and constructively."
+  },
+  {
+    "class": 12,
+    "slNo": 20,
+    "thought": "Prepare for life, not merely for the next assessment."
+  },
+  {
+    "class": 12,
+    "slNo": 21,
+    "thought": "Setbacks can redirect you towards a wiser path."
+  },
+  {
+    "class": 12,
+    "slNo": 22,
+    "thought": "Be accountable for your actions, intentions, and commitments."
+  },
+  {
+    "class": 12,
+    "slNo": 23,
+    "thought": "Seek mentors, but develop the judgement to choose your own path."
+  },
+  {
+    "class": 12,
+    "slNo": 24,
+    "thought": "Be ambitious enough to dream and disciplined enough to prepare."
+  },
+  {
+    "class": 12,
+    "slNo": 25,
+    "thought": "Success without empathy is an incomplete achievement."
+  },
+  {
+    "class": 12,
+    "slNo": 26,
+    "thought": "Use your knowledge to question injustice and support fairness."
+  },
+  {
+    "class": 12,
+    "slNo": 27,
+    "thought": "Every new responsibility is an opportunity to demonstrate maturity."
+  },
+  {
+    "class": 12,
+    "slNo": 28,
+    "thought": "Choose meaningful work over the appearance of success."
+  },
+  {
+    "class": 12,
+    "slNo": 29,
+    "thought": "Stay curious in a world that keeps changing."
+  },
+  {
+    "class": 12,
+    "slNo": 30,
+    "thought": "Your decisions should reflect both personal goals and social responsibility."
+  },
+  {
+    "class": 12,
+    "slNo": 31,
+    "thought": "Learn to collaborate with people whose experiences differ from yours."
+  },
+  {
+    "class": 12,
+    "slNo": 32,
+    "thought": "Treat uncertainty as a reason to investigate, not to give up."
+  },
+  {
+    "class": 12,
+    "slNo": 33,
+    "thought": "Be resilient without becoming indifferent to others."
+  },
+  {
+    "class": 12,
+    "slNo": 34,
+    "thought": "Use freedom thoughtfully and respect the rights of every person."
+  },
+  {
+    "class": 12,
+    "slNo": 35,
+    "thought": "Let your principles remain steady while your methods improve."
+  },
+  {
+    "class": 12,
+    "slNo": 36,
+    "thought": "Do not allow comparison to distract you from your own progress."
+  },
+  {
+    "class": 12,
+    "slNo": 37,
+    "thought": "Build competence through practice and credibility through honesty."
+  },
+  {
+    "class": 12,
+    "slNo": 38,
+    "thought": "Listen carefully to advice, then decide with sound judgement."
+  },
+  {
+    "class": 12,
+    "slNo": 39,
+    "thought": "Be willing to start small and grow through consistent effort."
+  },
+  {
+    "class": 12,
+    "slNo": 40,
+    "thought": "Technology changes quickly; ethical responsibility must keep pace."
+  },
+  {
+    "class": 12,
+    "slNo": 41,
+    "thought": "Use information wisely and protect the privacy of others."
+  },
+  {
+    "class": 12,
+    "slNo": 42,
+    "thought": "Your first opportunity need not define your entire future."
+  },
+  {
+    "class": 12,
+    "slNo": 43,
+    "thought": "Learn from people, experiences, books, and honest reflection."
+  },
+  {
+    "class": 12,
+    "slNo": 44,
+    "thought": "Take care of your health as you pursue your ambitions."
+  },
+  {
+    "class": 12,
+    "slNo": 45,
+    "thought": "Be punctual, dependable, and respectful in every professional setting."
+  },
+  {
+    "class": 12,
+    "slNo": 46,
+    "thought": "Success is stronger when shared with those who helped you grow."
+  },
+  {
+    "class": 12,
+    "slNo": 47,
+    "thought": "Choose courage when silence would allow harm to continue."
+  },
+  {
+    "class": 12,
+    "slNo": 48,
+    "thought": "Respect the environment as a responsibility to future generations."
+  },
+  {
+    "class": 12,
+    "slNo": 49,
+    "thought": "Be realistic about obstacles and optimistic about your ability to respond."
+  },
+  {
+    "class": 12,
+    "slNo": 50,
+    "thought": "Make your goals specific, your plans flexible, and your effort consistent."
+  },
+  {
+    "class": 12,
+    "slNo": 51,
+    "thought": "Do not mistake a setback for a final verdict."
+  },
+  {
+    "class": 12,
+    "slNo": 52,
+    "thought": "Understand before judging and verify before sharing."
+  },
+  {
+    "class": 12,
+    "slNo": 53,
+    "thought": "Leadership is measured by the trust and growth of others."
+  },
+  {
+    "class": 12,
+    "slNo": 54,
+    "thought": "Keep learning after formal education because life keeps asking new questions."
+  },
+  {
+    "class": 12,
+    "slNo": 55,
+    "thought": "Let your conduct reflect the values you expect from society."
+  },
+  {
+    "class": 12,
+    "slNo": 56,
+    "thought": "Take ownership of your mistakes without losing confidence in your future."
+  },
+  {
+    "class": 12,
+    "slNo": 57,
+    "thought": "Build relationships through honesty, respect, and mutual support."
+  },
+  {
+    "class": 12,
+    "slNo": 58,
+    "thought": "Choose sustainable progress over impressive but temporary results."
+  },
+  {
+    "class": 12,
+    "slNo": 59,
+    "thought": "Be financially thoughtful: distinguish needs, wants, and priorities."
+  },
+  {
+    "class": 12,
+    "slNo": 60,
+    "thought": "Your knowledge can become a source of service and opportunity."
+  },
+  {
+    "class": 12,
+    "slNo": 61,
+    "thought": "Make room for reflection before important decisions."
+  },
+  {
+    "class": 12,
+    "slNo": 62,
+    "thought": "Do not sacrifice your wellbeing to meet someone else's definition of success."
+  },
+  {
+    "class": 12,
+    "slNo": 63,
+    "thought": "Be open to innovation while examining its consequences."
+  },
+  {
+    "class": 12,
+    "slNo": 64,
+    "thought": "Learn to communicate complex ideas with clarity and respect."
+  },
+  {
+    "class": 12,
+    "slNo": 65,
+    "thought": "An ethical shortcut is not a shortcut if it damages trust."
+  },
+  {
+    "class": 12,
+    "slNo": 66,
+    "thought": "Use criticism to improve your approach, not to abandon your purpose."
+  },
+  {
+    "class": 12,
+    "slNo": 67,
+    "thought": "Respect constitutional values and contribute to a fair society."
+  },
+  {
+    "class": 12,
+    "slNo": 68,
+    "thought": "Your identity is larger than your marks, job, or achievements."
+  },
+  {
+    "class": 12,
+    "slNo": 69,
+    "thought": "Choose lifelong learning over the comfort of fixed opinions."
+  },
+  {
+    "class": 12,
+    "slNo": 70,
+    "thought": "Be courageous enough to ask for help when you need it."
+  },
+  {
+    "class": 12,
+    "slNo": 71,
+    "thought": "Develop the patience to build something worthwhile."
+  },
+  {
+    "class": 12,
+    "slNo": 72,
+    "thought": "Let compassion influence how you use power and knowledge."
+  },
+  {
+    "class": 12,
+    "slNo": 73,
+    "thought": "Be responsible with opportunities that others may not have."
+  },
+  {
+    "class": 12,
+    "slNo": 74,
+    "thought": "Success is not a race; it is a meaningful direction."
+  },
+  {
+    "class": 12,
+    "slNo": 75,
+    "thought": "Prepare thoroughly, perform sincerely, and accept outcomes with maturity."
+  },
+  {
+    "class": 12,
+    "slNo": 76,
+    "thought": "Do not let fear make decisions that should be guided by reason."
+  },
+  {
+    "class": 12,
+    "slNo": 77,
+    "thought": "Be a problem-solver who understands people as well as facts."
+  },
+  {
+    "class": 12,
+    "slNo": 78,
+    "thought": "Your actions today become the habits you carry into adulthood."
+  },
+  {
+    "class": 12,
+    "slNo": 79,
+    "thought": "Use your influence to make spaces safer and more inclusive."
+  },
+  {
+    "class": 12,
+    "slNo": 80,
+    "thought": "Choose honesty even when dishonesty appears easier."
+  },
+  {
+    "class": 12,
+    "slNo": 81,
+    "thought": "Respect different viewpoints while standing firmly for human dignity."
+  },
+  {
+    "class": 12,
+    "slNo": 82,
+    "thought": "Make thoughtful use of every resource entrusted to you."
+  },
+  {
+    "class": 12,
+    "slNo": 83,
+    "thought": "Be patient with others and demanding of your own standards."
+  },
+  {
+    "class": 12,
+    "slNo": 84,
+    "thought": "Let gratitude remind you that achievement is rarely solitary."
+  },
+  {
+    "class": 12,
+    "slNo": 85,
+    "thought": "Learn to adapt without losing your sense of direction."
+  },
+  {
+    "class": 12,
+    "slNo": 86,
+    "thought": "Do not wait for a perfect moment to begin meaningful work."
+  },
+  {
+    "class": 12,
+    "slNo": 87,
+    "thought": "Be known for reliability, fairness, and the quality of your effort."
+  },
+  {
+    "class": 12,
+    "slNo": 88,
+    "thought": "Every ending can become the beginning of a responsible new chapter."
+  },
+  {
+    "class": 12,
+    "slNo": 89,
+    "thought": "Think critically, decide independently, and act with compassion."
+  },
+  {
+    "class": 12,
+    "slNo": 90,
+    "thought": "Use your education to expand opportunity for yourself and others."
+  },
+  {
+    "class": 12,
+    "slNo": 91,
+    "thought": "Success is sustained by discipline long after motivation fades."
+  },
+  {
+    "class": 12,
+    "slNo": 92,
+    "thought": "Be prepared to learn, unlearn, and relearn throughout life."
+  },
+  {
+    "class": 12,
+    "slNo": 93,
+    "thought": "Your choices should create opportunities, not unnecessary barriers, for others."
+  },
+  {
+    "class": 12,
+    "slNo": 94,
+    "thought": "Treat every person with dignity regardless of status or background."
+  },
+  {
+    "class": 12,
+    "slNo": 95,
+    "thought": "Be a responsible digital citizen in every online interaction."
+  },
+  {
+    "class": 12,
+    "slNo": 96,
+    "thought": "Measure a good life by purpose, relationships, contribution, and growth."
+  },
+  {
+    "class": 12,
+    "slNo": 97,
+    "thought": "Keep your ambitions high and your conscience clear."
+  },
+  {
+    "class": 12,
+    "slNo": 98,
+    "thought": "Take the next step with courage, preparation, and humility."
+  }
+]
